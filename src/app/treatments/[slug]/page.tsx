@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { Suspense } from "react";
 import CtaBand from "@/components/cta-band";
 import Footer from "@/components/footer";
 import Header from "@/components/header";
@@ -49,7 +50,19 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   };
 }
 
-export default async function TreatmentPage({ params }: Props) {
+function TreatmentSkeleton() {
+  return (
+    <div className="relative min-h-[380px] w-full animate-pulse bg-gradient-to-r from-[#073840] via-[#084f59] to-[#086874]">
+      <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
+        <div className="h-4 w-48 rounded bg-white/10" />
+        <div className="mt-6 h-12 w-3/4 max-w-xl rounded bg-white/15" />
+        <div className="mt-4 h-6 w-1/2 max-w-md rounded bg-white/10" />
+      </div>
+    </div>
+  );
+}
+
+async function TreatmentContent({ params }: Props) {
   const { slug } = await params;
   const t = getTreatment(slug);
   if (!t) notFound();
@@ -57,19 +70,29 @@ export default async function TreatmentPage({ params }: Props) {
   return (
     <>
       <JsonLd data={treatmentGraph(t)} />
+      <article>
+        <TreatmentHero t={t} />
+        <Overview t={t} />
+        <Signs t={t} />
+        <Procedure t={t} />
+        <Benefits t={t} />
+        <Aftercare t={t} />
+        <DoctorStrip t={t} />
+        <Faq t={t} />
+      </article>
+      <CtaBand />
+    </>
+  );
+}
+
+export default function TreatmentPage({ params }: Props) {
+  return (
+    <>
       <Header />
       <main id="main">
-        <article>
-          <TreatmentHero t={t} />
-          <Overview t={t} />
-          <Signs t={t} />
-          <Procedure t={t} />
-          <Benefits t={t} />
-          <Aftercare t={t} />
-          <DoctorStrip t={t} />
-          <Faq t={t} />
-        </article>
-        <CtaBand />
+        <Suspense fallback={<TreatmentSkeleton />}>
+          <TreatmentContent params={params} />
+        </Suspense>
       </main>
       <Footer />
     </>
