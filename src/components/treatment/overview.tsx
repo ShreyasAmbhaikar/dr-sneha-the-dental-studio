@@ -12,9 +12,9 @@ export default function Overview({ t }: { t: Treatment }) {
           <SectionTitle className="mt-3 sm:mt-3.5">
             <span id="overview-title">{/s$/.test(t.name) ? "What are" : "What is"} {t.name}?</span>
           </SectionTitle>
-          <div className="mt-4 space-y-3.5 text-[15.5px] leading-[1.68] text-ink sm:text-[16px]">
-            {t.overview.map((p) => (
-              <p key={p}>{p}</p>
+          <div className="mt-4 space-y-3.5 text-[15.5px] leading-[1.68] text-ink sm:text-[16px] [&_strong]:font-semibold [&_strong]:text-navy">
+            {t.overview.map((p, i) => (
+              <p key={i} dangerouslySetInnerHTML={{ __html: p }} />
             ))}
           </div>
         </div>
