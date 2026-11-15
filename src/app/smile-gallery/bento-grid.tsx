@@ -210,9 +210,9 @@ export default function BentoGallery() {
             className="w-full max-w-3xl pb-2 text-center text-white z-20"
             onClick={(e) => e.stopPropagation()}
           >
-            <h4 className="font-display text-base sm:text-xl font-bold tracking-tight text-white">
+            <p className="font-display text-base sm:text-xl font-bold tracking-tight text-white">
               {currentImage.title}
-            </h4>
+            </p>
             <p className="mt-1.5 text-xs text-white/50">
               Use arrow keys or buttons to navigate • Press Esc to close
             </p>

@@ -103,9 +103,9 @@ export default function Reviews() {
         {/* Google Trust Pill */}
         <div className="mt-4 flex justify-center">
           <div className="inline-flex items-center gap-2 rounded-full border border-teal/20 bg-white/90 px-4 py-1.5 shadow-sm">
-            <div className="flex gap-0.5 text-[#f5a623]">
+            <div role="img" aria-label="5 out of 5 stars" className="flex gap-0.5 text-[#f5a623]">
               {Array.from({ length: 5 }).map((_, i) => (
-                <Star key={i} className="h-3.5 w-3.5 fill-current" />
+                <Star key={i} aria-hidden="true" className="h-3.5 w-3.5 fill-current" />
               ))}
             </div>
             <span className="font-display text-[13.5px] font-bold text-navy">
@@ -132,9 +132,9 @@ export default function Reviews() {
                 <div>
                   {/* 5 Stars + Treatment Badge */}
                   <div className="flex items-center justify-between">
-                    <div className="flex gap-0.5 text-[#f5a623]" aria-label={`${rev.rating} out of 5 stars`}>
+                    <div role="img" aria-label={`${rev.rating} out of 5 stars`} className="flex gap-0.5 text-[#f5a623]">
                       {Array.from({ length: rev.rating ?? 5 }).map((_, i) => (
-                        <Star key={i} className="h-3.5 w-3.5 fill-current" />
+                        <Star key={i} aria-hidden="true" className="h-3.5 w-3.5 fill-current" />
                       ))}
                     </div>
                     <span className="rounded-full bg-[#edf9fb] px-2.5 py-0.5 text-[11px] font-bold text-teal-deep">
@@ -169,10 +169,10 @@ export default function Reviews() {
                     />
 
                     <div>
-                      <h4 className="font-display text-[14.5px] font-bold text-navy">
+                      <h3 className="font-display text-[14.5px] font-bold text-navy">
                         {rev.author}
-                      </h4>
-                      <p className="text-[12px] text-gray-500">{rev.location}</p>
+                      </h3>
+                      <p className="text-[12px] text-gray-600">{rev.location}</p>
                     </div>
                   </div>
 
@@ -192,23 +192,27 @@ export default function Reviews() {
             type="button"
             onClick={prev}
             aria-label="Previous reviews"
-            className="grid h-10 w-10 place-items-center rounded-full border border-gray-200 bg-white text-navy shadow-sm transition hover:scale-105 hover:bg-teal hover:text-white"
+            className="grid h-11 w-11 place-items-center rounded-full border border-gray-200 bg-white text-navy shadow-sm transition hover:scale-105 hover:bg-teal hover:text-white"
           >
             <ChevronLeft className="h-4 w-4" strokeWidth={2.4} />
           </button>
 
-          {/* Dots Indicator */}
-          <div className="flex gap-1.5">
+          {/* Dots Indicator with accessible 44px tap targets */}
+          <div className="flex items-center gap-1">
             {REVIEWS.map((_, idx) => (
               <button
                 key={idx}
                 type="button"
                 onClick={() => setStartIndex(idx)}
                 aria-label={`Show review ${idx + 1}`}
-                className={`h-2 rounded-full transition-all duration-300 ${
-                  idx === startIndex ? "w-6 bg-teal-deep" : "w-2 bg-gray-300 hover:bg-teal/40"
-                }`}
-              />
+                className="flex h-11 min-w-[28px] items-center justify-center px-1 focus:outline-none"
+              >
+                <span
+                  className={`h-2 rounded-full transition-all duration-300 ${
+                    idx === startIndex ? "w-6 bg-teal-deep" : "w-2.5 bg-gray-300 hover:bg-teal/40"
+                  }`}
+                />
+              </button>
             ))}
           </div>
 
@@ -216,7 +220,7 @@ export default function Reviews() {
             type="button"
             onClick={next}
             aria-label="Next reviews"
-            className="grid h-10 w-10 place-items-center rounded-full border border-gray-200 bg-white text-navy shadow-sm transition hover:scale-105 hover:bg-teal hover:text-white"
+            className="grid h-11 w-11 place-items-center rounded-full border border-gray-200 bg-white text-navy shadow-sm transition hover:scale-105 hover:bg-teal hover:text-white"
           >
             <ChevronRight className="h-4 w-4" strokeWidth={2.4} />
           </button>
@@ -240,9 +244,9 @@ export default function Reviews() {
               type="button"
               onClick={() => setModalReview(null)}
               aria-label="Close review"
-              className="absolute right-4 top-4 grid h-8 w-8 place-items-center rounded-full bg-gray-100 text-gray-500 hover:bg-gray-200 hover:text-navy transition"
+              className="absolute right-3 top-3 grid h-11 w-11 place-items-center rounded-full bg-gray-100 text-gray-600 hover:bg-gray-200 hover:text-navy transition focus:outline-none"
             >
-              <X className="h-4 w-4" />
+              <X className="h-5 w-5" />
             </button>
 
             <div className="flex items-center gap-3">
@@ -257,14 +261,14 @@ export default function Reviews() {
                 <h3 className="font-display text-[16px] font-bold text-navy">
                   {modalReview.author}
                 </h3>
-                <p className="text-[12.5px] text-gray-500">{modalReview.location}</p>
+                <p className="text-[12.5px] text-gray-600">{modalReview.location}</p>
               </div>
             </div>
 
             <div className="mt-3 flex items-center justify-between border-b border-gray-100 pb-3">
-              <div className="flex gap-0.5 text-[#f5a623]">
+              <div role="img" aria-label={`${modalReview.rating ?? 5} out of 5 stars`} className="flex gap-0.5 text-[#f5a623]">
                 {Array.from({ length: modalReview.rating ?? 5 }).map((_, i) => (
-                  <Star key={i} className="h-4 w-4 fill-current" />
+                  <Star key={i} aria-hidden="true" className="h-4 w-4 fill-current" />
                 ))}
               </div>
               <span className="rounded-full bg-[#edf9fb] px-3 py-0.5 text-[11.5px] font-bold text-teal-deep">
@@ -279,7 +283,7 @@ export default function Reviews() {
             </div>
 
             <div className="mt-5 flex items-center justify-between border-t border-gray-100 pt-3">
-              <span className="text-[12px] font-medium text-gray-500">
+              <span className="text-[12px] font-medium text-gray-600">
                 Verified Google Review
               </span>
               <button

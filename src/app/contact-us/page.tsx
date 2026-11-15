@@ -338,9 +338,9 @@ export default function ContactUsPage() {
                       <span>Dedicated two-wheeler &amp; car parking directly outside clinic entrance.</span>
                     </div>
 
-                    <h4 className="mt-6 text-xs font-bold uppercase tracking-wider text-navy">
+                    <p className="mt-6 text-xs font-bold uppercase tracking-wider text-navy">
                       Estimated Drive Times
-                    </h4>
+                    </p>
                     <div className="mt-3 space-y-3">
                       {COMMUTE_HUBS.map((hub) => (
                         <div key={hub.hub} className="border-b border-slate-100 pb-2.5 last:border-0 last:pb-0">
@@ -350,7 +350,7 @@ export default function ContactUsPage() {
                                 <DropperPin className="h-3.5 w-3.5 text-teal-700" />
                               </span>
                               <div>
-                                <h5 className="text-xs font-semibold text-slate-900">{hub.hub}</h5>
+                                <p className="text-xs font-semibold text-slate-900">{hub.hub}</p>
                                 <p className="mt-0.5 text-[11px] leading-relaxed text-slate-500">{hub.desc}</p>
                               </div>
                             </div>

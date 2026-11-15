@@ -44,7 +44,7 @@ export default function CtaBand({ className = "", style }: CtaBandProps = {}) {
         {/* Right: Clean, Simple Single-Line Button */}
         <div className="flex shrink-0 items-center">
           <Link
-            href={`tel:${site.phoneHref}`}
+            href="/contact-us"
             className="btn-lime h-[48px] whitespace-nowrap px-8 text-[15.5px] font-bold shadow-md"
           >
             <CalendarCheck className="h-[18px] w-[18px]" strokeWidth={2} />

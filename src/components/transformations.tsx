@@ -218,10 +218,10 @@ export default function Transformations() {
 
               {/* Badges Overlay — placed outside clipped container so neither badge is clipped or disappears */}
               <div className="pointer-events-none absolute inset-0 z-20">
-                <span className="absolute bottom-3.5 left-3.5 rounded-full bg-navy/85 px-3 py-1 text-[11px] font-extrabold uppercase tracking-wider text-white backdrop-blur-md shadow-md ring-1 ring-white/20">
+                <span className="absolute bottom-3.5 left-3.5 rounded-full bg-navy/90 px-3 py-1 text-[11px] font-extrabold uppercase tracking-wider text-white backdrop-blur-md shadow-md ring-1 ring-white/20">
                   Before
                 </span>
-                <span className="absolute bottom-3.5 right-3.5 rounded-full bg-[#5da012] px-3 py-1 text-[11px] font-extrabold uppercase tracking-wider text-white shadow-md ring-1 ring-white/20">
+                <span className="absolute bottom-3.5 right-3.5 rounded-full bg-[#166534] px-3 py-1 text-[11px] font-extrabold uppercase tracking-wider text-white shadow-md ring-1 ring-white/20">
                   After
                 </span>
               </div>
@@ -237,7 +237,7 @@ export default function Transformations() {
               </div>
             </div>
 
-            <p className="mt-2 text-center text-[12px] text-gray-400">
+            <p className="mt-2 text-center text-[12px] text-gray-600">
               *Untouched clinical photographs of patients treated at Dr. Sneha-The Dental Studio.
             </p>
           </div>

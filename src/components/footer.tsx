@@ -37,9 +37,9 @@ export default function Footer() {
 
             {/* Google Rating Pill */}
             <div className="mt-4 inline-flex items-center gap-2 rounded-xl border border-white/10 bg-white/5 px-3 py-1.5 text-[12.5px]">
-              <div className="flex text-amber-400">
+              <div role="img" aria-label="5 out of 5 stars" className="flex text-amber-400">
                 {[...Array(5)].map((_, i) => (
-                  <Star key={i} className="h-3.5 w-3.5 fill-current" />
+                  <Star key={i} aria-hidden="true" className="h-3.5 w-3.5 fill-current" />
                 ))}
               </div>
               <span className="font-bold text-white">4.9 / 5</span>
@@ -98,18 +98,18 @@ export default function Footer() {
                   <Phone className="h-4 w-4 shrink-0" strokeWidth={2.2} />
                   <p className="text-[12px] font-bold uppercase tracking-wider text-white/90">Phone Numbers</p>
                 </div>
-                <div className="mt-1 flex flex-col gap-0.5 text-[12.5px]">
+                <div className="mt-1 flex flex-col gap-1.5 text-[13px]">
                   <a
                     href={`tel:${site.phoneHref}`}
-                    className="text-white/75 transition-colors hover:text-lime hover:underline"
+                    className="inline-flex min-h-[38px] items-center text-white/80 transition-colors hover:text-lime hover:underline"
                   >
                     {site.phone}
                   </a>
                   <a
                     href={`tel:${site.phoneSecondaryHref}`}
-                    className="text-white/75 transition-colors hover:text-lime hover:underline"
+                    className="inline-flex min-h-[38px] items-center text-white/80 transition-colors hover:text-lime hover:underline"
                   >
-                    {site.phoneSecondary} <span className="text-white/45 text-[11px]">(WhatsApp)</span>
+                    {site.phoneSecondary} <span className="ml-1.5 text-white/60 text-[11.5px]">(WhatsApp)</span>
                   </a>
                 </div>
               </div>

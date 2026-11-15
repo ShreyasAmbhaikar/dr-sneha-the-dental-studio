@@ -77,6 +77,7 @@ export default function SmileGalleryPage() {
         {/* BentoGrid Gallery Section */}
         <section id="clinic-tour" className="bg-white py-8 sm:py-12 scroll-mt-20">
           <Container>
+            <h2 className="sr-only">Clinic Operatory and Facility Gallery</h2>
             <BentoGallery />
           </Container>
         </section>
