@@ -31,6 +31,20 @@ export const metadata: Metadata = {
 export default function SmileGalleryPage() {
   return (
     <>
+      <link
+        rel="preload"
+        as="image"
+        href="/images/banners/gallery-mobile.webp"
+        media="(max-width: 767px)"
+        fetchPriority="high"
+      />
+      <link
+        rel="preload"
+        as="image"
+        href="/images/banners/gallery.webp"
+        media="(min-width: 768px)"
+        fetchPriority="high"
+      />
       <JsonLd data={pageGraph({ type: "ImageGallery", path: "/smile-gallery", name: title, description, crumb: "Smile Gallery" })} />
       <Header />
 
@@ -39,13 +53,25 @@ export default function SmileGalleryPage() {
         <section className="relative isolate overflow-hidden text-white">
           {/* Background Clinic Image with brand teal overlay */}
           <div className="absolute inset-0 -z-20">
-            <Image
-              src="/images/banners/gallery.webp"
-              alt="Smile design operatory and clinic gallery of Dr. Sneha-The Dental Studio, Wadgaon Sheri, Pune"
-              fill
-              className="object-cover object-center"
-              priority
-            />
+            <picture className="absolute inset-0 block h-full w-full">
+              <source
+                media="(max-width: 767px)"
+                srcSet="/images/banners/gallery-mobile.webp"
+                type="image/webp"
+              />
+              <source
+                media="(min-width: 768px)"
+                srcSet="/images/banners/gallery.webp"
+                type="image/webp"
+              />
+              <img
+                src="/images/banners/gallery.webp"
+                alt="Smile design operatory and clinic gallery of Dr. Sneha-The Dental Studio, Wadgaon Sheri, Pune"
+                fetchPriority="high"
+                decoding="async"
+                className="h-full w-full object-cover object-center"
+              />
+            </picture>
           </div>
           <div
             className="absolute inset-0 -z-10"

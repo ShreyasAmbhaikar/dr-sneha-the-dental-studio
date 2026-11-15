@@ -37,19 +37,45 @@ export const metadata: Metadata = {
 export default function TreatmentsIndex() {
   return (
     <>
+      <link
+        rel="preload"
+        as="image"
+        href="/images/banners/treatments-mobile.webp"
+        media="(max-width: 767px)"
+        fetchPriority="high"
+      />
+      <link
+        rel="preload"
+        as="image"
+        href="/images/banners/treatments.webp"
+        media="(min-width: 768px)"
+        fetchPriority="high"
+      />
       <JsonLd data={treatmentsIndexGraph()} />
       <Header />
       <main id="main">
         {/* Cinematic Hero Banner */}
         <section className="relative isolate overflow-hidden text-white">
           <div className="absolute inset-0 -z-20">
-            <Image
-              src="/images/banners/treatments.webp"
-              alt="Comprehensive dental operatory suite at Dr. Sneha-The Dental Studio, Wadgaon Sheri, Pune"
-              fill
-              className="object-cover object-center"
-              priority
-            />
+            <picture className="absolute inset-0 block h-full w-full">
+              <source
+                media="(max-width: 767px)"
+                srcSet="/images/banners/treatments-mobile.webp"
+                type="image/webp"
+              />
+              <source
+                media="(min-width: 768px)"
+                srcSet="/images/banners/treatments.webp"
+                type="image/webp"
+              />
+              <img
+                src="/images/banners/treatments.webp"
+                alt="Comprehensive dental operatory suite at Dr. Sneha-The Dental Studio, Wadgaon Sheri, Pune"
+                fetchPriority="high"
+                decoding="async"
+                className="h-full w-full object-cover object-center"
+              />
+            </picture>
           </div>
           <div
             className="absolute inset-0 -z-10"

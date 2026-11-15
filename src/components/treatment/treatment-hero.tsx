@@ -14,14 +14,25 @@ export default function TreatmentHero({ t }: { t: Treatment }) {
       <div className="relative flex items-center overflow-hidden text-white">
         {/* Background Image: Clinical Treatment Banner Photo */}
         <div className="absolute inset-0 -z-20">
-          <Image
-            src="/images/treatments/general-hero-banner.webp"
-            alt={`${headingTitle} at Dr. Sneha-The Dental Studio Wadgaon Sheri Pune`}
-            fill
-            priority
-            sizes="100vw"
-            className="object-cover object-right sm:object-center lg:object-[82%_center]"
-          />
+          <picture className="absolute inset-0 block h-full w-full">
+            <source
+              media="(max-width: 767px)"
+              srcSet="/images/treatments/general-hero-banner-mobile.webp"
+              type="image/webp"
+            />
+            <source
+              media="(min-width: 768px)"
+              srcSet="/images/treatments/general-hero-banner.webp"
+              type="image/webp"
+            />
+            <img
+              src="/images/treatments/general-hero-banner.webp"
+              alt={`${headingTitle} at Dr. Sneha-The Dental Studio Wadgaon Sheri Pune`}
+              fetchPriority="high"
+              decoding="async"
+              className="h-full w-full object-cover object-right sm:object-center lg:object-[82%_center]"
+            />
+          </picture>
         </div>
 
         {/* Cinematic Overlay: Fresh, luminous Dental Studio brand teal gradient */}

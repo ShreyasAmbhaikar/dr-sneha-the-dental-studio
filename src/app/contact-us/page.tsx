@@ -79,6 +79,20 @@ const COMMUTE_HUBS = [
 export default function ContactUsPage() {
   return (
     <>
+      <link
+        rel="preload"
+        as="image"
+        href="/images/banners/contact-mobile.webp"
+        media="(max-width: 767px)"
+        fetchPriority="high"
+      />
+      <link
+        rel="preload"
+        as="image"
+        href="/images/banners/contact.webp"
+        media="(min-width: 768px)"
+        fetchPriority="high"
+      />
       <JsonLd data={pageGraph({ type: "ContactPage", path: "/contact-us", name: title, description, crumb: "Contact Us" })} />
       <Header />
 
@@ -87,13 +101,25 @@ export default function ContactUsPage() {
         <section className="relative isolate overflow-hidden text-white">
           {/* Background Clinic Image with brand teal overlay */}
           <div className="absolute inset-0 -z-20">
-            <Image
-              src="/images/banners/contact.webp"
-              alt="Dr. Sneha-The Dental Studio dental clinic reception in Wadgaon Sheri, Pune"
-              fill
-              className="object-cover object-center"
-              priority
-            />
+            <picture className="absolute inset-0 block h-full w-full">
+              <source
+                media="(max-width: 767px)"
+                srcSet="/images/banners/contact-mobile.webp"
+                type="image/webp"
+              />
+              <source
+                media="(min-width: 768px)"
+                srcSet="/images/banners/contact.webp"
+                type="image/webp"
+              />
+              <img
+                src="/images/banners/contact.webp"
+                alt="Dr. Sneha-The Dental Studio dental clinic reception in Wadgaon Sheri, Pune"
+                fetchPriority="high"
+                decoding="async"
+                className="h-full w-full object-cover object-center"
+              />
+            </picture>
           </div>
           <div
             className="absolute inset-0 -z-10"

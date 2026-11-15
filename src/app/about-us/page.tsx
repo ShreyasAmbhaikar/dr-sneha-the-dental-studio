@@ -142,6 +142,20 @@ const CLINIC_VALUES = [
 export default function AboutUsPage() {
   return (
     <>
+      <link
+        rel="preload"
+        as="image"
+        href="/images/banners/about-mobile.webp"
+        media="(max-width: 767px)"
+        fetchPriority="high"
+      />
+      <link
+        rel="preload"
+        as="image"
+        href="/images/banners/about.webp"
+        media="(min-width: 768px)"
+        fetchPriority="high"
+      />
       <JsonLd data={pageGraph({ type: "AboutPage", path: "/about-us", name: title, description, crumb: "About Us" })} />
       <Header />
       <main id="main">
@@ -149,13 +163,25 @@ export default function AboutUsPage() {
         <section className="relative isolate overflow-hidden text-white">
           {/* Background Clinic Image with dark dental teal overlay */}
           <div className="absolute inset-0 -z-20">
-            <Image
-              src="/images/banners/about.webp"
-              alt="Interior of Dr. Sneha-The Dental Studio dental clinic in Wadgaon Sheri, Pune"
-              fill
-              className="object-cover object-center"
-              priority
-            />
+            <picture className="absolute inset-0 block h-full w-full">
+              <source
+                media="(max-width: 767px)"
+                srcSet="/images/banners/about-mobile.webp"
+                type="image/webp"
+              />
+              <source
+                media="(min-width: 768px)"
+                srcSet="/images/banners/about.webp"
+                type="image/webp"
+              />
+              <img
+                src="/images/banners/about.webp"
+                alt="Interior of Dr. Sneha-The Dental Studio dental clinic in Wadgaon Sheri, Pune"
+                fetchPriority="high"
+                decoding="async"
+                className="h-full w-full object-cover object-center"
+              />
+            </picture>
           </div>
           <div
             className="absolute inset-0 -z-10"

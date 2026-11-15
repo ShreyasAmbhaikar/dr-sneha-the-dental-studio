@@ -30,6 +30,20 @@ export const metadata: Metadata = {
 export default function Home() {
   return (
     <>
+      <link
+        rel="preload"
+        as="image"
+        href="/images/hero-patient-mobile.webp"
+        media="(max-width: 1023px)"
+        fetchPriority="high"
+      />
+      <link
+        rel="preload"
+        as="image"
+        href="/images/hero-patient-hd.webp"
+        media="(min-width: 1024px)"
+        fetchPriority="high"
+      />
       <JsonLd data={homeGraph()} />
       <Header />
       <main id="main">
