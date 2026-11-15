@@ -2,8 +2,10 @@ import type { MetadataRoute } from "next";
 import { absoluteUrl } from "@/lib/site";
 import { treatmentPath, treatments } from "@/lib/treatments";
 
+export const dynamic = "force-static";
+
 // Content dates are fixed (not "now") so lastmod only changes when content does.
-const SITE_UPDATED = new Date("2026-11-07");
+const SITE_UPDATED = new Date("2026-11-14");
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [

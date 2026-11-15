@@ -23,8 +23,8 @@ export default function Technology() {
             for Better Care
           </h2>
           <p className="mt-3.5 max-w-[480px] text-[15.5px] leading-[25px] text-ink sm:mt-4 lg:text-[17.5px]">
-            We use state-of-the-art equipment and the latest dental technology to ensure precise diagnosis,
-            comfortable treatment and lasting results.
+            At our Wadgaon Sheri clinic, digital X-rays, laser dentistry and intraoral scanning support precise
+            diagnosis, comfortable treatment and lasting results.
           </p>
 
           <ul className="mt-6 grid grid-cols-2 gap-y-5 -ml-2 sm:-ml-8 lg:-ml-9 sm:grid-cols-4 sm:mt-7 lg:max-w-[540px]">

@@ -36,15 +36,15 @@ Treat bands as **relative priorities**, not forecasts.
 | Keyword | Page |
 | --- | --- |
 | dentist in wadgaon sheri; dental clinic in wadgaon sheri; vadgaon sheri dentist | `/` (home) |
-| root canal treatment in wadgaon sheri; root canal treatment cost in pune; root canal near me | `/treatments/root-canal-treatment` |
-| dental implants in wadgaon sheri; dental implant cost in pune; dental implants near me | `/treatments/dental-implants` |
-| braces in wadgaon sheri; braces cost in pune; braces near me; orthodontist near me | `/treatments/braces` |
-| clear aligners in pune; clear aligners wadgaon sheri | `/treatments/clear-aligners` |
-| teeth whitening wadgaon sheri; teeth whitening in pune / cost | `/treatments/teeth-whitening` |
-| kids dentist wadgaon sheri; pediatric dentist in pune / near me | `/treatments/kids-dentistry` |
-| emergency dentist wadgaon sheri / pune / near me | `/treatments/emergency-dental-care` |
-| wisdom tooth removal cost in pune; near me | `/treatments/wisdom-tooth-removal` |
-| cosmetic dentist wadgaon sheri / near me | `/treatments/smile-makeover` |
+| root canal treatment in wadgaon sheri; root canal treatment cost in pune; root canal near me | `/treatments/root-canal-treatment-in-wadgaon-sheri` |
+| dental implants in wadgaon sheri; dental implant cost in pune; dental implants near me | `/treatments/dental-implants-in-wadgaon-sheri` |
+| braces in wadgaon sheri; braces cost in pune; braces near me; orthodontist near me | `/treatments/braces-in-wadgaon-sheri` |
+| clear aligners in pune; clear aligners wadgaon sheri | `/treatments/clear-aligners-in-pune` |
+| teeth whitening wadgaon sheri; teeth whitening in pune / cost | `/treatments/teeth-whitening-in-wadgaon-sheri` |
+| kids dentist wadgaon sheri; pediatric dentist in pune / near me | `/treatments/kids-dentist-in-wadgaon-sheri` |
+| emergency dentist wadgaon sheri / pune / near me | `/treatments/emergency-dentist-in-pune` |
+| wisdom tooth removal cost in pune; near me | `/treatments/wisdom-tooth-removal-in-pune` |
+| cosmetic dentist wadgaon sheri / near me | `/treatments/smile-makeover-in-pune` |
 | dentist in kharadi; dental clinic in kharadi | `/dentist-in-kharadi` |
 | dentist in viman nagar; dental clinic in viman nagar | `/dentist-in-viman-nagar` |
 | dentist in kalyani nagar | `/dentist-in-kalyani-nagar` |

@@ -14,50 +14,50 @@ interface GalleryImage {
 const GALLERY_IMAGES: GalleryImage[] = [
   {
     id: "operatory",
-    src: "/images/clinic.webp",
+    src: "/images/clinic/dental-operatory.webp",
     title: "Modern Dental Operatory",
     spanClass: "lg:col-span-8",
   },
   {
-    id: "dr-sneha",
-    src: "/images/dr-sneha-sardar.webp",
-    title: "Dr. Sneha Sardar, BDS",
+    id: "entrance",
+    src: "/images/clinic/clinic-entrance.webp",
+    title: "Clinic Entrance & Reception Door",
     spanClass: "lg:col-span-4",
   },
   {
-    id: "aligners",
-    src: "/images/transformations/aligners-after.jpg",
-    title: "Clear Aligner Orthodontics",
+    id: "reception",
+    src: "/images/clinic/reception-desk.webp",
+    title: "Welcoming Reception Desk",
     spanClass: "lg:col-span-4",
   },
   {
-    id: "makeover",
-    src: "/images/transformations/makeover-after.webp",
-    title: "Aesthetic Porcelain Smile Makeover",
+    id: "waiting-lounge",
+    src: "/images/clinic/waiting-lounge.webp",
+    title: "Patient Waiting Lounge",
     spanClass: "lg:col-span-8",
   },
   {
-    id: "patient-smile",
-    src: "/images/hero-patient-hd.webp",
-    title: "Radiant Patient Smile",
+    id: "sterilization",
+    src: "/images/clinic/sterilization-station.webp",
+    title: "Advanced Sterilization Station",
     spanClass: "lg:col-span-7",
   },
   {
-    id: "whitening",
-    src: "/images/transformations/whitening-after.jpg",
-    title: "In-Clinic LED Teeth Whitening",
+    id: "ambiance",
+    src: "/images/clinic/clinic-ambiance.webp",
+    title: "Soothing Clinic Interior",
     spanClass: "lg:col-span-5",
   },
   {
-    id: "bonding",
-    src: "/images/smile-after.webp",
-    title: "Cosmetic Composite Bonding",
+    id: "treatment-chair",
+    src: "/images/clinic/treatment-chair.webp",
+    title: "Ergonomic Treatment Chair",
     spanClass: "lg:col-span-6",
   },
   {
-    id: "implants",
-    src: "/images/treatments/dental-implants.webp",
-    title: "Advanced Dental Implants",
+    id: "consultation-entry",
+    src: "/images/clinic/consultation-entry.webp",
+    title: "Consultation Suite Entrance",
     spanClass: "lg:col-span-6",
   },
 ];
@@ -106,24 +106,25 @@ export default function BentoGallery() {
   return (
     <>
       {/* Bento Grid */}
-      <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-12 auto-rows-[260px] sm:auto-rows-[300px]">
+      <div className="grid grid-cols-1 gap-4.5 sm:grid-cols-2 lg:grid-cols-12 auto-rows-[320px] sm:auto-rows-[360px] lg:auto-rows-[380px]">
         {GALLERY_IMAGES.map((img, idx) => (
           <div
             key={img.id}
             onClick={() => setLightboxIndex(idx)}
             className={`group relative overflow-hidden rounded-[24px] border border-teal-900/10 bg-white shadow-xs cursor-pointer transition-all duration-300 hover:shadow-lg hover:border-teal-500/50 ${img.spanClass}`}
           >
-            {/* Clean Image Without Static Overlays */}
+            {/* Clean Image with Pristine High-Resolution Rendering */}
             <Image
               src={img.src}
               alt={img.title}
               fill
+              unoptimized
+              priority={idx < 2}
               className="object-cover object-center transition-transform duration-500 ease-out group-hover:scale-105"
-              sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
             />
 
-            {/* Dark Gradient Overlay with Title Caption */}
-            <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-950/25 to-transparent flex flex-col justify-between p-4.5 sm:p-5 z-10">
+            {/* Dark Gradient Overlay with Clean Title Heading */}
+            <div className="absolute inset-0 bg-gradient-to-t from-slate-950/85 via-slate-950/25 to-transparent flex flex-col justify-between p-4.5 sm:p-5 z-10">
               <div className="self-end rounded-full bg-black/40 p-1.5 sm:p-2 text-white backdrop-blur-md transition-transform duration-200 group-hover:scale-110">
                 <ZoomIn className="h-4 w-4" />
               </div>
@@ -187,6 +188,7 @@ export default function BentoGallery() {
                 alt={currentImage.title}
                 fill
                 priority
+                unoptimized
                 className="object-contain"
                 sizes="(max-width: 1280px) 90vw, 1200px"
               />
@@ -203,7 +205,7 @@ export default function BentoGallery() {
             </button>
           </div>
 
-          {/* Bottom Bar: Caption */}
+          {/* Bottom Bar: Heading only */}
           <div
             className="w-full max-w-3xl pb-2 text-center text-white z-20"
             onClick={(e) => e.stopPropagation()}
@@ -211,7 +213,7 @@ export default function BentoGallery() {
             <h4 className="font-display text-base sm:text-xl font-bold tracking-tight text-white">
               {currentImage.title}
             </h4>
-            <p className="mt-1 text-xs text-white/60">
+            <p className="mt-1.5 text-xs text-white/50">
               Use arrow keys or buttons to navigate • Press Esc to close
             </p>
           </div>

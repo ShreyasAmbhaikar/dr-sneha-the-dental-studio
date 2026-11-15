@@ -1,0 +1,34 @@
+# Cloudflare Pages 301 Permanent Redirects
+
+# Section aliases
+/gallery  /smile-gallery  301
+/about    /about-us       301
+/contact  /contact-us     301
+
+# Legacy treatment URLs to SEO canonical URLs
+/treatments/general-dentistry            /treatments/dental-check-up-in-wadgaon-sheri        301
+/treatments/teeth-cleaning               /treatments/teeth-cleaning-in-wadgaon-sheri        301
+/treatments/tooth-coloured-fillings      /treatments/tooth-filling-in-pune                  301
+/treatments/tooth-sensitivity            /treatments/tooth-sensitivity-treatment-in-pune    301
+/treatments/emergency-dental-care        /treatments/emergency-dental-care-in-wadgaon-sheri  301
+/treatments/kids-dentistry               /treatments/kids-dentist-in-wadgaon-sheri          301
+/treatments/root-canal-treatment         /treatments/root-canal-treatment-in-wadgaon-sheri  301
+/treatments/crowns-and-bridges           /treatments/dental-crowns-and-bridges-in-pune      301
+/treatments/dentures                     /treatments/dentures-in-pune                       301
+/treatments/full-mouth-rehabilitation    /treatments/full-mouth-rehabilitation-in-pune      301
+/treatments/dental-implants              /treatments/dental-implants-in-wadgaon-sheri        301
+/treatments/full-mouth-implants          /treatments/full-mouth-dental-implants-in-pune      301
+/treatments/wisdom-tooth-removal         /treatments/wisdom-tooth-removal-in-pune           301
+/treatments/tooth-extraction             /treatments/tooth-extraction-in-wadgaon-sheri      301
+/treatments/frenectomy                   /treatments/frenectomy-in-pune                     301
+/treatments/clear-aligners               /treatments/clear-aligners-in-pune                 301
+/treatments/braces                       /treatments/braces-treatment-in-wadgaon-sheri      301
+/treatments/tmj-treatment                /treatments/tmj-treatment-in-pune                  301
+/treatments/mouth-guards                 /treatments/night-guard-for-teeth-grinding-in-pune 301
+/treatments/teeth-whitening              /treatments/teeth-whitening-in-wadgaon-sheri        301
+/treatments/veneers                      /treatments/dental-veneers-in-pune                 301
+/treatments/smile-makeover               /treatments/smile-makeover-in-pune                 301
+/treatments/dental-bonding               /treatments/composite-bonding-in-pune              301
+/treatments/gum-treatment                /treatments/gum-treatment-in-wadgaon-sheri         301
+/treatments/laser-dentistry              /treatments/laser-dentistry-in-pune                301
+/treatments/braces-and-aligners          /treatments/clear-aligners-in-pune                 301

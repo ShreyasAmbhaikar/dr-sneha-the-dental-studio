@@ -96,8 +96,8 @@ export default function Reviews() {
         {/* Section Heading */}
         <SectionHeading
           eyebrow="Patient Reviews"
-          title="What Our Patients Say"
-          description="Real stories from real patients treated with gentle, attentive care at Dr. Sneha – The Dental Studio."
+          title="What Our Wadgaon Sheri Patients Say"
+          description="Real stories from real patients treated at Dr. Sneha – The Dental Studio, Wadgaon Sheri, Pune. Rated 4.9/5 across 284 Google reviews."
         />
 
         {/* Google Trust Pill */}

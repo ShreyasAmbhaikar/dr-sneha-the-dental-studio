@@ -46,9 +46,9 @@ export const TREATMENT_CATEGORIES: TreatmentCategory[] = [
     id: "implants-surgery",
     name: "Dental Implants & Oral Surgery",
     shortName: "Implants & Surgery",
-    badge: "Permanent Replacement",
+    badge: "Tooth Replacement",
     description:
-      "Lifetime titanium implants, full-mouth All-on-4/6 fixed arches, atraumatic wisdom tooth removals, extractions, and frenectomy.",
+      "Titanium dental implants, full-mouth All-on-4/6 fixed arches, atraumatic wisdom tooth removals, extractions, and frenectomy.",
   },
   {
     id: "orthodontics",
@@ -97,14 +97,14 @@ export type Treatment = {
   updated: string;
 };
 
-const UPDATED = "2026-11-09";
+const UPDATED = "2026-11-14";
 
 export const treatments: Treatment[] = [
   // ==========================================
   // 1. GENERAL & PREVENTIVE CARE
   // ==========================================
   {
-    slug: "general-dentistry",
+    slug: "dental-check-up-in-wadgaon-sheri",
     category: "general-preventive",
     imageKey: "general",
     name: "Dental Check-up & Consultation",
@@ -112,13 +112,13 @@ export const treatments: Treatment[] = [
     imageAlt: "Dr. Sneha performing a comprehensive dental examination and consultation in Wadgaon Sheri",
     summary:
       "Comprehensive check-ups, digital imaging, and preventive oral health care in Wadgaon Sheri.",
-    metaTitle: "Dental Check-up in Wadgaon Sheri, Pune | The Dental Studio",
+    metaTitle: "Dental Check-up in Wadgaon Sheri, Pune",
     metaDescription:
-      "Complete dental check-up in Wadgaon Sheri by Dr. Sneha Sardar (BDS). Digital diagnosis, preventive oral care & transparent treatment plans. Open till 9:30 PM.",
+      "Dental check-up in Wadgaon Sheri, Pune with Dr. Sneha Sardar (BDS): digital X-rays, clear treatment plans and gentle family care. Open till 9:30 PM and Sundays.",
     h1Lead: "Everyday dental care for",
     h1Accent: "Healthy, Lasting Smiles",
     tagline:
-      "Prevention is the kindest dentistry. From routine check-ups to early detection, we spot minor issues early so they never turn into painful or costly emergencies.",
+      "Prevention is the kindest dentistry. From routine check-ups to early detection, we spot minor issues early so they are less likely to become painful or costly emergencies.",
     procedureType: "NoninvasiveProcedure",
     bodyLocation: "Teeth, gums, and oral cavity",
     facts: {
@@ -128,8 +128,8 @@ export const treatments: Treatment[] = [
       recovery: "Immediate return to routine activities",
     },
     overview: [
-      "A <strong>comprehensive dental check-up and consultation</strong> forms the bedrock of lifelong oral health. At <strong>Dr. Sneha – The Dental Studio</strong> in Wadgaon Sheri, our routine evaluations encompass a systematic assessment of every tooth, gum margins, bite alignment, and underlying jawbone health using <strong>low-dose digital diagnostics</strong>. Conveniently situated at Swaraj Complex, Opp. Datta Mandir, our clinic is easily accessible for families and working professionals visiting from Wadgaon Sheri, Kalyani Nagar, Viman Nagar, and Chandan Nagar.",
-      "Every visit begins with unhurried listening. <strong>Dr. Sneha Sardar (BDS)</strong> reviews your dental history, displays your intraoral findings on screen, and explains preventative care paths with complete transparency. As a dedicated family dentist in Wadgaon Sheri, our focus is stopping dental decay, tartar accumulation, and enamel wear early, ensuring you retain your natural teeth for a lifetime without unnecessary invasive procedures.",
+      "A <strong>dental check-up and consultation</strong> is the foundation of lifelong oral health: a systematic look at your teeth, gums, bite and jawbone, with low-dose digital X-rays only when needed. At <strong>Dr. Sneha-The Dental Studio</strong> in Wadgaon Sheri, Pune, families and working professionals from Kharadi, Viman Nagar and Kalyani Nagar visit us for check-ups that catch problems early.",
+      "<strong>Dr. Sneha Sardar (BDS)</strong> shows your findings on screen with an intraoral camera and explains every option clearly. A check-up often leads to <strong><a href=\"/treatments/teeth-cleaning-in-wadgaon-sheri\">teeth cleaning</a></strong> or a <strong><a href=\"/treatments/tooth-filling-in-pune\">tooth-coloured filling</a></strong>, and you can <strong><a href=\"/contact-us\">book a consultation</a></strong> whenever it suits you.",
     ],
     takeaways: [
       "Thorough 6-month check-ups detect hidden cavities and gum infections early",
@@ -148,7 +148,7 @@ export const treatments: Treatment[] = [
       { title: "Comprehensive clinical examination", text: "Systematic evaluation of teeth surfaces, restorations, gum pocket depths, bite alignment, and soft tissues.", duration: "10–15 min" },
       { title: "Low-dose digital radiography", text: "Targeted digital X-rays taken only when clinically necessary to inspect root structures and interdental bone.", duration: "5 min" },
       { title: "Intraoral review & discussion", text: "Visual walkthrough of your teeth on high-resolution displays with Dr. Sneha, explaining conditions in plain language.", duration: "10 min" },
-      { title: "Personalised preventive plan", text: "Clear, transparent guidance on necessary treatments, brushing techniques, and preventative schedules with zero pressure.", duration: "10 min" },
+      { title: "Personalised preventive plan", text: "Clear, transparent guidance on necessary treatments, brushing techniques, and preventative schedules with no pressure.", duration: "10 min" },
     ],
     benefits: [
       { title: "Early decay detection", text: "Intercept cavities in early enamel stages before infection reaches the sensitive pulp nerve chamber." },
@@ -173,26 +173,27 @@ export const treatments: Treatment[] = [
     ],
     faqs: [
       { q: "How often should I visit a dentist in Wadgaon Sheri for a check-up?", a: "Dental associations worldwide and Dr. Sneha recommend a routine examination every 6 months for healthy adults and children. Patients with active gum disease, diabetes, or orthodontic braces may benefit from visits every 3 to 4 months." },
-      { q: "What is the cost of a dental check-up and consultation in Pune?", a: "A standard dental consultation in Pune typically ranges between ₹300 and ₹600, depending on diagnostic requirements such as digital X-rays (IOPA). At The Dental Studio, we provide transparent estimates upfront before initiating any procedure." },
+      { q: "What is the cost of a dental check-up and consultation in Pune?", a: "A standard dental consultation in Pune typically ranges between ₹300 and ₹600, depending on diagnostic requirements such as digital X-rays (IOPA). At Dr. Sneha-The Dental Studio, we provide transparent estimates upfront before initiating any procedure." },
       { q: "Are digital dental X-rays safe?", a: "Yes, extremely safe. Our modern digital radiography system emits up to 80% to 90% less radiation than traditional dental film, capturing high-resolution images in seconds with minimal exposure." },
       { q: "How do I choose the right dental clinic in Wadgaon Sheri for my family?", a: "Look for a clinic registered with the State Dental Council, strict hospital-grade Class-B autoclave sterilisation, verified patient reviews, transparent pricing, and convenient evening or Sunday hours that accommodate family schedules." },
-      { q: "Is a routine dental examination painful?", a: "Not at all. A routine dental check-up is entirely non-invasive and painless. Dr. Sneha performs a visual inspection with gentle mouth mirrors and dental probes without causing discomfort." },
+      { q: "Is a routine dental examination painful?", a: "Not at all. A routine dental check-up is entirely non-invasive and comfortable. Dr. Sneha performs a visual inspection with gentle mouth mirrors and dental probes without causing discomfort." },
+      { q: "What happens at my first dental check-up in Wadgaon Sheri?", a: "Dr. Sneha reviews your dental and medical history, examines your teeth, gums and bite, and takes digital X-rays only when they are needed. Your findings are shown on screen, your options are explained in plain language, and you decide the next step with no pressure. A first visit usually takes under an hour." },
     ],
     updated: UPDATED,
   },
 
   {
-    slug: "teeth-cleaning",
+    slug: "teeth-cleaning-in-wadgaon-sheri",
     category: "general-preventive",
     imageKey: "general",
     name: "Teeth Cleaning & Scaling",
     cardTitle: "Teeth Cleaning\n& Scaling",
-    imageAlt: "Ultrasonic scaler gently cleaning teeth and removing tartar at Dr. Sneha Dental Studio Wadgaon Sheri",
+    imageAlt: "Ultrasonic scaler gently cleaning teeth and removing tartar at Dr. Sneha-The Dental Studio Wadgaon Sheri",
     summary:
       "Gentle ultrasonic teeth cleaning and polishing to eliminate hardened tartar, stains, and bad breath.",
-    metaTitle: "Teeth Cleaning in Wadgaon Sheri, Pune | The Dental Studio",
+    metaTitle: "Teeth Cleaning in Wadgaon Sheri, Pune",
     metaDescription:
-      "Professional ultrasonic teeth cleaning in Wadgaon Sheri by Dr. Sneha Sardar. Clear hardened tartar, coffee stains & bad breath safely. Open till 9:30 PM.",
+      "Teeth cleaning and scaling in Wadgaon Sheri, Pune by Dr. Sneha Sardar (BDS): remove tartar and stains gently. Cost guide inside; evenings till 9:30 PM.",
     h1Lead: "Fresh breath and healthy gums with",
     h1Accent: "Gentle Teeth Cleaning & Scaling",
     tagline:
@@ -206,13 +207,13 @@ export const treatments: Treatment[] = [
       recovery: "Immediate return to normal eating",
     },
     overview: [
-      "Over time, saliva minerals crystallise soft dental plaque into <strong>hardened tartar (calculus)</strong> that binds stubbornly to tooth enamel and creeps beneath the gumline. Because tartar cannot be removed by home brushing, professional teeth cleaning in Wadgaon Sheri is essential to prevent gingivitis, gum recession, and underlying bone loss. At <strong>Dr. Sneha – The Dental Studio</strong>, our clinic serves patients from Wadgaon Sheri, Kharadi, Chandan Nagar, and Viman Nagar seeking fresh breath and firm, healthy gums.",
-      "Our practice uses advanced <strong>piezoelectric ultrasonic scalers</strong> that produce fine micro-vibrations cushioned by an aerosol-controlled chilled water mist. This dislodges hardened calculus effortlessly without scraping, thinning, or damaging your natural enamel. Every scaling session concludes with <strong>gentle prophylactic polishing</strong> to smoothen tooth surfaces, making it harder for new plaque and tea or coffee stains to adhere.",
+      "Over time, plaque hardens into <strong>tartar (calculus)</strong>, which brushing cannot remove and which irritates the gums. Professional <strong>teeth cleaning in Wadgaon Sheri</strong> removes it before it leads to gum disease and bone loss. At <strong>Dr. Sneha-The Dental Studio</strong> in Pune, we serve patients from Kharadi, Viman Nagar and Chandan Nagar who want fresh breath and healthy gums.",
+      "<strong>Dr. Sneha Sardar (BDS)</strong> uses a piezoelectric ultrasonic scaler with water cooling, followed by gentle polishing to leave teeth smooth. If gums stay inflamed, <strong><a href=\"/treatments/gum-treatment-in-wadgaon-sheri\">gum treatment</a></strong> may follow, and a six-monthly <strong><a href=\"/treatments/dental-check-up-in-wadgaon-sheri\">dental check-up</a></strong> keeps things on track. You can <strong><a href=\"/contact-us\">book a consultation</a></strong> any time.",
     ],
     takeaways: [
       "Removes hardened yellow calculus deposits and stubborn tea, coffee, or tobacco stains",
       "Stops bleeding gums and eliminates chronic bad breath (halitosis) at the source",
-      "Zero enamel damage — ultrasonic vibrations selectively target tartar, protecting tooth enamel",
+      "Enamel-safe cleaning — ultrasonic vibrations selectively target tartar, protecting tooth enamel",
       "Finished with medical-grade paste polishing for a glass-smooth, plaque-resistant feel",
     ],
     signsHeading: "Signs you need professional teeth cleaning in Pune",
@@ -255,22 +256,23 @@ export const treatments: Treatment[] = [
       { q: "Will ultrasonic scaling damage my natural tooth enamel?", a: "Not at all. Ultrasonic scalers operate using blunt, rounded micro-tips that vibrate at 25,000 to 30,000 Hz. They dislodge brittle tartar through cavitation waves without cutting, scratching, or thinning dental enamel." },
       { q: "How often should I get teeth cleaning done?", a: "Every 6 months is the standard recommendation for most adults. Individuals with active gum disease, tobacco habits, or fixed orthodontic braces may require scaling every 3 to 4 months to prevent plaque accumulation." },
       { q: "Is teeth cleaning the same as teeth whitening?", a: "No. Teeth cleaning (scaling and polishing) is a therapeutic health procedure that removes bacterial tartar and external stains. Teeth whitening (bleaching) is an aesthetic cosmetic procedure that lightens the internal shade of your enamel." },
+      { q: "What happens during a teeth cleaning appointment in Wadgaon Sheri?", a: "Dr. Sneha first checks your teeth and gums, then removes tartar with an ultrasonic scaler, cleans between teeth and polishes away surface stains. Most patients feel only light vibration and water spray. A routine cleaning usually takes 30 to 45 minutes, and you can return to your day straight away." },
     ],
     updated: UPDATED,
   },
 
   {
-    slug: "tooth-coloured-fillings",
+    slug: "tooth-filling-in-pune",
     category: "general-preventive",
     imageKey: "general",
     name: "Tooth-Coloured Composite Fillings",
     cardTitle: "Tooth-Coloured\nFillings",
-    imageAlt: "Seamless tooth-coloured composite resin filling restoring a decayed tooth at Dr. Sneha Dental Studio",
+    imageAlt: "Seamless tooth-coloured composite resin filling restoring a decayed tooth at Dr. Sneha-The Dental Studio",
     summary:
       "Natural tooth-coloured composite fillings to repair cavities invisibly, safely, and durably.",
-    metaTitle: "Tooth-Coloured Fillings in Pune | Wadgaon Sheri Clinic",
+    metaTitle: "Tooth Filling in Pune | Wadgaon Sheri",
     metaDescription:
-      "Seamless composite tooth fillings in Wadgaon Sheri, Pune by Dr. Sneha Sardar. Fix cavities and chipped enamel in 1 gentle visit. Metal-free & long-lasting.",
+      "Tooth filling in Pune at our Wadgaon Sheri clinic: tooth-coloured, mercury-free composite fillings by Dr. Sneha Sardar (BDS). See cost, process and book.",
     h1Lead: "Invisible cavity repair with",
     h1Accent: "Tooth-Coloured Composite Fillings",
     tagline:
@@ -280,15 +282,15 @@ export const treatments: Treatment[] = [
     facts: {
       duration: "30–45 min",
       visits: "1 visit",
-      comfort: "Gentle local numbing, zero pain",
+      comfort: "Gentle local numbing, minimal discomfort",
       recovery: "Chew normally once anesthesia fades",
     },
     overview: [
-      "Tooth decay begins when oral bacteria ferment food carbohydrates, producing acids that demineralise enamel and dentin. When caught in early to moderate stages, removing the softened decay and placing an aesthetic <strong>tooth-coloured composite filling</strong> preserves the living nerve, protecting your tooth from requiring a root canal treatment or crown. At <strong>Dr. Sneha – The Dental Studio</strong> in Wadgaon Sheri, we treat cavities for children and adults from Wadgaon Sheri, Viman Nagar, Kharadi, and Pune East.",
-      "We exclusively use high-strength, <strong>biocompatible</strong> <strong>nano-hybrid composite resins</strong>. Unlike traditional silver amalgam fillings that require aggressive cutting of healthy tooth structure, composite resins bond micromechanically to natural enamel walls. Custom shade-matched to your surrounding teeth, the filling is cured in seconds using a high-intensity LED light, restoring natural aesthetics and chewing strength in a single appointment.",
+      "Tooth decay starts when bacterial acids soften enamel. Caught early, a <strong>tooth-coloured composite filling</strong> removes only the damaged part and can help you avoid a root canal or crown. At <strong>Dr. Sneha-The Dental Studio</strong> in Wadgaon Sheri, Pune, we treat cavities for children and adults from Viman Nagar, Kharadi and Kalyani Nagar, so a <strong>tooth filling in Pune</strong> is close to home.",
+      "<strong>Dr. Sneha Sardar (BDS)</strong> uses biocompatible, mercury-free nano-hybrid composite matched to your tooth shade and hardened in seconds with an LED curing light, usually in one appointment. If decay reaches the nerve, a <strong><a href=\"/treatments/root-canal-treatment-in-wadgaon-sheri\">root canal treatment</a></strong> may be advised instead; you can <strong><a href=\"/contact-us\">book a consultation</a></strong> to find out.",
     ],
     takeaways: [
-      "100% metal-free, mercury-free, and biologically compatible with oral tissues",
+      "Metal-free, mercury-free, and biologically compatible with oral tissues",
       "Custom shade-matching blends seamlessly into your natural tooth colour",
       "Minimally invasive preparation preserves maximum healthy natural tooth structure",
       "Hardens instantly under LED curing light, allowing same-day chewing function",
@@ -310,7 +312,7 @@ export const treatments: Treatment[] = [
       { title: "Natural tooth aesthetics", text: "Completely invisible even when laughing or speaking under bright direct lighting." },
       { title: "Structural reinforcement", text: "Bonds directly to remaining tooth walls, helping prevent future fractures or cracks." },
       { title: "Low thermal conductivity", text: "Insulates the tooth nerve from sudden hot and cold temperature extremes, unlike metal fillings." },
-      { title: "Immediate functional use", text: "Cures rock-solid instantly; no need to wait 24 hours before chewing soft meals." },
+      { title: "Immediate functional use", text: "Hardens within seconds under LED light; no need to wait 24 hours before chewing soft meals." },
     ],
     aftercare: [
       { when: "First 1–2 hours", text: "Wait until local anaesthetic numbness completely subsides before chewing hot food to prevent cheek biting." },
@@ -331,24 +333,25 @@ export const treatments: Treatment[] = [
       { q: "How much does a tooth-coloured composite filling cost in Pune?", a: "In Pune, composite tooth fillings typically range from ₹1,200 to ₹3,000 per tooth, depending on cavity depth, the number of tooth surfaces involved, and whether front aesthetic layering is needed. Dr. Sneha provides a transparent estimate prior to treatment." },
       { q: "How long do tooth-coloured composite fillings last?", a: "With good oral hygiene, daily flossing, and regular 6-month check-ups, high-grade nano-hybrid composite fillings typically last 7 to 10+ years. They can also be easily polished or repaired if minor wear occurs." },
       { q: "Can I replace my old silver amalgam fillings with composite?", a: "Yes. Many patients in our Wadgaon Sheri clinic choose to safely replace old dark amalgam fillings with tooth-coloured composite to eliminate grey margins, prevent micro-fractures, and achieve a bright, natural smile." },
-      { q: "Will getting a tooth filling hurt?", a: "No. With gentle localized numbing, the procedure is completely comfortable and pain-free. Most patients feel only slight pressure while the tooth is being prepared and restored." },
+      { q: "Will getting a tooth filling hurt?", a: "No. With gentle localized numbing, the procedure is comfortable and well managed. Most patients feel only slight pressure while the tooth is being prepared and restored." },
       { q: "Can composite fillings be used on back chewing teeth?", a: "Yes. Modern nano-hybrid composite resins possess high compressive strength and wear resistance, making them durable and reliable for heavy chewing forces on back premolars and molars." },
+      { q: "What happens during a tooth-coloured filling visit?", a: "After a gentle local numbing, the decayed part of the tooth is removed, the cavity is conditioned and the composite is placed in layers, shaped to your bite and hardened with an LED light. Most simple fillings take 30 to 45 minutes, and you can eat once the numbness wears off." },
     ],
     updated: UPDATED,
   },
 
   {
-    slug: "tooth-sensitivity",
+    slug: "tooth-sensitivity-treatment-in-pune",
     category: "general-preventive",
     imageKey: "general",
     name: "Tooth Sensitivity Treatment",
     cardTitle: "Tooth Sensitivity\nTreatment",
-    imageAlt: "Dentist applying desensitising therapy to protect exposed dentin tubules at Dr. Sneha Dental Studio",
+    imageAlt: "Dentist applying desensitising therapy to protect exposed dentin tubules at Dr. Sneha-The Dental Studio",
     summary:
       "Targeted relief for sharp tooth sensitivity triggered by cold, hot, sweet, or acidic foods.",
-    metaTitle: "Tooth Sensitivity Treatment in Pune | Wadgaon Sheri Clinic",
+    metaTitle: "Tooth Sensitivity Treatment in Pune",
     metaDescription:
-      "Targeted tooth sensitivity treatment in Wadgaon Sheri, Pune by Dr. Sneha Sardar. Fast relief from sharp pain to cold, hot & sweet foods. Open till 9:30 PM.",
+      "Tooth sensitivity treatment in Pune by Dr. Sneha Sardar (BDS): find the cause and get lasting relief from cold and sweet triggers. Wadgaon Sheri clinic.",
     h1Lead: "Enjoy hot and cold foods again with",
     h1Accent: "Targeted Tooth Sensitivity Relief",
     tagline:
@@ -362,13 +365,13 @@ export const treatments: Treatment[] = [
       recovery: "Immediate comfort",
     },
     overview: [
-      "<strong>Dentin hypersensitivity</strong> occurs when the protective outer enamel layer wears thin or gums recede, uncovering <strong>microscopic dentinal tubules</strong> that lead directly to the tooth's living nerve pulp. When hot, freezing cold, sweet, or acidic foods touch these open channels, fluid movements trigger a sharp, shooting jolt of pain. At <strong>Dr. Sneha – The Dental Studio</strong> in Wadgaon Sheri, we diagnose and treat tooth sensitivity for patients across Wadgaon Sheri, Kharadi, Viman Nagar, and Pune East.",
-      "Effective treatment requires addressing the root cause rather than just masking symptoms. Dr. Sneha Sardar evaluates whether your sensitivity originates from hard toothbrush abrasion, dietary acid erosion, nighttime teeth clenching (bruxism), or gum recession. Using medical-grade fluoride glazes, bio-compatible desensitising agents, or cervical composite bonding, we seal the exposed nerve tubules to deliver lasting relief without injections.",
+      "<strong>Tooth sensitivity</strong> happens when enamel wears thin or gums recede, exposing tiny channels that lead to the nerve, so hot, cold, sweet or acidic foods cause a sharp jolt. At <strong>Dr. Sneha-The Dental Studio</strong> in Wadgaon Sheri, Pune, we find the cause and treat sensitivity for patients from Kharadi, Viman Nagar and Nagar Road.",
+      "<strong>Dr. Sneha Sardar (BDS)</strong> checks for brushing wear, acid erosion, clenching and decay, then uses fluoride varnish, desensitising agents or bonding to seal exposed areas. A cavity needs a <strong><a href=\"/treatments/tooth-filling-in-pune\">tooth-coloured filling</a></strong>; clenching may need a <strong><a href=\"/treatments/night-guard-for-teeth-grinding-in-pune\">custom night guard</a></strong>. You can <strong><a href=\"/contact-us\">book a consultation</a></strong> for lasting relief.",
     ],
     takeaways: [
       "Prompt, durable relief from sharp sensitivity to cold water, hot tea, and sweet foods",
       "Seals exposed microscopic tubules and remineralises weakened cervical enamel",
-      "100% needle-free, non-invasive in-clinic application with immediate comfort",
+      "Needle-free, non-invasive in-clinic application with immediate comfort",
       "Tailored guidance on correct brushing pressure, soft brushes, and protective night guards",
     ],
     signsHeading: "Common causes of tooth sensitivity in adults",
@@ -387,7 +390,7 @@ export const treatments: Treatment[] = [
     benefits: [
       { title: "Eat & drink with freedom", text: "Enjoy your favourite hot chai, coffee, and chilled beverages without anticipating sharp pain." },
       { title: "Protects cervical tooth roots", text: "Prevents shallow enamel wear grooves from deepening into the inner pulp nerve chamber." },
-      { title: "Quick, needle-free procedure", text: "Standard in-clinic desensitisation requires zero drilling and zero injections." },
+      { title: "Quick, needle-free procedure", text: "Standard in-clinic desensitisation typically needs no drilling and no injections." },
       { title: "Strengthens vulnerable enamel", text: "Deposits essential minerals into micro-porous enamel to resist dietary acid erosion." },
     ],
     aftercare: [
@@ -411,12 +414,13 @@ export const treatments: Treatment[] = [
       { q: "Is in-clinic sensitivity treatment permanent?", a: "In-clinic sealants and composite bonding deliver long-lasting relief that can endure for months to years. Maintaining gentle brushing habits and using soft bristles prevents the tubules from re-opening." },
       { q: "How does in-clinic treatment differ from sensitive toothpaste?", a: "Desensitising toothpastes take 2 to 4 weeks of consistent use to calm nerve endings. In-clinic treatments mechanically plug and seal the exposed microscopic tubules immediately, providing faster, more robust relief." },
       { q: "Could my tooth sensitivity be a sign of needing a root canal?", a: "Brief sensitivity that disappears seconds after the cold trigger is removed is usually dentin hypersensitivity. However, if pain lingers for minutes, throbs spontaneously, or hurts with heat, the nerve may be inflamed, requiring root canal evaluation." },
+      { q: "What happens at a tooth sensitivity appointment?", a: "Dr. Sneha asks when the sensitivity occurs, examines your teeth and gums and may take an X-ray to rule out decay, cracks or gum recession. Treatment is then matched to the cause, from fluoride varnish and desensitising agents to bonding or a night guard, and is usually completed in one or two short visits." },
     ],
     updated: UPDATED,
   },
 
   {
-    slug: "emergency-dental-care",
+    slug: "emergency-dentist-in-pune",
     category: "general-preventive",
     imageKey: "general",
     name: "Emergency Dental Care",
@@ -424,9 +428,9 @@ export const treatments: Treatment[] = [
     imageAlt: "Dr. Sneha providing prompt emergency dental care for severe toothache in Wadgaon Sheri Pune",
     summary:
       "Same-day emergency dental relief for severe toothache, dental trauma, swelling, or broken teeth.",
-    metaTitle: "Emergency Dentist in Pune | Same-Day Relief in Wadgaon Sheri",
+    metaTitle: "Emergency Dentist Wadgaon Sheri, Pune",
     metaDescription:
-      "Urgent dental care in Wadgaon Sheri, Pune by Dr. Sneha Sardar. Same-day relief for toothache, broken teeth & swelling. Open evening hours till 9:30 PM.",
+      "Emergency dentist in Wadgaon Sheri, Pune: same-day care for toothache, swelling and broken teeth with Dr. Sneha Sardar (BDS). Call ahead; open till 9:30 PM.",
     h1Lead: "Fast, compassionate relief for",
     h1Accent: "Urgent Dental Emergencies",
     tagline:
@@ -440,8 +444,8 @@ export const treatments: Treatment[] = [
       recovery: "Rapid relief following stabilization",
     },
     overview: [
-      "An acute toothache, knocked-out tooth, facial swelling, or dental trauma requires urgent, skilled clinical care. Postponing emergency dental treatment can allow localized bacterial infections to spread into deeper facial spaces or lead to permanent tooth loss. At <strong>Dr. Sneha – The Dental Studio</strong> in Wadgaon Sheri, Pune, we prioritize <strong>urgent dental emergencies</strong> with <strong>same-day priority slots</strong>, welcoming patients from Wadgaon Sheri, Kharadi bypass, Viman Nagar, and Kalyani Nagar.",
-      "Led by <strong>Dr. Sneha Sardar (BDS)</strong>, our clinic is equipped with digital radiography, gentle localized anaesthesia, and rotary equipment to stabilize emergencies swiftly. With clinic hours open until 9:30 PM from Monday to Saturday and dedicated Sunday morning hours, working professionals and families do not have to suffer through the night or compromise work hours to get emergency pain relief.",
+      "A severe toothache, facial swelling, a knocked-out tooth or a broken tooth needs urgent care, because delay can let infection spread or cost you the tooth. At <strong>Dr. Sneha-The Dental Studio</strong> in Wadgaon Sheri, Pune, we offer <strong>same-day emergency dental care</strong> wherever possible for patients from Kharadi, Viman Nagar and Kalyani Nagar.",
+      "<strong>Dr. Sneha Sardar (BDS)</strong> uses digital X-rays, gentle local anaesthesia and rotary equipment to relieve pain and stabilise the tooth, often with a follow-up <strong><a href=\"/treatments/root-canal-treatment-in-wadgaon-sheri\">root canal treatment</a></strong> or <strong><a href=\"/treatments/tooth-extraction-in-pune\">tooth extraction</a></strong>. Please call ahead: we are open evenings until 9:30 PM but are not a 24-hour service. You can also <strong><a href=\"/contact-us\">book a consultation</a></strong>.",
     ],
     takeaways: [
       "Same-day priority emergency appointments to eliminate severe pain promptly",
@@ -484,17 +488,19 @@ export const treatments: Treatment[] = [
       "Uncontrolled bleeding that persists after continuous firm pressure",
     ],
     faqs: [
-      { q: "How quickly can I see an emergency dentist in Wadgaon Sheri?", a: "At The Dental Studio, we reserve dedicated daily emergency buffer slots. If you are experiencing severe pain, swelling, or dental trauma, call our emergency helpline (+91 74981 60682) and we will accommodate you the same day." },
+      { q: "How quickly can I see an emergency dentist in Wadgaon Sheri?", a: "At Dr. Sneha-The Dental Studio, we reserve dedicated daily emergency buffer slots. If you are experiencing severe pain, swelling, or dental trauma, call our emergency helpline (+91 74981 60682) and we will accommodate you the same day." },
       { q: "What should I do if a permanent tooth is knocked out completely?", a: "Act quickly! Handle the tooth ONLY by the white crown—never touch the root. If dirty, rinse briefly in milk. Do not scrub it. Place it in a container of cold milk or physiological saline, and bring it to our clinic within 30 to 60 minutes for the highest re-implantation success rate." },
       { q: "What is considered a true dental emergency?", a: "True dental emergencies include severe unmanageable toothache, facial or gum swelling with fever, an avulsed (knocked-out) tooth, a cracked tooth with exposed bleeding nerve, or continuous oral bleeding following trauma." },
       { q: "Are emergency dental appointments available in the evening in Pune?", a: "Yes. Our Wadgaon Sheri clinic is open until 9:30 PM from Monday to Saturday, providing working professionals and families access to emergency care without waiting until the next morning." },
       { q: "What should I do for a severe toothache at night before seeing a dentist?", a: "Rinse gently with lukewarm salt water, keep your head elevated with an extra pillow to reduce throbbing blood pressure, take an over-the-counter analgesic like paracetamol or ibuprofen (if medically safe for you), and contact our clinic for a priority morning visit." },
+      { q: "What is the cost of emergency dental treatment in Pune?", a: "An emergency examination with an X-ray typically costs ₹300–₹600. Treatment is then priced by what you need: a simple extraction generally ₹1,000–₹2,500, a composite filling ₹1,200–₹3,000 and a root canal ₹4,500–₹8,500 in Pune. We explain the options and a clear estimate before starting any procedure." },
+      { q: "What should I bring to an emergency dental visit?", a: "Bring a list of any medicines you take, details of allergies or medical conditions, and any earlier dental X-rays if you have them. If a tooth was knocked out, bring it stored in cold milk or saline. Calling ahead on +91 74981 60682 helps us prepare for your arrival." },
     ],
     updated: UPDATED,
   },
 
   {
-    slug: "kids-dentistry",
+    slug: "kids-dentist-in-wadgaon-sheri",
     category: "general-preventive",
     imageKey: "general",
     name: "Kids & Pediatric Dentistry",
@@ -502,28 +508,28 @@ export const treatments: Treatment[] = [
     imageAlt: "Dr. Sneha performing a gentle, friendly pediatric dental check-up for a child in Wadgaon Sheri",
     summary:
       "Compassionate, child-friendly dental check-ups, cavity protection, and gentle treatments for kids.",
-    metaTitle: "Kids Dentist in Wadgaon Sheri, Pune | Pediatric Dental Care",
+    metaTitle: "Kids Dentist in Wadgaon Sheri, Pune",
     metaDescription:
-      "Gentle pediatric dentist in Wadgaon Sheri, Pune by Dr. Sneha Sardar. Child-friendly check-ups, milk teeth fillings, fluoride & sealants. Calm, fear-free care.",
+      "Kids dentist in Wadgaon Sheri, Pune: gentle pediatric dentistry, sealants and first dental visits with Dr. Sneha Sardar (BDS). Evening and Sunday slots.",
     h1Lead: "Happy, fearless smiles with",
     h1Accent: "Gentle Kids & Pediatric Dentistry",
     tagline:
-      "A positive childhood dental experience builds a lifetime of oral health confidence. We speak your child's language with patience, kindness, and gentle care.",
+      "A positive childhood dental experience builds lifelong oral health confidence. We speak your child's language with patience, kindness, and gentle care.",
     procedureType: "NoninvasiveProcedure",
     bodyLocation: "Primary milk teeth and developing permanent teeth",
     facts: {
       duration: "30–40 min",
       visits: "Every 6 months",
-      comfort: "100% kid-friendly, playful, and gentle",
+      comfort: "Kid-friendly, playful, and gentle",
       recovery: "Immediate return to school and play",
     },
     overview: [
-      "Early childhood oral health shapes a child's speech development, chewing nutrition, facial jaw growth, and long-term dental confidence. <strong>Primary (milk) teeth</strong> are not disposable; they serve as natural space holders that guide permanent adult teeth into straight alignment. At <strong>Dr. Sneha – The Dental Studio</strong> in Wadgaon Sheri, Pune, we provide compassionate pediatric dentistry welcoming young families from Wadgaon Sheri, Viman Nagar, Kalyani Nagar, and Kharadi.",
-      "Led by <strong>Dr. Sneha Sardar (BDS)</strong>, our child-centric approach relies on the proven <strong>Tell-Show-Do technique</strong>. We introduce dental instruments through fun, reassuring analogies, never rushing or intimidating a child. From preventive pit and fissure sealants and cavity-fighting fluoride varnishes to gentle composite fillings for baby bottle tooth decay, our goal is making dental visits an exciting, fear-free experience that children look forward to.",
+      "Healthy <strong>baby teeth</strong> shape a child's speech, chewing and jaw growth, and hold space for adult teeth. At <strong>Dr. Sneha-The Dental Studio</strong> in Wadgaon Sheri, Pune, we offer gentle <strong>pediatric dentistry</strong> for young families from Kharadi, Viman Nagar and Kalyani Nagar, with evening and Sunday-morning visits that fit around school.",
+      "<strong>Dr. Sneha Sardar (BDS)</strong> uses the Tell-Show-Do approach, child-sized instruments, fluoride varnish and sealants so visits feel relaxed. We also guide later care such as <strong><a href=\"/treatments/braces-in-wadgaon-sheri\">braces</a></strong> or a <strong><a href=\"/treatments/tongue-tie-surgery-in-pune\">tongue-tie release</a></strong> for infants. You can <strong><a href=\"/contact-us\">book a consultation</a></strong> for your child.",
     ],
     takeaways: [
-      "Positive, fear-free dental visits that eliminate childhood dental anxiety permanently",
-      "Cavity prevention with painless dental fissure sealants and protective fluoride therapy",
+      "Positive, friendly dental visits that help children feel at ease",
+      "Cavity prevention with comfortable dental fissure sealants and protective fluoride therapy",
       "Gentle treatment of early childhood caries, milk teeth cavities, and broken tooth edges",
       "Expert parental guidance on teething, thumb-sucking, bottle feeding, and fun brushing habits",
     ],
@@ -541,10 +547,10 @@ export const treatments: Treatment[] = [
       { title: "Parental guidance & rewards", text: "Discussing dietary snacking habits, demonstrating brushing techniques, and celebrating with a bravery sticker.", duration: "10 min" },
     ],
     benefits: [
-      { title: "Zero dental phobia", text: "Children develop positive dental associations early, growing into adults who care for their smiles without fear." },
+      { title: "Less dental anxiety", text: "Children develop positive dental associations early, growing into adults who care for their smiles without fear." },
       { title: "Prevents 80% of molar cavities", text: "Dental sealants coat deep, narrow chewing grooves, preventing food particles and bacteria from settling." },
       { title: "Protects permanent adult teeth", text: "Maintaining healthy baby teeth prevents premature tooth loss and reduces the need for extensive braces later." },
-      { title: "Supports wholesome nutrition", text: "Pain-free teeth allow growing children to chew nutritious fruits, raw vegetables, and nuts comfortably." },
+      { title: "Supports wholesome nutrition", text: "Healthy teeth allow growing children to chew nutritious fruits, raw vegetables, and nuts comfortably." },
     ],
     aftercare: [
       { when: "First 1–2 hours", text: "Avoid sticky sweets, hard chips, or hot beverages for 2 hours following fluoride varnish application." },
@@ -567,6 +573,7 @@ export const treatments: Treatment[] = [
       { q: "What are pit and fissure sealants, and how do they protect teeth?", a: "Dental sealants are thin, safe resin coatings painted onto the deep chewing grooves of back molars. They form a smooth protective shield that prevents food particles and bacteria from getting trapped, reducing molar cavity risks by up to 80%." },
       { q: "How does Dr. Sneha handle children who are afraid of dentists?", a: "We use a gentle, patient Tell-Show-Do approach. Dr. Sneha explains each step in playful, kid-friendly language, shows the child how tools work on their fingernail first, and never rushes. Children feel in control, safe, and celebrated with bravery rewards." },
       { q: "What is the cost of pediatric dental care in Pune?", a: "Routine pediatric consultations in Pune generally cost between ₹300 and ₹500, while preventive fluoride varnishes and molar sealants range from ₹600 to ₹1,500 per tooth. Investing in prevention spares children from painful cavities and costly treatments later." },
+      { q: "What happens at my child's first dental visit?", a: "The first visit is short and friendly. Dr. Sneha lets your child meet the team, counts and checks their teeth with a small mirror, and explains brushing in simple words. Cleaning, fluoride or sealants are added only if needed. Parents stay with the child throughout, so the visit feels safe and unhurried." },
     ],
     updated: UPDATED,
   },
@@ -575,17 +582,17 @@ export const treatments: Treatment[] = [
   // 2. RESTORATIVE DENTISTRY & ROOT CANAL
   // ==========================================
   {
-    slug: "root-canal-treatment",
+    slug: "root-canal-treatment-in-wadgaon-sheri",
     category: "restorative-endodontics",
     imageKey: "rootcanal",
     name: "Root Canal Treatment",
     cardTitle: "Root Canal\nTreatment",
-    imageAlt: "Gentle rotary root canal treatment with electronic apex locator at Dr. Sneha The Dental Studio Wadgaon Sheri",
+    imageAlt: "Gentle rotary root canal treatment with electronic apex locator at Dr. Sneha-The Dental Studio Wadgaon Sheri",
     summary:
       "Single-sitting, pain-managed root canal treatment to eliminate deep infection and save your natural tooth.",
-    metaTitle: "Root Canal in Wadgaon Sheri, Pune | Single-Sitting RCT",
+    metaTitle: "Root Canal Treatment in Wadgaon Sheri",
     metaDescription:
-      "Gentle root canal in Wadgaon Sheri by Dr. Sneha Sardar (BDS). Single-sitting rotary endodontics, pain-managed relief & durable crowns. Open till 9:30 PM.",
+      "Root canal treatment in Wadgaon Sheri, Pune by Dr. Sneha Sardar (BDS): gentle, often single-sitting care to save your tooth. See root canal cost in Pune.",
     h1Lead: "Save your natural tooth with",
     h1Accent: "Gentle Root Canal Treatment",
     tagline:
@@ -599,11 +606,11 @@ export const treatments: Treatment[] = [
       recovery: "Mild tenderness for 24–48 hours",
     },
     overview: [
-      "When dental decay breaches the protective enamel and dentin layers to infect the living nerve pulp inside, intense throbbing toothache, sensitivity, and swelling can follow. In earlier times, deeply infected teeth had to be extracted. Today, <strong>root canal treatment (endodontic therapy)</strong> gently clears the bacterial infection, disinfects the inner canal chambers, and seals the tooth, allowing you to retain your natural tooth root for decades. At <strong>Dr. Sneha – The Dental Studio</strong> in Wadgaon Sheri, Pune, our restorative care welcomes patients from Wadgaon Sheri, Kalyani Nagar, Viman Nagar, Kharadi, and Chandan Nagar.",
-      "Led by <strong>Dr. Sneha Sardar (BDS)</strong>, we utilize <strong>motorized rotary endodontic systems</strong> and digital <strong>electronic apex locators</strong> to measure canal lengths with sub-millimeter precision. Combined with rubber dam isolation to maintain a completely sterile working field, over 80% of routine root canals can be completed in a single comfortable visit. Following canal obturation, the treated tooth is reinforced with a durable, shade-matched dental crown, restoring full chewing power and natural smile aesthetics.",
+      "When decay or injury infects the nerve, it causes throbbing pain, sensitivity and swelling. <strong>Root canal treatment</strong> clears the infection, disinfects the canals and seals the tooth so you can keep your natural tooth. At <strong>Dr. Sneha-The Dental Studio</strong> in Wadgaon Sheri, Pune, we welcome patients from Kharadi, Viman Nagar and Kalyani Nagar for gentle, pain-managed care.",
+      "<strong>Dr. Sneha Sardar (BDS)</strong> uses a rotary endodontic motor, an electronic apex locator, rubber dam isolation, digital X-rays and, where needed, a dental microscope, so many cases finish in a single sitting. A <strong><a href=\"/treatments/dental-crowns-and-bridges-in-pune\">dental crown</a></strong> then protects the tooth. You can <strong><a href=\"/contact-us\">book a consultation</a></strong> if you have a toothache.",
     ],
     takeaways: [
-      "Permanently relieves agonizing toothache, gum tenderness, and deep root infection",
+      "Relieves severe toothache and gum tenderness by treating deep root infection",
       "Single-sitting rotary endodontics saves busy working professionals time and multiple visits",
       "Retains your natural tooth root, preserving jawbone density and natural bite sensation",
       "Sealed hermetically with bio-compatible gutta-percha and protected by a custom crown",
@@ -645,45 +652,46 @@ export const treatments: Treatment[] = [
     faqs: [
       { q: "What is the cost of root canal treatment in Pune?", a: "Root canal treatment cost in Pune generally ranges from ₹4,500 to ₹8,500 depending on tooth position (front tooth vs. complex multi-rooted molar), degree of infection, and whether single-sitting rotary instrumentation is used. The protective crown is budgeted separately based on material choice (PFM or Zirconia)." },
       { q: "Is root canal treatment painful?", a: "No. With modern local anaesthetic solutions and computerised rotary files, a root canal is no more uncomfortable than having a regular filling. The treatment is designed to relieve severe tooth pain, not cause it." },
-      { q: "Can a root canal be completed in a single sitting in Wadgaon Sheri?", a: "Yes. In more than 80% of cases where acute swelling or active pus discharge is absent, Dr. Sneha completes the entire cleaning, shaping, and sealing in one comfortable 45-to-60-minute visit, sparing you multiple appointments." },
+      { q: "Can a root canal be completed in a single sitting in Wadgaon Sheri?", a: "Yes. In many cases where acute swelling or active pus discharge is absent, Dr. Sneha completes the entire cleaning, shaping, and sealing in one comfortable 45-to-60-minute visit, sparing you multiple appointments." },
       { q: "Why is a crown necessary after a root canal?", a: "Removing the infected pulp stops blood supply to the tooth, making the remaining enamel brittle over time. A custom dental crown covers the entire biting surface, preventing the tooth from splitting under heavy chewing forces." },
-      { q: "What is the success rate of a root canal procedure?", a: "When performed with rotary endodontics, electronic apex locators, and timely crown placement, root canal therapy has a clinical success rate exceeding 95%, allowing your natural tooth to function for decades." },
+      { q: "What is the success rate of a root canal procedure?", a: "When performed with rotary endodontics, electronic apex locators, and timely crown placement, root canal therapy has a high clinical success rate, allowing your natural tooth to keep functioning for many years." },
+      { q: "What happens at my first root canal appointment?", a: "Dr. Sneha examines the tooth, takes a digital X-ray to see the roots and discusses your options. If a root canal is advised, the tooth is numbed, isolated with a rubber dam, cleaned and shaped with rotary instruments and sealed, often in a single sitting. A crown is then planned to protect the tooth." },
     ],
     updated: UPDATED,
   },
 
   {
-    slug: "crowns-and-bridges",
+    slug: "dental-crowns-and-bridges-in-pune",
     category: "restorative-endodontics",
     imageKey: "general",
     name: "Dental Crowns & Bridges",
     cardTitle: "Dental Crowns\n& Bridges",
-    imageAlt: "Precision CAD/CAM zirconia dental crown and tooth bridge crafted at Dr. Sneha The Dental Studio Wadgaon Sheri",
+    imageAlt: "Precision CAD/CAM zirconia dental crown and tooth bridge crafted at Dr. Sneha-The Dental Studio Wadgaon Sheri",
     summary:
       "Custom zirconia crowns and fixed bridges to restore chewing power, protect weak teeth, and replace missing gaps.",
-    metaTitle: "Dental Crowns & Bridges in Pune | Wadgaon Sheri Clinic",
+    metaTitle: "Dental Crowns & Bridges in Pune",
     metaDescription:
-      "Custom zirconia crowns & bridges in Wadgaon Sheri, Pune by Dr. Sneha Sardar. CAD/CAM precision fit, metal-free aesthetics & warranty. Open till 9:30 PM.",
+      "Dental crowns and bridges in Pune: zirconia and PFM options by Dr. Sneha Sardar (BDS), Wadgaon Sheri clinic. Dental crown cost in Pune explained first.",
     h1Lead: "Restore strength and beauty with",
     h1Accent: "Custom Dental Crowns & Bridges",
     tagline:
-      "Protect cracked or root-canal-treated teeth and replace missing gaps permanently. Computer-designed CAD/CAM zirconia and ceramic restorations engineered to match your natural bite and shade seamlessly.",
+      "Protect cracked or root-canal-treated teeth and replace missing teeth. Computer-designed CAD/CAM zirconia and ceramic restorations engineered to match your natural bite and shade seamlessly.",
     procedureType: "TherapeuticProcedure",
     bodyLocation: "Damaged, broken, or missing teeth in upper and lower arches",
     facts: {
       duration: "30–45 min per visit",
       visits: "2 visits (Preparation & Final seating)",
-      comfort: "Gentle local numbing, zero pain during shaping",
+      comfort: "Gentle local numbing, minimal discomfort during shaping",
       recovery: "Immediate chewing function upon final cementation",
     },
     overview: [
-      "A <strong>dental crown (often called a tooth cap)</strong> is a custom-fabricated protective sleeve that encases a structurally compromised tooth to restore its original shape, chewing strength, and natural aesthetics. Crowns are essential after root canal therapy, severe tooth fractures, large failing fillings, or severe enamel attrition. When one or more adjacent teeth are missing, a dental bridge anchors artificial teeth to adjacent healthy teeth, closing the gap without removable appliances. At <strong>Dr. Sneha – The Dental Studio</strong> in Wadgaon Sheri, Pune, we provide precision crown and bridge restorations for patients from Wadgaon Sheri, Kalyani Nagar, Viman Nagar, Kharadi, and Chandan Nagar.",
-      "Led by <strong>Dr. Sneha Sardar (BDS)</strong>, our restorative protocols utilize advanced digital intraoral impressions and computer-aided <strong>CAD/CAM milling</strong>. Patients can choose from premium metal-free <strong>monolithic zirconia</strong>, layered zirconia, E-max lithium disilicate, and porcelain-fused-to-metal (PFM) options. Each crown is custom shade-matched to your neighboring teeth and balanced to harmonize with your natural jaw movements, providing exceptional chewing durability and a natural, lifelike smile.",
+      "A <strong>dental crown</strong> is a custom cap that restores a weak, cracked or root-canal-treated tooth, while a <strong>dental bridge</strong> fills a gap by anchoring a replacement tooth to its neighbours. At <strong>Dr. Sneha-The Dental Studio</strong> in Wadgaon Sheri, Pune, we make precise crowns and bridges for patients from Kharadi, Viman Nagar and Kalyani Nagar.",
+      "<strong>Dr. Sneha Sardar (BDS)</strong> plans with an intraoral scanner and CAD/CAM milling, with zirconia, E-max and PFM options matched to your shade and bite. Crowns often follow a <strong><a href=\"/treatments/root-canal-treatment-in-wadgaon-sheri\">root canal treatment</a></strong>, and for one missing tooth we also compare a <strong><a href=\"/treatments/dental-implants-in-wadgaon-sheri\">dental implant</a></strong>. You can <strong><a href=\"/contact-us\">book a consultation</a></strong> to plan yours.",
     ],
     takeaways: [
       "Protects brittle root-canal-treated teeth and cracked molars from catastrophic fracture",
       "Fixed dental bridges replace 1 to 3 missing teeth without removable metal clasps",
-      "Metal-free monolithic zirconia offers unmatched fracture resistance with multi-year warranties",
+      "Metal-free monolithic zirconia offers excellent fracture resistance, with warranty terms that depend on the material chosen",
       "Computer-engineered CAD/CAM precision ensures airtight marginal fit and healthy gum contours",
     ],
     signsHeading: "When do you need a dental crown or bridge in Pune?",
@@ -700,7 +708,7 @@ export const treatments: Treatment[] = [
       { title: "Final trial & permanent bonding", text: "The custom CAD/CAM zirconia crown is verified for bite alignment, contacts, and permanently bonded.", duration: "15–20 min" },
     ],
     benefits: [
-      { title: "Restores 100% natural chewing efficiency", text: "Enjoy your favorite foods without fear of breaking fragile or compromised teeth." },
+      { title: "Restores natural chewing efficiency", text: "Enjoy your favorite foods without fear of breaking fragile or compromised teeth." },
       { title: "Lifelike aesthetic integration", text: "Metal-free zirconia and E-max ceramics mimic the translucency of natural enamel with no dark metal margins at the gumline." },
       { title: "Prevents adjacent teeth shifting", text: "Fixed bridges keep neighboring and opposing teeth in correct spatial position, protecting joint harmony." },
       { title: "Long-term clinical longevity", text: "High-grade monolithic zirconia crowns resist chipping and wear, routinely lasting 10 to 15+ years with good hygiene." },
@@ -722,26 +730,27 @@ export const treatments: Treatment[] = [
     ],
     faqs: [
       { q: "What is the cost of dental crowns and bridges in Pune?", a: "In Pune, dental crown costs depend on material selection: Porcelain-Fused-to-Metal (PFM) crowns range from ₹3,500 to ₹5,500 per tooth, while premium metal-free CAD/CAM Zirconia crowns range from ₹6,000 to ₹16,000 based on warranty grade (5 to 15-year warranty). Fixed dental bridges are calculated per crown unit." },
-      { q: "What is the advantage of a Zirconia crown over a metal-ceramic (PFM) crown?", a: "Zirconia crowns are 100% metal-free, biocompatible, and virtually unbreakable. Unlike PFM crowns, zirconia will never show a black metal line at the gumline even if gums recede, making it the preferred choice for both front and back teeth." },
+      { q: "What is the advantage of a Zirconia crown over a metal-ceramic (PFM) crown?", a: "Zirconia crowns are metal-free, biocompatible, and highly fracture-resistant. Unlike PFM crowns, zirconia does not show a dark metal line at the gumline even if gums recede, making it the preferred choice for both front and back teeth." },
       { q: "How long do dental crowns and bridges last?", a: "With routine brushing, daily interdental flossing, and regular dental check-ups, high-quality zirconia crowns and fixed bridges routinely last 10 to 15+ years." },
       { q: "Is a dental bridge better than a dental implant for a missing tooth?", a: "A dental bridge replaces missing teeth quickly in just 2 visits without surgery, but requires preparing adjacent healthy teeth. A dental implant replaces the missing tooth independently without touching adjacent teeth. Dr. Sneha evaluates your bone density and adjacent teeth to recommend the ideal solution." },
-      { q: "Does the tooth preparation for a crown hurt?", a: "No. The procedure is performed under gentle local anaesthesia. You will feel light vibrations from the handpiece, but zero pain during the tooth shaping appointment." },
+      { q: "Does the tooth preparation for a crown hurt?", a: "No. The procedure is performed under gentle local anaesthesia. You will feel light vibrations from the handpiece, but you should not feel pain during the tooth shaping appointment." },
+      { q: "What happens at a dental crown appointment?", a: "At the first visit the tooth is numbed and gently reshaped, a digital scan or impression is taken and a temporary crown is placed. At the second visit the final crown is checked for fit, bite and shade, then bonded. Most crowns are completed in two visits over about one to two weeks." },
     ],
     updated: UPDATED,
   },
 
   {
-    slug: "dentures",
+    slug: "dentures-in-pune",
     category: "restorative-endodontics",
     imageKey: "general",
-    name: "Custom Dentures (Complete & Partial)",
+    name: "Complete & Partial Dentures",
     cardTitle: "Custom\nDentures",
-    imageAlt: "Custom-crafted natural-looking flexible partial and complete dentures at Dr. Sneha The Dental Studio Wadgaon Sheri",
+    imageAlt: "Custom-crafted natural-looking flexible partial and complete dentures at Dr. Sneha-The Dental Studio Wadgaon Sheri",
     summary:
       "Comfortable, custom-fit complete and flexible partial dentures to restore chewing, speech, and confident smiles.",
-    metaTitle: "Dentures in Wadgaon Sheri, Pune | Complete & Partial Plates",
+    metaTitle: "Dentures in Wadgaon Sheri, Pune",
     metaDescription:
-      "Comfortable complete & flexible dentures in Wadgaon Sheri, Pune by Dr. Sneha Sardar (BDS). Custom fit, lightweight acrylic & clear speech. Open till 9:30 PM.",
+      "Dentures in Wadgaon Sheri, Pune: complete, partial and implant-supported dentures by Dr. Sneha Sardar (BDS), fitted for comfort. Denture cost explained.",
     h1Lead: "Rediscover the joy of eating with",
     h1Accent: "Comfortable, Custom-Fit Dentures",
     tagline:
@@ -751,16 +760,16 @@ export const treatments: Treatment[] = [
     facts: {
       duration: "30–40 min per visit",
       visits: "3–5 planned fitting stages",
-      comfort: "100% non-invasive, gentle impressions",
+      comfort: "Non-invasive, gentle impressions",
       recovery: "1–2 weeks normal oral muscular adaptation",
     },
     overview: [
-      "Tooth loss from advanced gum disease, extensive decay, or age can dramatically impact an individual's ability to chew wholesome solid food, speak distinctly, and smile with self-assurance. Prolonged absence of teeth also causes the lips and cheeks to collapse inward, creating premature facial wrinkles and jaw joint strain. Modern <strong>custom dentures</strong> provide a reliable, cost-effective, and completely non-surgical solution to rebuild an entire dental arch or replace multiple missing teeth. At <strong>Dr. Sneha – The Dental Studio</strong> in Wadgaon Sheri, Pune, we create comfortable, lifelike dentures for patients from Wadgaon Sheri, Kalyani Nagar, Viman Nagar, Kharadi, and Chandan Nagar.",
-      "Led by <strong>Dr. Sneha Sardar (BDS)</strong>, our denture crafting process emphasizes individualized anatomical fitting and facial balance. We offer high-impact Lucite acrylic complete dentures, <strong>BPS (Biofunctional Prosthetic System)</strong> precision dentures, <strong>flexible nylon partial dentures (Valplast)</strong> that eliminate unsightly metal clasps, and implant-supported overdentures for patients seeking superior lower jaw retention. Every prosthesis undergoes precise border molding, jaw relation recording, and a personalized wax try-in stage to ensure your new teeth match your facial aesthetics, lip support, and speech patterns seamlessly.",
+      "Losing teeth makes it hard to chew, speak clearly and smile with confidence. Modern <strong>custom dentures</strong> are a non-surgical way to replace several teeth or a whole arch, restoring chewing, speech and facial support. At <strong>Dr. Sneha-The Dental Studio</strong> in Wadgaon Sheri, Pune, we fit comfortable, natural-looking dentures for patients from Kharadi, Viman Nagar and Kalyani Nagar.",
+      "<strong>Dr. Sneha Sardar (BDS)</strong> offers complete, flexible partial and precision dentures, each made with careful impressions, jaw records and a wax try-in. For a firmer fit, ask about <strong><a href=\"/treatments/full-mouth-dental-implants-in-pune\">implant-supported options</a></strong> or individual <strong><a href=\"/treatments/dental-implants-in-wadgaon-sheri\">dental implants</a></strong>; you can <strong><a href=\"/contact-us\">book a consultation</a></strong> for a fitting plan.",
     ],
     takeaways: [
       "Restores clear speech, confident smiling, and the ability to chew balanced, nutritious meals",
-      "Flexible partial dentures offer metal-free, lightweight comfort with virtually invisible clasps",
+      "Flexible partial dentures offer metal-free, lightweight comfort with discreet, barely visible clasps",
       "Rebuilds facial height and lip support, reversing the sunken facial appearance caused by missing teeth",
       "Non-invasive, surgery-free tooth replacement with step-by-step wax try-ins for patient approval",
     ],
@@ -804,22 +813,23 @@ export const treatments: Treatment[] = [
       { q: "What are flexible partial dentures and why are they popular?", a: "Flexible dentures are made of a thin, biocompatible nylon resin (such as Valplast) instead of rigid pink acrylic. They flex with oral movements, do not have noticeable metal clasps, and blend invisibly with your natural gum tissue." },
       { q: "Should I remove my dentures at night?", a: "Yes. Removing dentures overnight allows your gum tissues and underlying jawbone to rest and receive normal blood flow, reducing the risk of oral fungal infections (denture stomatitis)." },
       { q: "What should I do if my lower denture moves while talking or eating?", a: "Lower dentures rely on a narrower gum ridge and tongue coordination. If bone loss makes lower denture retention challenging, Dr. Sneha can reline the denture or suggest implant-supported overdentures (2 to 4 mini implants) for snap-in stability." },
+      { q: "What happens when I get new dentures?", a: "Treatment begins with a check-up and precise impressions, followed by jaw-relation records and a wax try-in where you approve the look of your teeth. The finished dentures are then fitted and adjusted, with a review visit a few days later for any sore spots. Most patients need three to four visits." },
     ],
     updated: UPDATED,
   },
 
   {
-    slug: "full-mouth-rehabilitation",
+    slug: "full-mouth-rehabilitation-in-pune",
     category: "restorative-endodontics",
     imageKey: "makeover",
     name: "Full Mouth Rehabilitation",
     cardTitle: "Full Mouth\nRehabilitation",
-    imageAlt: "Comprehensive full mouth rehabilitation and bite reconstruction planning at Dr. Sneha The Dental Studio Wadgaon Sheri",
+    imageAlt: "Comprehensive full mouth rehabilitation and bite reconstruction planning at Dr. Sneha-The Dental Studio Wadgaon Sheri",
     summary:
       "Comprehensive multi-disciplinary smile and bite reconstruction for severely worn, damaged, or missing teeth.",
-    metaTitle: "Full Mouth Rehabilitation in Pune | Wadgaon Sheri Clinic",
+    metaTitle: "Full Mouth Rehabilitation in Pune",
     metaDescription:
-      "Full mouth rehabilitation in Wadgaon Sheri, Pune by Dr. Sneha Sardar. Comprehensive bite correction, severe wear restoration & crowns. Call for consultation.",
+      "Full mouth rehabilitation in Pune: restore worn, damaged or missing teeth and your bite with Dr. Sneha Sardar (BDS), Wadgaon Sheri. Phased plan and cost.",
     h1Lead: "Complete functional renewal with",
     h1Accent: "Full Mouth Rehabilitation",
     tagline:
@@ -833,8 +843,8 @@ export const treatments: Treatment[] = [
       recovery: "Smooth progressive adaptation with temporary teeth",
     },
     overview: [
-      "Severe enamel attrition from chronic nighttime grinding (bruxism), multiple failing restorations, acid erosion, and long-standing missing teeth can lead to a collapsed bite, loss of lower facial height, chronic TMJ headaches, and severely impaired chewing. <strong>Full mouth rehabilitation</strong> (also known as full mouth reconstruction) is an advanced, highly coordinated restorative process that systematically rebuilds the entire oral architecture. Rather than treating teeth in isolated patches, this holistic approach restores harmony between your teeth, gums, chewing muscles, and jaw joints. At <strong>Dr. Sneha – The Dental Studio</strong> in Wadgaon Sheri, Pune, we deliver transformative rehabilitation for patients from Wadgaon Sheri, Kalyani Nagar, Viman Nagar, Kharadi, and Pune metro.",
-      "Led by <strong>Dr. Sneha Sardar (BDS)</strong>, full mouth reconstruction combines comprehensive digital diagnostics, facebow bite records, <strong>diagnostic wax-ups</strong>, and smile design. Depending on individual clinical requirements, treatment integrates root canals, periodontal therapy, dental implants, precision zirconia crowns, ceramic onlays, and bite elevation splints. Throughout the journey, patients are fitted with aesthetic provisional restorations so they never spend a single day without functional, presentable teeth, ensuring complete peace of mind.",
+      "Heavy wear from grinding, failing restorations and missing teeth can collapse the bite and strain the jaw. <strong>Full mouth rehabilitation</strong> rebuilds teeth, gums, bite and jaw joints as one coordinated plan rather than patch by patch. At <strong>Dr. Sneha-The Dental Studio</strong> in Wadgaon Sheri, Pune, we plan these cases for patients from Kharadi, Viman Nagar and Kalyani Nagar.",
+      "<strong>Dr. Sneha Sardar (BDS)</strong> plans with digital diagnostics, a facebow bite record and diagnostic wax-ups, and you wear provisional teeth throughout. Care may combine <strong><a href=\"/treatments/full-mouth-dental-implants-in-pune\">full mouth dental implants</a></strong>, <strong><a href=\"/treatments/dental-crowns-and-bridges-in-pune\">crowns and bridges</a></strong> or <strong><a href=\"/treatments/tmj-treatment-in-pune\">TMJ treatment</a></strong>. You can <strong><a href=\"/contact-us\">book a consultation</a></strong> for a full assessment.",
     ],
     takeaways: [
       "Rebuilds severely worn, chipped, or missing teeth into a balanced, youthful, and functional smile",
@@ -859,7 +869,7 @@ export const treatments: Treatment[] = [
       { title: "Reverses decades of dental deterioration", text: "Restores lost enamel volume, structural tooth integrity, and lifelike tooth proportions." },
       { title: "Effortless chewing power", text: "Balances bite forces across all teeth so you can eat tough foods without fear of fractures." },
       { title: "Alleviates TMJ tension and facial pain", text: "Positions your jaw joints in their relaxed orthopedic position, easing chronic muscle tightness." },
-      { title: "Permanent, coordinated solution", text: "Replaces temporary patch-up treatments with an engineered, cohesive plan built to last for decades." },
+      { title: "Coordinated, long-lasting solution", text: "Replaces temporary patch-up treatments with an engineered, cohesive plan built to last for decades." },
     ],
     aftercare: [
       { when: "Adaptation period", text: "Eat softer foods for the first two weeks as jaw muscles adapt to the restored vertical height." },
@@ -882,6 +892,7 @@ export const treatments: Treatment[] = [
       { q: "Will I have to stay without teeth during the rehabilitation process?", a: "Never. High-grade aesthetic and functional provisional restorations are seated at every phase, ensuring you can eat, speak clearly, and smile confidently throughout your treatment journey." },
       { q: "Is full mouth rehabilitation suitable for senior citizens in Pune?", a: "Yes. Many patients in their 50s, 60s, and 70s undergo full mouth rehabilitation to restore lost chewing nutrition, eliminate chronic TMJ strain, and regain facial aesthetics." },
       { q: "How long do the results of full mouth rehabilitation last?", a: "With high-strength monolithic zirconia crowns, ceramic onlays, and diligent use of a nocturnal night guard along with bi-annual dental check-ups, the reconstructed bite and aesthetics can comfortably last 15 to 20+ years." },
+      { q: "What happens at a full mouth rehabilitation consultation?", a: "Dr. Sneha reviews your history and goals, examines every tooth, your gums, bite and jaw joints, and takes digital X-rays and scans. You then receive a phased treatment plan that sets out what is needed, in what order and how long each stage takes, so you can decide with confidence." },
     ],
     updated: UPDATED,
   },
@@ -889,21 +900,21 @@ export const treatments: Treatment[] = [
   // 3. DENTAL IMPLANTS & ORAL SURGERY
   // ==========================================
   {
-    slug: "dental-implants",
+    slug: "dental-implants-in-wadgaon-sheri",
     category: "implants-surgery",
     imageKey: "implants",
     name: "Dental Implants",
     cardTitle: "Dental\nImplants",
-    imageAlt: "Medical 3D illustration of a titanium dental implant replacing a missing tooth root at Dr. Sneha The Dental Studio Wadgaon Sheri",
+    imageAlt: "Medical 3D illustration of a titanium dental implant replacing a missing tooth root at Dr. Sneha-The Dental Studio Wadgaon Sheri",
     summary:
-      "Permanent medical-grade titanium implants that look, feel, and function like natural teeth.",
-    metaTitle: "Dental Implants in Wadgaon Sheri, Pune | Lifetime Teeth",
+      "Medical-grade titanium dental implants that look, feel, and function like natural teeth.",
+    metaTitle: "Dental Implants in Wadgaon Sheri, Pune",
     metaDescription:
-      "Permanent dental implants in Wadgaon Sheri, Pune by Dr. Sneha Sardar (BDS). 3D planned titanium implants & custom zirconia crowns. Open till 9:30 PM.",
-    h1Lead: "Permanent, natural tooth replacement with",
+      "Dental implants in Wadgaon Sheri, Pune by Dr. Sneha Sardar (BDS): single and multiple implants planned with digital imaging. See dental implant cost in Pune.",
+    h1Lead: "Natural-looking tooth replacement with",
     h1Accent: "Precision Dental Implants",
     tagline:
-      "Dental implants are the global benchmark for missing tooth replacement. By fusing directly with your jawbone, titanium fixtures prevent facial bone loss and restore 100% natural chewing strength.",
+      "Dental implants are the global benchmark for missing tooth replacement. By fusing directly with your jawbone, titanium fixtures prevent facial bone loss and restore strong, natural chewing.",
     procedureType: "SurgicalProcedure",
     bodyLocation: "Alveolar jawbone and missing tooth site",
     facts: {
@@ -913,14 +924,14 @@ export const treatments: Treatment[] = [
       recovery: "Return to light desk work the next day",
     },
     overview: [
-      "A missing tooth is much more than an aesthetic concern; it causes surrounding teeth to tilt into the empty space, compromises normal chewing nutrition, and leads to progressive jawbone resorption. <strong>Dental implants</strong> offer the only restorative treatment that replicates both the root and the crown of a natural tooth. A <strong>medical-grade titanium fixture</strong> is gently placed into the jawbone, where it naturally integrates with bone tissue (<strong>osseointegration</strong>) over several months to form an unyielding, permanent anchor. At <strong>Dr. Sneha – The Dental Studio</strong> in Wadgaon Sheri, Pune, we restore confident smiles for patients visiting from Wadgaon Sheri, Kalyani Nagar, Viman Nagar, Kharadi, and Chandan Nagar.",
-      "Led by <strong>Dr. Sneha Sardar (BDS)</strong>, our implant workflows prioritize meticulous diagnostic evaluation using high-resolution digital imaging and 3D bone mapping. We assess bone density, nerve pathways, and sinus clearance to position each implant with mathematical precision. Once healed, the titanium root is capped with a custom CAD/CAM zirconia crown that matches the exact shade and translucency of your adjacent teeth. With proper oral hygiene and regular check-ups, dental implants can comfortably last a lifetime.",
+      "A missing tooth lets neighbouring teeth drift and the jawbone shrink. <strong>Dental implants</strong> replace both root and crown: a medical-grade titanium post fuses with the bone (<strong>osseointegration</strong>) and holds a natural-looking crown. At <strong>Dr. Sneha-The Dental Studio</strong> in Wadgaon Sheri, Pune, we place implants for patients from Kharadi, Viman Nagar and Kalyani Nagar.",
+      "<strong>Dr. Sneha Sardar (BDS)</strong> plans each case with digital X-rays and 3D bone imaging and finishes it with a CAD/CAM zirconia crown. Several missing teeth may suit <strong><a href=\"/treatments/full-mouth-dental-implants-in-pune\">full mouth dental implants</a></strong>, and a failing tooth may first need a <strong><a href=\"/treatments/tooth-extraction-in-pune\">tooth extraction</a></strong>. You can <strong><a href=\"/contact-us\">book a consultation</a></strong> to check suitability.",
     ],
     takeaways: [
-      "The only tooth replacement solution that stops jawbone loss and preserves natural facial structure",
-      "Restores 100% natural bite strength, allowing you to eat nuts, rotis, and crisp fruits with confidence",
+      "A tooth replacement option that helps stop jawbone loss and preserve natural facial structure",
+      "Restores strong, natural bite strength, allowing you to eat nuts, rotis, and crisp fruits with confidence",
       "Does not require grinding down adjacent healthy teeth like traditional bridges",
-      "Biocompatible titanium fixtures with over 95% clinical success rates and lifetime longevity",
+      "Biocompatible titanium fixtures with high published success rates and long-term durability when well maintained",
     ],
     signsHeading: "When should you consider dental implants in Pune?",
     signs: [
@@ -938,8 +949,8 @@ export const treatments: Treatment[] = [
     benefits: [
       { title: "Stops progressive jawbone resorption", text: "Stimulates alveolar bone just like a natural tooth root, preventing facial hollowing." },
       { title: "Protects adjacent healthy teeth", text: "Unlike dental bridges, implants stand alone and never require shaving or cutting enamel off adjacent teeth." },
-      { title: "Lifetime durability", text: "Titanium implants do not develop tooth decay and routinely last decades with standard brushing and flossing." },
-      { title: "Exceptional aesthetic realism", text: "Custom zirconia crowns emerge naturally from the gumline with zero artificial appearance." },
+      { title: "Long-term durability", text: "Titanium implants do not develop tooth decay and routinely last decades with standard brushing and flossing." },
+      { title: "Exceptional aesthetic realism", text: "Custom zirconia crowns emerge naturally from the gumline for a natural appearance." },
     ],
     aftercare: [
       { when: "First 48 hours", text: "Apply an external ice pack intermittently to the cheek; eat cool, soft foods and avoid hot, spicy liquids or vigorous rinsing." },
@@ -959,43 +970,44 @@ export const treatments: Treatment[] = [
     faqs: [
       { q: "What is the cost of dental implants in Pune?", a: "Single tooth dental implant cost in Pune typically ranges from ₹25,000 to ₹45,000, depending on the implant brand (standard vs. premium European or American systems), bone density, need for bone grafting, and the choice of CAD/CAM zirconia crown." },
       { q: "Is dental implant surgery painful?", a: "Most patients report that implant placement is far more comfortable than a tooth extraction. The procedure is performed under gentle local anaesthesia, and post-operative discomfort is mild and easily managed with prescribed analgesics for 2 to 3 days." },
-      { q: "How long do dental implants last?", a: "With good daily brushing, flossing, and bi-annual dental check-ups, dental implants have a clinical success rate above 95% and can comfortably last for a lifetime." },
+      { q: "How long do dental implants last?", a: "With good daily brushing, flossing, and bi-annual dental check-ups, dental implants have a high long-term success rate and can last for many years, often decades." },
       { q: "How long does the entire dental implant process take?", a: "Typically 3 to 4 months. The implant fixture is placed in one visit, integrates with the jawbone over 10 to 12 weeks, followed by digital impressions and final custom crown seating." },
       { q: "Can anyone get a dental implant in Wadgaon Sheri?", a: "Most healthy adults with adequate jawbone density are eligible. Patients with well-controlled diabetes or treated blood pressure can safely receive dental implants after comprehensive clinical evaluation." },
+      { q: "What happens at a dental implant consultation?", a: "Dr. Sneha examines your gums and bite, takes digital X-rays and where needed a 3D scan to measure bone, and discusses your medical history. You then receive a clear plan covering implant placement, healing time, the crown and the steps in between, so you know exactly what to expect." },
     ],
     updated: UPDATED,
   },
 
   {
-    slug: "full-mouth-implants",
+    slug: "full-mouth-dental-implants-in-pune",
     category: "implants-surgery",
     imageKey: "implants",
-    name: "Full Mouth Implants (All-on-4 / All-on-6)",
+    name: "Full Mouth Dental Implants",
     cardTitle: "Full Mouth\nImplants",
-    imageAlt: "All-on-4 and All-on-6 permanent full arch dental implant bridge at Dr. Sneha The Dental Studio Wadgaon Sheri",
+    imageAlt: "All-on-4 and All-on-6 fixed full arch dental implant bridge at Dr. Sneha-The Dental Studio Wadgaon Sheri",
     summary:
-      "Permanent fixed full-arch teeth anchored on 4 to 6 titanium implants for complete chewing and smile restoration.",
-    metaTitle: "Full Mouth Dental Implants in Pune | All-on-4 & All-on-6",
+      "Fixed full-arch teeth anchored on 4 to 6 titanium implants for complete chewing and smile restoration.",
+    metaTitle: "Full Mouth Dental Implants in Pune",
     metaDescription:
-      "Full mouth dental implants in Pune by Dr. Sneha Sardar. Fixed All-on-4 & All-on-6 bridges. Replace loose dentures permanently in Wadgaon Sheri. Call today.",
-    h1Lead: "Permanent full-arch restoration with",
+      "Full mouth dental implants in Pune: fixed All-on-4 and All-on-6 bridges by Dr. Sneha Sardar (BDS), Wadgaon Sheri. Candidacy, timeline and cost explained.",
+    h1Lead: "Fixed full-arch restoration with",
     h1Accent: "All-on-4 & All-on-6 Full Mouth Implants",
     tagline:
-      "Eliminate loose dentures, messy adhesives, and compromised chewing. All-on-4 and All-on-6 full-arch dental implants secure a complete set of permanent, non-removable teeth on just four or six precision-placed titanium fixtures.",
+      "Eliminate loose dentures, messy adhesives, and compromised chewing. All-on-4 and All-on-6 full-arch dental implants secure a complete set of fixed, non-removable teeth on just four or six precision-placed titanium fixtures.",
     procedureType: "SurgicalProcedure",
     bodyLocation: "Full upper or lower edentulous dental arch",
     facts: {
       duration: "2–3 hours per arch",
-      visits: "Placement + Provisional bridge + Final permanent bridge",
+      visits: "Placement + Provisional bridge + Final bridge",
       comfort: "Profound localized anaesthesia, complete comfort",
       recovery: "Immediate provisional teeth, full healing in 3–4 months",
     },
     overview: [
-      "Living with multiple failing teeth or unstable, slippery dentures severely impacts an individual's diet, digestion, social confidence, and quality of life. Traditional complete dentures frequently shift, click during conversations, and accelerate jawbone deterioration. <strong>Full mouth dental implants</strong>—utilizing the globally recognized <strong>All-on-4 and All-on-6</strong> surgical protocols—provide a permanent, fixed alternative. By strategically angling four to six high-strength titanium implants into areas of highest bone density, a full arch of 12 to 14 teeth is securely anchored without the need for extensive bone grafting. At <strong>Dr. Sneha – The Dental Studio</strong> in Wadgaon Sheri, Pune, we help patients from Wadgaon Sheri, Kalyani Nagar, Viman Nagar, Kharadi, and Pune metro regain solid, permanent teeth.",
-      "Led by <strong>Dr. Sneha Sardar (BDS)</strong>, our full arch implant procedures begin with high-precision digital planning, 3D bone volume mapping, and virtual smile simulation. Posterior implants are angled up to 45 degrees to maximize contact with dense native bone, avoiding anatomical structures such as the maxillary sinus or mandibular nerve. In most cases, a functional provisional bridge is attached on the very same day or within 48 hours, allowing you to walk out with a complete, confident smile while osseointegration occurs. Later, a permanent monolithic zirconia or titanium-reinforced bridge is custom-seated for lifetime durability.",
+      "Loose dentures or many failing teeth affect eating, speech and confidence. <strong>Full mouth dental implants</strong> using the <strong>All-on-4 and All-on-6</strong> approach anchor a full arch of fixed teeth on four to six implants, often without extensive bone grafting. At <strong>Dr. Sneha-The Dental Studio</strong> in Wadgaon Sheri, Pune, we help patients from Kharadi, Viman Nagar and Kalyani Nagar.",
+      "<strong>Dr. Sneha Sardar (BDS)</strong> plans with 3D bone imaging and virtual smile simulation, and in suitable cases a provisional bridge is fitted within 24 to 48 hours before the final zirconia bridge. Compare <strong><a href=\"/treatments/dentures-in-pune\">dentures</a></strong> or single <strong><a href=\"/treatments/dental-implants-in-wadgaon-sheri\">dental implants</a></strong>, and <strong><a href=\"/contact-us\">book a consultation</a></strong> for a 3D scan.",
     ],
     takeaways: [
-      "Permanent, non-removable full arch of teeth that never slips, clicks, or requires messy glues",
+      "Fixed, non-removable full arch of teeth that does not slip or click and needs no messy glues",
       "Angled implant geometry avoids complex sinus lifts and bone grafts in most cases",
       "Restores full chewing capacity to enjoy apples, meat, nuts, and traditional Indian meals",
       "Preserves jawbone density and facial youthfulness by stopping bone loss across the entire jaw",
@@ -1005,16 +1017,16 @@ export const treatments: Treatment[] = [
       { title: "Severe generalized tooth loss", text: "Missing all or most teeth in the upper or lower jaw due to advanced periodontitis or decay." },
       { title: "Frustration with loose dentures", text: "Removable dentures that wobble, cause painful gum ulcers, or make chewing solid food impossible." },
       { title: "Terminal dentition", text: "Multiple loose, cracked, or infected teeth that can no longer be predictably restored with root canals or crowns." },
-      { title: "Desire for a permanent fixed solution", text: "Wanting a non-removable set of teeth that stays in the mouth 24/7 and brushes just like natural teeth." },
+      { title: "Desire for a fixed solution", text: "Wanting a non-removable set of teeth that stays in the mouth 24/7 and brushes just like natural teeth." },
     ],
     steps: [
       { title: "Digital 3D surgical mapping", text: "Comprehensive bone density scans and computer-guided planning to chart precise implant angulation.", duration: "60 min" },
       { title: "Atraumatic clearing & implant placement", text: "Removing non-restorable teeth and placing 4 or 6 titanium implants under profound local anaesthesia.", duration: "2–3 hours" },
       { title: "Immediate provisional bridge seating", text: "Connecting a fixed, high-aesthetic temporary bridge so you leave the clinic with stable teeth.", duration: "Same day or 48 hrs" },
-      { title: "Permanent custom zirconia bridge", text: "After 3 to 4 months of bone integration, your permanent precision CAD/CAM zirconia bridge is secured.", duration: "2 visits" },
+      { title: "Final custom zirconia bridge", text: "After 3 to 4 months of bone integration, your final precision CAD/CAM zirconia bridge is secured.", duration: "2 visits" },
     ],
     benefits: [
-      { title: "100% fixed stability", text: "Never worry about your teeth slipping while laughing, speaking on stage, or enjoying dinners with family." },
+      { title: "Fixed, stable teeth", text: "Never worry about your teeth slipping while laughing, speaking on stage, or enjoying dinners with family." },
       { title: "Superior biting force", text: "Restores near-natural chewing power, allowing a diverse and healthy nutritional diet." },
       { title: "Rejuvenates facial profile", text: "Provides optimal lip and cheek support, reversing sunken facial aesthetics and premature aging." },
       { title: "Cost-effective full arch therapy", text: "Placing 4 to 6 strategic implants is significantly more economical and less invasive than placing 8 to 10 individual implants." },
@@ -1037,25 +1049,26 @@ export const treatments: Treatment[] = [
     faqs: [
       { q: "What is the cost of full mouth dental implants in Pune?", a: "All-on-4 dental implants typically range from ₹1,80,000 to ₹3,50,000 per arch in Pune, while All-on-6 ranges from ₹2,50,000 to ₹4,50,000 per arch depending on the implant brand, surgical complexity, and choice of final bridge (hybrid acrylic vs. monolithic CAD/CAM zirconia)." },
       { q: "What is the difference between All-on-4 and All-on-6 dental implants?", a: "All-on-4 uses 4 implants (2 straight in front, 2 tilted at 45° in the back), ideal when posterior bone volume is reduced. All-on-6 uses 6 implants to provide extra stability and distribute chewing force over a wider foundation when bone density permits." },
-      { q: "Can I get permanent teeth on the same day as implant surgery?", a: "Yes. In suitable candidates, our 'Teeth-in-a-Day' protocol allows a high-strength provisional fixed bridge to be secured within 24 to 48 hours of surgery, ensuring you never have to go without teeth." },
-      { q: "Is full mouth implant surgery painful?", a: "The entire surgical procedure is carried out under profound, painless local anaesthesia. Post-operative swelling and discomfort are mild to moderate and managed with prescribed medications for 4 to 5 days." },
-      { q: "How do I clean and care for a fixed full-arch implant bridge?", a: "Fixed implant bridges stay in your mouth permanently. You brush them twice daily just like natural teeth and use a water flosser or interdental brushes to keep the space between the bridge and gums completely clean." },
+      { q: "Can I get fixed teeth on the same day as implant surgery?", a: "Yes. In suitable candidates, our 'Teeth-in-a-Day' protocol allows a high-strength provisional fixed bridge to be secured within 24 to 48 hours of surgery, so you do not have to go without teeth." },
+      { q: "Is full mouth implant surgery painful?", a: "The entire surgical procedure is carried out under effective local anaesthesia. Post-operative swelling and discomfort are mild to moderate and managed with prescribed medications for 4 to 5 days." },
+      { q: "How do I clean and care for a fixed full-arch implant bridge?", a: "Fixed implant bridges stay fixed in your mouth. You brush them twice daily just like natural teeth and use a water flosser or interdental brushes to keep the space between the bridge and gums completely clean." },
+      { q: "What happens at an All-on-4 or All-on-6 consultation?", a: "Dr. Sneha reviews your history, examines your mouth and takes a 3D scan to check bone volume. You then learn whether All-on-4, All-on-6 or another option suits you, how the provisional and final bridges work, and the timeline from surgery to final teeth." },
     ],
     updated: UPDATED,
   },
 
   {
-    slug: "wisdom-tooth-removal",
+    slug: "wisdom-tooth-removal-in-pune",
     category: "implants-surgery",
     imageKey: "wisdom",
     name: "Wisdom Tooth Removal",
     cardTitle: "Wisdom Tooth\nRemoval",
-    imageAlt: "Safe surgical removal of impacted third molar wisdom tooth at Dr. Sneha The Dental Studio Wadgaon Sheri",
+    imageAlt: "Safe surgical removal of impacted third molar wisdom tooth at Dr. Sneha-The Dental Studio Wadgaon Sheri",
     summary:
       "Gentle, pain-managed removal of impacted, painful, or misaligned wisdom teeth with rapid recovery.",
-    metaTitle: "Wisdom Tooth Removal in Pune | Wadgaon Sheri Clinic",
+    metaTitle: "Wisdom Tooth Removal Wadgaon Sheri, Pune",
     metaDescription:
-      "Gentle wisdom tooth removal in Wadgaon Sheri, Pune by Dr. Sneha Sardar (BDS). Safe removal of impacted teeth, digital X-rays & fast healing. Open till 9:30 PM.",
+      "Wisdom tooth removal in Wadgaon Sheri, Pune: gentle extraction of impacted teeth by Dr. Sneha Sardar (BDS). Wisdom tooth removal cost and recovery guide.",
     h1Lead: "Gentle relief from impacted pain with",
     h1Accent: "Comfortable Wisdom Tooth Removal",
     tagline:
@@ -1065,12 +1078,12 @@ export const treatments: Treatment[] = [
     facts: {
       duration: "30–45 min",
       visits: "1 procedure visit + 1 brief suture review",
-      comfort: "Complete local anaesthesia, zero pain during removal",
+      comfort: "Complete local anaesthesia, minimal discomfort during removal",
       recovery: "3–5 days to resume normal routine",
     },
     overview: [
-      "<strong>Wisdom teeth (third molars)</strong> are the last permanent teeth to emerge, typically appearing between the ages of 17 and 25. Because modern human jaws are often too small to accommodate them, wisdom teeth frequently become impacted—trapped beneath the gums, tilted sideways against adjacent molars, or only partially erupted. A partially erupted wisdom tooth creates a flap of gum tissue (<strong>pericoronitis</strong>) that traps food debris and bacteria, triggering excruciating pain, swollen lymph nodes, difficulty opening the mouth (trismus), and decay in healthy neighboring teeth. At <strong>Dr. Sneha – The Dental Studio</strong> in Wadgaon Sheri, Pune, we provide safe, gentle wisdom tooth removals for patients from Wadgaon Sheri, Kharadi, Viman Nagar, Kalyani Nagar, and Chandan Nagar.",
-      "Led by <strong>Dr. Sneha Sardar (BDS)</strong>, every procedure begins with targeted digital radiography to map root anatomy, bone curvature, and the proximity of the inferior alveolar nerve. Using gentle <strong>atraumatic surgical techniques</strong> and modern localized numbing, the tooth is sectioned into smaller fragments and removed with minimal pressure on surrounding bone. Most extractions take just 30 to 45 minutes, and our comprehensive aftercare instructions and cold-compress protocols ensure a rapid, comfortable recovery.",
+      "<strong>Wisdom teeth</strong> are the last molars to emerge, usually between ages 17 and 25, and often become impacted or partly erupted, causing pain, swelling, gum infection (pericoronitis) and decay in neighbouring teeth. At <strong>Dr. Sneha-The Dental Studio</strong> in Wadgaon Sheri, Pune, we offer gentle <strong>wisdom tooth removal</strong> for patients from Kharadi, Viman Nagar and Kalyani Nagar.",
+      "<strong>Dr. Sneha Sardar (BDS)</strong> maps root and nerve position on digital X-rays, then removes the tooth with atraumatic technique under local anaesthesia; most take 30 to 45 minutes. Other removals are covered under <strong><a href=\"/treatments/tooth-extraction-in-pune\">tooth extraction</a></strong>. You can <strong><a href=\"/contact-us\">book a consultation</a></strong> if a wisdom tooth is troubling you.",
     ],
     takeaways: [
       "Stops recurring jaw pain, gum infections (pericoronitis), and headaches caused by impacted third molars",
@@ -1114,26 +1127,27 @@ export const treatments: Treatment[] = [
     ],
     faqs: [
       { q: "What is the cost of wisdom tooth removal in Pune?", a: "Simple, fully erupted wisdom tooth removal ranges from ₹2,000 to ₹3,500; complex, impacted surgical extractions requiring bone clearance or tooth sectioning range from ₹4,500 to ₹7,500 in Pune depending on tooth depth and angulation." },
-      { q: "Is wisdom tooth removal painful?", a: "No. With targeted local anaesthesia, the entire tooth and surrounding jaw tissue are completely numb. You will feel mild pressure and vibration during the procedure, but zero sharp pain." },
+      { q: "Is wisdom tooth removal painful?", a: "No. With targeted local anaesthesia, the entire tooth and surrounding jaw tissue are completely numb. You will feel mild pressure and vibration during the procedure, but you should not feel sharp pain." },
       { q: "What is a dry socket and how can I prevent it?", a: "A dry socket (alveolar osteitis) occurs when the protective blood clot in the socket dislodges prematurely, exposing bone. You can prevent it by avoiding drinking straws, smoking, and vigorous spitting for 72 hours." },
       { q: "How much recovery time is needed after wisdom tooth surgery?", a: "Most patients return to light desk work or college within 24 to 48 hours. Mild cheek swelling peaks around day 2 and resolves completely within 4 to 5 days." },
       { q: "Do all four wisdom teeth need to be removed at the same time?", a: "Not necessarily. We only recommend removing wisdom teeth that are impacted, painful, decayed, or endangering adjacent teeth. However, if multiple third molars are impacted, removing both on one side at the same time saves recovery time." },
+      { q: "What happens at a wisdom tooth removal appointment?", a: "Dr. Sneha takes an X-ray to see the tooth position and nearby nerve, then numbs the area completely. The tooth is gently loosened, sectioned if needed and removed, and the area is cleaned and closed if required. Most removals take 30 to 45 minutes, and you receive written aftercare instructions." },
     ],
     updated: UPDATED,
   },
 
   {
-    slug: "tooth-extraction",
+    slug: "tooth-extraction-in-pune",
     category: "implants-surgery",
     imageKey: "wisdom",
     name: "Gentle Tooth Extraction",
     cardTitle: "Gentle Tooth\nExtraction",
-    imageAlt: "Atraumatic gentle tooth extraction preserving bone socket at Dr. Sneha The Dental Studio Wadgaon Sheri",
+    imageAlt: "Atraumatic gentle tooth extraction preserving bone socket at Dr. Sneha-The Dental Studio Wadgaon Sheri",
     summary:
       "Atraumatic, gentle tooth removal with socket preservation and replacement planning when a tooth cannot be saved.",
-    metaTitle: "Tooth Extraction in Wadgaon Sheri, Pune | Gentle Removal",
+    metaTitle: "Tooth Extraction in Pune | Wadgaon Sheri",
     metaDescription:
-      "Gentle tooth extraction in Wadgaon Sheri, Pune by Dr. Sneha Sardar (BDS). Atraumatic removal, socket preservation & replacement planning. Open till 9:30 PM.",
+      "Tooth extraction in Pune at our Wadgaon Sheri clinic: gentle, socket-preserving removal by Dr. Sneha Sardar (BDS). Cost, aftercare and replacement options.",
     h1Lead: "Comfort-first, pain-managed care with",
     h1Accent: "Gentle Tooth Extraction",
     tagline:
@@ -1143,12 +1157,12 @@ export const treatments: Treatment[] = [
     facts: {
       duration: "20–35 min",
       visits: "1 visit + complimentary follow-up review",
-      comfort: "Gentle local numbing, zero pain during removal",
+      comfort: "Gentle local numbing, minimal discomfort during removal",
       recovery: "1–2 days for light activities",
     },
     overview: [
-      "At <strong>Dr. Sneha – The Dental Studio</strong>, our clinical philosophy always prioritizes conserving your natural teeth whenever possible through fillings, crowns, or endodontic therapy. However, when a tooth is cracked beneath the bone margin, severely decayed beyond structural restoration, or loosened by end-stage periodontitis, timely removal is necessary to eliminate ongoing infection and protect surrounding jawbone health. At our clinic in Wadgaon Sheri, Pune, we perform gentle, <strong>atraumatic extractions</strong> for patients from Wadgaon Sheri, Kalyani Nagar, Viman Nagar, Kharadi, and Chandan Nagar.",
-      "Led by <strong>Dr. Sneha Sardar (BDS)</strong>, our tooth removal protocols utilize specialized <strong>microsurgical periotomes and luxators</strong> that expand the socket gently, releasing periodontal fibers without tearing gum tissue or fracturing the delicate alveolar bone walls. This atraumatic technique minimizes post-procedure soreness and preserves maximum bone volume for seamless future dental implant or bridge placement. Every patient receives crystal-clear aftercare guidelines and transparent tooth replacement guidance.",
+      "We always try to save a natural tooth first, but when a tooth is badly cracked, decayed beyond repair or loosened by advanced gum disease, timely <strong>tooth extraction</strong> protects the jawbone and stops infection. At <strong>Dr. Sneha-The Dental Studio</strong> in Wadgaon Sheri, Pune, we perform gentle, atraumatic extractions for patients from Kharadi, Viman Nagar and Kalyani Nagar.",
+      "<strong>Dr. Sneha Sardar (BDS)</strong> uses luxators and periotomes to preserve bone and plans replacement with a <strong><a href=\"/treatments/dental-implants-in-wadgaon-sheri\">dental implant</a></strong> or <strong><a href=\"/treatments/dental-crowns-and-bridges-in-pune\">bridge</a></strong>; wisdom teeth are covered under <strong><a href=\"/treatments/wisdom-tooth-removal-in-pune\">wisdom tooth removal</a></strong>. You can <strong><a href=\"/contact-us\">book a consultation</a></strong>, or call ahead for a same-day visit.",
     ],
     takeaways: [
       "Performed only when conservative restorative options have been thoroughly ruled out",
@@ -1196,22 +1210,23 @@ export const treatments: Treatment[] = [
       { q: "How soon should I replace an extracted tooth?", a: "We recommend discussing tooth replacement (such as a dental implant or fixed bridge) immediately. Leaving a gap unfilled causes neighboring teeth to drift, tilt, and opposing teeth to over-erupt." },
       { q: "What should I do if the socket keeps bleeding at home?", a: "Place a clean, damp cotton gauze pad or a moistened black tea bag directly over the socket and bite down firmly and continuously for 45 minutes without talking or spitting." },
       { q: "Can I get an implant placed on the same day as my extraction?", a: "In many cases, yes. If the surrounding bone is healthy and free of active infection, an immediate dental implant can be placed right into the extraction socket, saving months of treatment time." },
+      { q: "What happens during a tooth extraction?", a: "After an X-ray and thorough local numbing, Dr. Sneha loosens the tooth gently and removes it with minimal pressure on the surrounding bone. Gauze controls the bleeding, and you leave with written aftercare instructions and advice on replacing the tooth. Most simple extractions take 20 to 30 minutes." },
     ],
     updated: UPDATED,
   },
 
   {
-    slug: "frenectomy",
+    slug: "tongue-tie-surgery-in-pune",
     category: "implants-surgery",
     imageKey: "wisdom",
     name: "Frenectomy (Tongue-Tie Release)",
     cardTitle: "Frenectomy\n(Tongue-Tie)",
-    imageAlt: "Gentle laser frenectomy releasing restrictive tongue-tie and lip-tie at Dr. Sneha The Dental Studio Wadgaon Sheri",
+    imageAlt: "Gentle laser frenectomy releasing restrictive tongue-tie and lip-tie at Dr. Sneha-The Dental Studio Wadgaon Sheri",
     summary:
       "Quick, gentle laser release for tongue-tie and lip-tie restrictions in infants, children, and adults.",
-    metaTitle: "Frenectomy in Wadgaon Sheri, Pune | Tongue-Tie Release",
+    metaTitle: "Tongue-Tie Surgery in Pune | Frenectomy",
     metaDescription:
-      "Gentle tongue-tie and lip-tie surgery in Wadgaon Sheri, Pune by Dr. Sneha Sardar (BDS). Quick laser frenectomy, minimal bleeding & fast healing. Call today.",
+      "Tongue-tie surgery in Pune: gentle laser frenectomy for babies, children and adults by Dr. Sneha Sardar (BDS), Wadgaon Sheri. Frenectomy cost and recovery.",
     h1Lead: "Restore free oral movement with",
     h1Accent: "Gentle Laser Frenectomy",
     tagline:
@@ -1221,15 +1236,15 @@ export const treatments: Treatment[] = [
     facts: {
       duration: "15–20 min",
       visits: "1 quick visit + 1 healing review",
-      comfort: "Gentle topical & local numbing, zero laser pain",
+      comfort: "Gentle topical & local numbing, minimal discomfort",
       recovery: "Fast healing within 3–5 days",
     },
     overview: [
-      "A frenum is a natural band of muscular tissue that connects the tongue to the floor of the mouth (lingual frenum) or connects the upper lip to the gum tissue above the front teeth (labial frenum). When this tissue attachment is unusually short, tight, or thick, it creates a <strong>tongue-tie (ankyloglossia) or lip-tie</strong>. In infants, a tongue-tie can cause painful breastfeeding, poor latching, and inadequate weight gain. In growing children, it can impair speech articulation, cause swallowing difficulties, and lead to wide gaps (diastema) between the upper front teeth. At <strong>Dr. Sneha – The Dental Studio</strong> in Wadgaon Sheri, Pune, we provide gentle, precise frenectomies for babies, children, and adults from Wadgaon Sheri, Kalyani Nagar, Viman Nagar, and Kharadi.",
-      "Led by <strong>Dr. Sneha Sardar (BDS)</strong>, our clinic utilizes advanced <strong>soft-tissue dental laser technology</strong> to release restrictive frenums with exceptional precision. Unlike traditional scalpel surgery, laser frenectomy instantly vaporizes restrictive tissue while simultaneously sealing blood vessels and nerve endings. This results in virtually no bleeding, minimal post-operative discomfort, zero sutures in most cases, and accelerated tissue healing. Children and adults experience immediate freedom of tongue and lip motion with minimal downtime.",
+      "A <strong>tongue-tie (ankyloglossia) or lip-tie</strong> is an unusually short or tight band of tissue under the tongue or lip. It can cause painful feeding in babies, speech difficulty in children and gaps between front teeth. At <strong>Dr. Sneha-The Dental Studio</strong> in Wadgaon Sheri, Pune, we offer gentle <strong>laser frenectomy</strong> for babies, children and adults from Kharadi, Viman Nagar and Kalyani Nagar.",
+      "<strong>Dr. Sneha Sardar (BDS)</strong> uses a soft-tissue diode laser that releases the tissue precisely with minimal bleeding and, in most cases, no stitches. Related care includes <strong><a href=\"/treatments/kids-dentist-in-wadgaon-sheri\">kids dentistry</a></strong> and <strong><a href=\"/treatments/laser-dentistry-in-pune\">laser dentistry</a></strong>. You can <strong><a href=\"/contact-us\">book a consultation</a></strong> for your baby or yourself.",
     ],
     takeaways: [
-      "Virtually bloodless procedure using advanced soft-tissue laser technology with no scalpels",
+      "Minimal-bleeding procedure using advanced soft-tissue laser technology with no scalpels",
       "Eliminates feeding difficulties and poor latching in nursing infants",
       "Improves speech clarity, pronunciation of 't', 'd', 's', 'l' sounds, and tongue mobility",
       "Prevents orthodontic relapse and closes stubborn midline gaps between front teeth",
@@ -1271,9 +1286,10 @@ export const treatments: Treatment[] = [
     faqs: [
       { q: "What is the cost of a laser frenectomy in Pune?", a: "Laser frenectomy in Pune generally ranges from ₹4,000 to ₹8,500 depending on patient age (infant vs. adult), lingual vs. labial frenum complexity, and laser technology utilized." },
       { q: "Is a laser frenectomy painful for a baby or child?", a: "No. Topical numbing gel and gentle local anaesthesia ensure complete numbness. The laser procedure takes only 2 to 3 minutes, and most babies soothe immediately with nursing or cuddles right after." },
-      { q: "Why is laser frenectomy preferred over traditional scalpel surgery?", a: "Dental lasers seal blood vessels and nerve endings as they release tissue. This means zero bleeding, no stitches, minimal swelling, less infection risk, and significantly faster recovery." },
+      { q: "Why is laser frenectomy preferred over traditional scalpel surgery?", a: "Dental lasers seal blood vessels and nerve endings as they release tissue. This typically means minimal bleeding, few or no stitches, less swelling, lower infection risk, and faster recovery than scalpel surgery." },
       { q: "How soon can an infant breastfeed after a tongue-tie release?", a: "Immediately. In fact, mothers are encouraged to breastfeed in our private clinic room right after the procedure, as nursing provides natural comfort and exercises the newly freed tongue." },
       { q: "Will a frenectomy cure speech problems in children?", a: "Releasing a tight tongue-tie provides the physical freedom needed for proper tongue elevation. For older children who have formed compensatory speech habits, combining the release with speech therapy produces optimal results." },
+      { q: "What happens during a laser frenectomy visit?", a: "Dr. Sneha examines the tongue or lip attachment and explains the procedure. Topical gel and a small amount of local anaesthetic numb the area, and the laser releases the tissue in a few minutes. Infants can feed shortly afterwards, and you receive simple stretching and aftercare guidance for the next two weeks." },
     ],
     updated: UPDATED,
   },
@@ -1281,17 +1297,17 @@ export const treatments: Treatment[] = [
   // 4. ORTHODONTICS & CLEAR ALIGNERS
   // ==========================================
   {
-    slug: "clear-aligners",
+    slug: "clear-aligners-in-pune",
     category: "orthodontics",
     imageKey: "braces",
-    name: "Clear Aligners (Invisible Braces)",
+    name: "Clear Aligners",
     cardTitle: "Clear Aligners\n(Invisible Braces)",
-    imageAlt: "Discreet transparent custom clear aligners for teeth straightening at Dr. Sneha The Dental Studio Wadgaon Sheri",
+    imageAlt: "Discreet transparent custom clear aligners for teeth straightening at Dr. Sneha-The Dental Studio Wadgaon Sheri",
     summary:
-      "Virtually invisible, removable clear aligners to straighten crowded teeth and close gaps without wires or brackets.",
-    metaTitle: "Clear Aligners in Pune | Invisible Braces in Wadgaon Sheri",
+      "Nearly invisible, removable clear aligners to straighten crowded teeth and close gaps without wires or brackets.",
+    metaTitle: "Clear Aligners in Pune | Wadgaon Sheri",
     metaDescription:
-      "Discreet clear aligners in Wadgaon Sheri, Pune by Dr. Sneha Sardar (BDS). 3D digital planning, transparent removable trays & expert monitoring. Call today.",
+      "Clear aligners in Pune: invisible, removable braces by Dr. Sneha Sardar (BDS) in Wadgaon Sheri. Preview your smile in 3D; clear aligner cost and EMI options.",
     h1Lead: "Discreet, wire-free smile straightening with",
     h1Accent: "Custom Clear Aligners",
     tagline:
@@ -1301,16 +1317,16 @@ export const treatments: Treatment[] = [
     facts: {
       duration: "6–14 months average treatment",
       visits: "Check-in every 6–8 weeks",
-      comfort: "Gentle pressure, zero wire pokes or ulcers",
+      comfort: "Gentle pressure, no wires or brackets to poke or irritate",
       recovery: "Immediate adaptation to speaking within 2–3 days",
     },
     overview: [
-      "Crooked teeth, overlapping incisors, and unwanted gaps not only affect your self-confidence when smiling, but also make plaque removal difficult, increasing the risk of gum disease and uneven enamel wear. For working professionals, college students, and image-conscious adults, traditional metal braces can feel visually intrusive. <strong>Clear aligners (often known as invisible braces)</strong> represent a modern orthodontic breakthrough. Fabricated from medical-grade, BPA-free clear thermoplastic, each custom tray applies gentle, controlled forces to guide your teeth into ideal alignment step by step. At <strong>Dr. Sneha – The Dental Studio</strong> in Wadgaon Sheri, Pune, we welcome patients seeking discreet orthodontics from Wadgaon Sheri, Kalyani Nagar, Viman Nagar, Kharadi, and Chandan Nagar.",
-      "Led by <strong>Dr. Sneha Sardar (BDS)</strong> in close collaboration with our orthodontic team, treatment starts with a <strong>3D digital intraoral scan</strong> of your teeth. Advanced computer simulation software visualizes your treatment trajectory from start to finish, allowing you to preview your projected final smile before treatment even begins. Because clear aligners are completely removable, you can enjoy your favorite foods without dietary restrictions and maintain your normal brushing and flossing routine. With check-ins scheduled every 6 to 8 weeks, clear aligners fit effortlessly into busy corporate and academic schedules.",
+      "Crooked teeth and gaps affect your smile and make cleaning harder. <strong>Clear aligners (invisible braces)</strong> are custom, removable, nearly invisible trays that move teeth step by step without wires or brackets. At <strong>Dr. Sneha-The Dental Studio</strong> in Wadgaon Sheri, Pune, we help working professionals and students from Kharadi, Viman Nagar and Kalyani Nagar straighten their smiles discreetly.",
+      "<strong>Dr. Sneha Sardar (BDS)</strong> works with our orthodontic team, starting with a 3D intraoral scan and a digital preview of your result, with check-ins every 6 to 8 weeks. If your bite needs fixed appliances we compare <strong><a href=\"/treatments/braces-in-wadgaon-sheri\">braces</a></strong>, and you can add <strong><a href=\"/treatments/teeth-whitening-in-wadgaon-sheri\">teeth whitening</a></strong> afterwards. You can <strong><a href=\"/contact-us\">book a consultation</a></strong>.",
     ],
     takeaways: [
-      "Virtually undetectable from normal conversational distance—straighten teeth with complete confidence",
-      "100% removable for comfortable eating, special occasions, and effortless brushing and flossing",
+      "Nearly undetectable at normal conversational distance—straighten teeth with complete confidence",
+      "Fully removable for comfortable eating, special occasions, and effortless brushing and flossing",
       "3D digital treatment simulation lets you preview your final aligned smile before starting",
       "No painful wire tightening, sharp metal brackets, or emergency poky wire clinic visits",
     ],
@@ -1322,14 +1338,14 @@ export const treatments: Treatment[] = [
       { title: "Professional lifestyle needs", text: "Needing an aesthetic orthodontic solution that does not interfere with client meetings, presentations, or social events." },
     ],
     steps: [
-      { title: "3D digital intraoral scanning", text: "Capturing a high-precision digital scan of your dental arches with zero messy impression trays.", duration: "30 min" },
+      { title: "3D digital intraoral scanning", text: "Capturing a high-precision digital scan of your dental arches without messy impression trays.", duration: "30 min" },
       { title: "3D treatment plan & smile preview", text: "Generating a step-by-step digital roadmap showing tooth movement and expected duration.", duration: "3–5 days" },
       { title: "Aligner delivery & attachment placement", text: "Placing discreet tooth-coloured micro-attachments and delivering your initial sets of aligner trays.", duration: "30–45 min" },
       { title: "Progress monitoring & tray switches", text: "Progressing through trays every 10–14 days with orthodontic check-ins every 6–8 weeks.", duration: "15 min visits" },
     ],
     benefits: [
       { title: "Superior aesthetics", text: "Ultra-clear matte plastic matches the natural refraction of tooth enamel, remaining nearly invisible." },
-      { title: "Zero dietary restrictions", text: "Remove your trays to enjoy crunchy apples, nuts, rotis, and popcorn without damaging hardware." },
+      { title: "No dietary restrictions", text: "Remove your trays to enjoy crunchy apples, nuts, rotis, and popcorn without damaging hardware." },
       { title: "Optimal gum health", text: "Brush and floss normally without navigating around wires, preventing decalcification white spots and gingivitis." },
       { title: "Predictable gentle tooth movement", text: "Advanced thermo-formed materials deliver smooth, continuous biomechanical pressure for maximum comfort." },
     ],
@@ -1354,22 +1370,23 @@ export const treatments: Treatment[] = [
       { q: "Are clear aligners as effective as traditional metal braces?", a: "Yes, for the vast majority of mild, moderate, and many complex orthodontic conditions including crowding, spacing, and crossbites. Advanced 3D biomechanics provide highly predictable, accurate tooth movements." },
       { q: "How often do I need to change my aligner trays?", a: "Most patients advance to the next set of trays every 10 to 14 days, as directed by Dr. Sneha and the orthodontic team during routine monitoring visits." },
       { q: "Will wearing clear aligners affect my speech?", a: "Some patients notice a very slight lisp for the first 24 to 48 hours as the tongue adjusts to the smooth plastic. Normal speech returns rapidly as you practice talking." },
+      { q: "What happens at a clear aligner consultation?", a: "Dr. Sneha examines your teeth and bite, takes photographs and a digital 3D scan, and shows a preview of your planned movement and timeline. If aligners suit you, the custom trays are made, fitted at a second visit and checked every six to eight weeks." },
     ],
     updated: UPDATED,
   },
 
   {
-    slug: "braces",
+    slug: "braces-in-wadgaon-sheri",
     category: "orthodontics",
     imageKey: "braces",
     name: "Metal & Ceramic Braces",
     cardTitle: "Metal & Ceramic\nBraces",
-    imageAlt: "Modern low-profile metal and tooth-coloured ceramic braces at Dr. Sneha The Dental Studio Wadgaon Sheri",
+    imageAlt: "Modern low-profile metal and tooth-coloured ceramic braces at Dr. Sneha-The Dental Studio Wadgaon Sheri",
     summary:
       "Proven metal and tooth-coloured ceramic braces to correct complex dental crowding, gaps, and bite misalignments.",
-    metaTitle: "Braces in Wadgaon Sheri, Pune | Metal & Ceramic Braces Cost",
+    metaTitle: "Braces in Wadgaon Sheri | Cost in Pune",
     metaDescription:
-      "Modern metal & ceramic braces in Wadgaon Sheri, Pune by Dr. Sneha Sardar (BDS). Correct crowding, gaps & bites with gentle orthodontics. Open till 9:30 PM.",
+      "Braces in Wadgaon Sheri, Pune: metal and ceramic braces for teens and adults by Dr. Sneha Sardar (BDS) and visiting orthodontists. Braces cost explained.",
     h1Lead: "Predictable, proven alignment with",
     h1Accent: "Modern Metal & Ceramic Braces",
     tagline:
@@ -1383,8 +1400,8 @@ export const treatments: Treatment[] = [
       recovery: "Normal eating with dietary awareness",
     },
     overview: [
-      "A healthy, harmonious smile relies on teeth that align cleanly and fit together in a balanced chewing bite. Severe crowding, protruding front teeth, deep overbites, underbites, and crossbites not only affect appearance but can also cause premature enamel chipping, speech impediments, and chronic jaw joint (TMJ) strain. <strong>Fixed orthodontic braces</strong> remain one of the most reliable and clinically proven methods in modern dentistry to achieve comprehensive tooth movement and skeletal bite correction. At <strong>Dr. Sneha – The Dental Studio</strong> in Wadgaon Sheri, Pune, we provide personalized orthodontic care for teenagers and adults visiting from Wadgaon Sheri, Kalyani Nagar, Viman Nagar, Kharadi, and Chandan Nagar.",
-      "Led by <strong>Dr. Sneha Sardar (BDS)</strong> in partnership with experienced orthodontic specialists, we utilize modern low-profile mini-metal brackets as well as aesthetic, stain-resistant <strong>polycrystalline ceramic brackets</strong> that blend naturally with tooth enamel. Modern orthodontics relies on <strong>heat-activated nickel-titanium (NiTi) archwires</strong> that deliver gentle, continuous, biological forces with significantly less discomfort than traditional braces of the past. Through careful monthly monitoring and tailored bite engineering, we deliver stable, straight, and functional smiles that last a lifetime.",
+      "Crowding, protruding teeth, overbites and crossbites affect appearance and can strain the jaw and chip enamel. <strong>Fixed orthodontic braces</strong> are a proven way to correct them. At <strong>Dr. Sneha-The Dental Studio</strong> in Wadgaon Sheri, Pune, we provide personalised orthodontic care for teenagers and adults from Kharadi, Viman Nagar and Kalyani Nagar.",
+      "<strong>Dr. Sneha Sardar (BDS)</strong> works with experienced orthodontic specialists, using low-profile metal or stain-resistant ceramic brackets with heat-activated nickel-titanium archwires. Prefer a discreet option? See <strong><a href=\"/treatments/clear-aligners-in-pune\">clear aligners</a></strong>, and protect braces in sport with a <strong><a href=\"/treatments/night-guard-for-teeth-grinding-in-pune\">custom mouthguard</a></strong>. You can <strong><a href=\"/contact-us\">book a consultation</a></strong>.",
     ],
     takeaways: [
       "The undisputed gold standard for severe crowding, deep overbites, and complex jaw misalignments",
@@ -1406,8 +1423,8 @@ export const treatments: Treatment[] = [
       { title: "Monthly fine-tuning adjustments", text: "Periodic wire upgrades, space closures, and elastic wear to guide teeth into exact symmetry.", duration: "20 min visits" },
     ],
     benefits: [
-      { title: "Unmatched clinical control", text: "Capable of performing 3D root torque, rotational adjustments, and vertical extrusion that removable aligners may find challenging." },
-      { title: "Permanent bite correction", text: "Fixes deep overbites and crossbites to prevent abnormal tooth wear and protect jaw joints." },
+      { title: "Precise clinical control", text: "Capable of performing 3D root torque, rotational adjustments, and vertical extrusion that removable aligners may find challenging." },
+      { title: "Lasting bite correction", text: "Fixes deep overbites and crossbites to prevent abnormal tooth wear and protect jaw joints." },
       { title: "Discreet ceramic aesthetics available", text: "Clear ceramic brackets blend seamlessly with enamel, making braces much less noticeable." },
       { title: "Compliance-independent results", text: "Fixed 24/7 in your mouth, eliminating the risk of lost trays or forgotten wear time." },
     ],
@@ -1430,28 +1447,29 @@ export const treatments: Treatment[] = [
       { q: "What is the cost of braces in Pune?", a: "Metal braces in Pune typically range from ₹30,000 to ₹50,000, while aesthetic ceramic tooth-coloured braces range from ₹45,000 to ₹75,000 depending on misalignment complexity and treatment duration. Flexible monthly EMI payment options are provided." },
       { q: "What is the difference between metal and ceramic braces?", a: "Metal braces use high-grade stainless steel brackets that are extremely durable and cost-effective. Ceramic braces use translucent tooth-coloured materials that blend with your enamel for a subtle, aesthetic look while delivering identical alignment performance." },
       { q: "How long does treatment with braces typically take?", a: "Average treatment duration is between 12 and 18 months, depending on the severity of crowding, patient age, and bite complexity. Mild cases can conclude in under 12 months." },
-      { q: "Do braces hurt?", a: "The bonding process itself is completely painless. For 2 to 3 days following initial placement and monthly wire adjustments, you may feel mild pressure or soreness when chewing, which is easily managed with soft foods and mild analgesics." },
+      { q: "Do braces hurt?", a: "The bonding process itself is gentle and typically comfortable. For 2 to 3 days following initial placement and monthly wire adjustments, you may feel mild pressure or soreness when chewing, which is easily managed with soft foods and mild analgesics." },
       { q: "Can adults get braces in Wadgaon Sheri?", a: "Absolutely. Teeth can be moved at any age as long as your gums and bone are healthy. A large percentage of our orthodontic patients are adults seeking to improve their smile aesthetics and chewing function." },
+      { q: "What happens at my first braces appointment?", a: "Dr. Sneha examines your teeth and bite, takes X-rays and photographs and explains which type of braces suits you and how long treatment may take. Braces are usually fitted at a later visit, followed by short adjustment visits about once a month." },
     ],
     updated: UPDATED,
   },
 
   {
-    slug: "tmj-treatment",
+    slug: "tmj-treatment-in-pune",
     category: "orthodontics",
     imageKey: "general",
     name: "TMJ & Jaw Pain Treatment",
     cardTitle: "TMJ & Jaw\nPain Treatment",
-    imageAlt: "Clinical diagnosis of temporomandibular joint TMJ and custom stabilization splint therapy at Dr. Sneha The Dental Studio Wadgaon Sheri",
+    imageAlt: "Clinical diagnosis of temporomandibular joint TMJ and custom stabilization splint therapy at Dr. Sneha-The Dental Studio Wadgaon Sheri",
     summary:
       "Targeted therapy to relieve jaw clicking, chronic facial tension, morning headaches, and TMJ joint dysfunction.",
-    metaTitle: "TMJ Treatment in Pune | Jaw Pain Relief in Wadgaon Sheri",
+    metaTitle: "TMJ Treatment in Pune | Wadgaon Sheri",
     metaDescription:
-      "Targeted TMJ & jaw pain relief in Wadgaon Sheri, Pune by Dr. Sneha Sardar (BDS). Custom occlusal splints, bite balancing & headache relief. Open till 9:30 PM.",
+      "TMJ treatment in Pune: relief from jaw pain, clicking and tension headaches with custom splints by Dr. Sneha Sardar (BDS), Wadgaon Sheri. TMJ treatment cost.",
     h1Lead: "Relieve jaw clicking and headaches with",
     h1Accent: "Targeted TMJ & Jaw Pain Therapy",
     tagline:
-      "Persistent jaw clicking, chewing fatigue, locked jaws, and chronic morning headaches are hallmark signs of temporomandibular joint (TMJ) dysfunction. We identify the underlying causes and restore balanced, pain-free jaw mechanics.",
+      "Persistent jaw clicking, chewing fatigue, locked jaws, and chronic morning headaches are hallmark signs of temporomandibular joint (TMJ) dysfunction. We identify the underlying causes and restore balanced, comfortable jaw function.",
     procedureType: "TherapeuticProcedure",
     bodyLocation: "Temporomandibular joints, masticatory muscles, and dental occlusion",
     facts: {
@@ -1461,8 +1479,8 @@ export const treatments: Treatment[] = [
       recovery: "Symptom reduction often noticed within 1–2 weeks",
     },
     overview: [
-      "The <strong>temporomandibular joint (TMJ)</strong> connects your lower jawbone (mandible) to the temporal bone of your skull on both sides of your face, operating as a complex sliding hinge that enables speaking, chewing, and yawning. When this delicate joint is strained due to nocturnal teeth grinding (bruxism), bite misalignment, psychological stress, or physical trauma, <strong>temporomandibular disorder (TMD)</strong> develops. Patients frequently suffer from popping or clicking jaw sounds, difficulty opening the mouth, ear fullness, neck stiffness, and dull, throbbing headaches that are often mistaken for migraines. At <strong>Dr. Sneha – The Dental Studio</strong> in Wadgaon Sheri, Pune, we provide structured, conservative TMJ therapy for patients across Wadgaon Sheri, Kalyani Nagar, Viman Nagar, Kharadi, and Pune metro.",
-      "Led by <strong>Dr. Sneha Sardar (BDS)</strong>, our TMJ protocols begin with a comprehensive clinical evaluation of your masticatory muscle trigger points, joint range of motion, and dental contact balance. We focus on conservative, non-surgical therapies, including custom-milled hard acrylic <strong>occlusal stabilization splints (Michigan splints)</strong>, gentle jaw muscle decompression, stress-reduction techniques, and selective bite balancing. By deprogramming hyperactive jaw muscles and seating the joint heads in their natural orthopedic rest position, our treatment permanently eases muscle fatigue, halts enamel damage, and eliminates chronic jaw pain.",
+      "The <strong>temporomandibular joint (TMJ)</strong> is the hinge that connects your jaw to your skull. Grinding, stress, bite problems or injury can strain it, causing jaw clicking, difficulty opening, ear fullness, neck stiffness and headaches. At <strong>Dr. Sneha-The Dental Studio</strong> in Wadgaon Sheri, Pune, we offer conservative <strong>TMJ treatment</strong> for patients from Kharadi, Viman Nagar and Kalyani Nagar.",
+      "<strong>Dr. Sneha Sardar (BDS)</strong> assesses with digital X-rays and bite analysis and uses custom <strong>occlusal splints</strong>, jaw muscle therapy and bite balancing, without surgery. Grinding may need a <strong><a href=\"/treatments/night-guard-for-teeth-grinding-in-pune\">night guard</a></strong>; worn bites may need <strong><a href=\"/treatments/full-mouth-rehabilitation-in-pune\">full mouth rehabilitation</a></strong>. You can <strong><a href=\"/contact-us\">book a consultation</a></strong>.",
     ],
     takeaways: [
       "Accurately diagnoses the root cause behind jaw clicking, muscle fatigue, and morning headaches",
@@ -1508,24 +1526,25 @@ export const treatments: Treatment[] = [
       { q: "What is the cost of TMJ treatment in Pune?", a: "Comprehensive TMJ consultation, digital bite analysis, and custom laboratory-fabricated stabilization splint therapy in Pune typically ranges from ₹6,000 to ₹16,000 depending on splint design, bite complexity, and calibration visits." },
       { q: "What is the difference between a custom TMJ splint and a store-bought mouthguard?", a: "Over-the-counter boil-and-bite mouthguards are soft and flexible, which actually stimulates nighttime chewing and worsens jaw muscle hyperactivity. A custom clinical TMJ splint is made of precision-milled rigid acrylic that deprograms muscles and guides the joint into an orthopedic rest position." },
       { q: "Can TMJ dysfunction cause headaches and neck pain?", a: "Yes. The temporomandibular joint shares nerve networks with neck and facial muscles. Chronic clenching overworks the temporalis and masseter muscles, causing frequent tension headaches radiating around the temples, eyes, and upper back." },
-      { q: "Does TMJ treatment require surgery?", a: "Over 90% of TMJ disorders respond exceptionally well to conservative, non-surgical therapies such as custom splints, bite balancing, jaw physiotherapy, and stress management. Joint surgery is considered only in rare cases of severe internal disc dislocation or arthritis." },
+      { q: "Does TMJ treatment require surgery?", a: "Most TMJ disorders respond well to conservative, non-surgical therapies such as custom splints, bite balancing, jaw physiotherapy, and stress management. Joint surgery is considered only in rare cases of severe internal disc dislocation or arthritis." },
       { q: "How long does it take to experience relief from TMJ jaw pain?", a: "Most patients report a noticeable decrease in jaw soreness, muscle tightness, and morning headaches within 1 to 2 weeks of diligent nightly splint wear." },
+      { q: "What happens at a TMJ assessment?", a: "Dr. Sneha asks about your pain, clicking and headaches, checks jaw movement and muscle tenderness, examines your bite and may take X-rays. If a splint is advised, impressions are taken and the splint is fitted at a second visit, with follow-ups to fine-tune the fit." },
     ],
     updated: UPDATED,
   },
 
   {
-    slug: "mouth-guards",
+    slug: "night-guard-for-teeth-grinding-in-pune",
     category: "orthodontics",
     imageKey: "general",
     name: "Night Guards & Sports Mouthguards",
     cardTitle: "Night Guards\n& Mouthguards",
-    imageAlt: "Custom-fitted transparent night guard and protective sports mouthguard at Dr. Sneha The Dental Studio Wadgaon Sheri",
+    imageAlt: "Custom-fitted transparent night guard and protective sports mouthguard at Dr. Sneha-The Dental Studio Wadgaon Sheri",
     summary:
       "Custom-fitted dental guards to stop nighttime teeth grinding (bruxism) and protect smiles from sports impacts.",
-    metaTitle: "Night Guards & Sports Mouthguards in Pune | Custom Fit",
+    metaTitle: "Night Guard for Teeth Grinding, Pune",
     metaDescription:
-      "Custom night guards for teeth grinding & sports mouthguards in Wadgaon Sheri, Pune by Dr. Sneha Sardar. Comfortable protection & custom fit. Open till 9:30 PM.",
+      "Night guard for teeth grinding in Pune, plus custom sports mouthguards, by Dr. Sneha Sardar (BDS) in Wadgaon Sheri. Protect enamel and jaw joints; cost guide.",
     h1Lead: "Protect your smile around the clock with",
     h1Accent: "Custom Night Guards & Sports Mouthguards",
     tagline:
@@ -1535,12 +1554,12 @@ export const treatments: Treatment[] = [
     facts: {
       duration: "20 min impression + 15 min fitting",
       visits: "2 visits (Digital scan & Delivery)",
-      comfort: "100% comfortable, non-invasive custom fit",
+      comfort: "Comfortable, non-invasive custom fit",
       recovery: "Immediate protection upon wear",
     },
     overview: [
-      "Enamel is the hardest biological substance in the human body, but it is vulnerable to two major causes of irreversible damage: unconscious nocturnal <strong>teeth grinding (bruxism)</strong> and sports-related dental trauma. During sleep, bruxism can generate bite pressures up to 3 times greater than normal chewing forces, causing enamel chipping, micro-cracks, flattening of molar cusps, and tooth sensitivity. Similarly, contact sports like cricket, football, basketball, and martial arts account for a high percentage of chipped front teeth and jaw fractures. At <strong>Dr. Sneha – The Dental Studio</strong> in Wadgaon Sheri, Pune, we design precision-engineered custom guards for patients from Wadgaon Sheri, Kalyani Nagar, Viman Nagar, Kharadi, and Chandan Nagar.",
-      "Led by <strong>Dr. Sneha Sardar (BDS)</strong>, our protective appliances are custom-crafted using advanced digital impressions and vacuum-formed medical-grade polymers. For nighttime bruxism, we provide <strong>dual-laminate night guards</strong> featuring a soft, cushioned inner lining for comfort and a hard outer shell for long-term wear resistance. For athletes, our <strong>multi-layered sports mouthguards</strong> absorb and disperse heavy blunt impacts across the entire dental arch, shielding teeth, lips, tongue, and jaw joints from severe trauma. Unlike bulky, ill-fitting store-bought guards, our custom appliances stay securely in place, allow effortless breathing, and provide superior protection.",
+      "Enamel is tough but not unbreakable: night-time <strong>teeth grinding (bruxism)</strong> and sports impacts chip teeth, crack enamel and cause sensitivity, and a custom guard absorbs those forces. At <strong>Dr. Sneha-The Dental Studio</strong> in Wadgaon Sheri, Pune, we make a <strong>night guard for teeth grinding</strong> and sports mouthguards for patients from Kharadi, Viman Nagar and Kalyani Nagar.",
+      "<strong>Dr. Sneha Sardar (BDS)</strong> uses digital impressions and medical-grade dual-laminate or multi-layer material for a secure fit and easy breathing. Jaw pain with grinding may need <strong><a href=\"/treatments/tmj-treatment-in-pune\">TMJ treatment</a></strong>, and we make mouthguards that fit over <strong><a href=\"/treatments/braces-in-wadgaon-sheri\">braces</a></strong>. You can <strong><a href=\"/contact-us\">book a consultation</a></strong>.",
     ],
     takeaways: [
       "Custom-molded to your exact dental impressions for airtight retention and effortless breathing",
@@ -1588,6 +1607,7 @@ export const treatments: Treatment[] = [
       { q: "How long do custom night guards last?", a: "A high-quality dual-laminate night guard typically lasts between 2 and 5 years, depending on the severity of your nighttime grinding and proper daily maintenance." },
       { q: "Can I wear my night guard on either the upper or lower teeth?", a: "Custom night guards are most commonly made for the upper dental arch because it provides superior retention and comfort. However, if you have missing upper teeth or extensive restorations, a lower guard can be custom-made instead." },
       { q: "Can a sports mouthguard be worn with braces?", a: "Yes! Special orthodontic sports mouthguards are custom-designed with built-in channels that protect both your teeth and your braces brackets from blunt sports impacts." },
+      { q: "What happens when I get a custom night guard or mouthguard?", a: "Dr. Sneha takes a precise digital scan or impression of your teeth, and the guard is made in a dental laboratory. At the fitting, it is checked on your teeth and bite and adjusted for comfort. Most patients need two visits, with a quick check after a few weeks." },
     ],
     updated: UPDATED,
   },
@@ -1595,17 +1615,17 @@ export const treatments: Treatment[] = [
   // 5. COSMETIC & LASER DENTISTRY
   // ==========================================
   {
-    slug: "teeth-whitening",
+    slug: "teeth-whitening-in-wadgaon-sheri",
     category: "cosmetic-laser",
     imageKey: "whitening",
     name: "In-Clinic LED Teeth Whitening",
     cardTitle: "In-Clinic\nTeeth Whitening",
-    imageAlt: "Professional in-clinic LED teeth whitening treatment at Dr. Sneha The Dental Studio Wadgaon Sheri",
+    imageAlt: "Professional in-clinic LED teeth whitening treatment at Dr. Sneha-The Dental Studio Wadgaon Sheri",
     summary:
       "Dentist-supervised in-clinic LED teeth whitening for visibly brighter teeth in a single 45-minute visit.",
-    metaTitle: "Teeth Whitening in Wadgaon Sheri, Pune | In-Clinic LED",
+    metaTitle: "Teeth Whitening in Wadgaon Sheri, Pune",
     metaDescription:
-      "Professional in-clinic teeth whitening in Wadgaon Sheri, Pune by Dr. Sneha Sardar (BDS). Lift deep coffee & tea stains safely in 45 mins. Open till 9:30 PM.",
+      "Teeth whitening in Wadgaon Sheri, Pune: in-clinic LED whitening by Dr. Sneha Sardar (BDS) in about 45-60 minutes for a brighter smile. See teeth whitening cost.",
     h1Lead: "A visibly brighter, radiant smile with",
     h1Accent: "Professional In-Clinic Teeth Whitening",
     tagline:
@@ -1619,14 +1639,14 @@ export const treatments: Treatment[] = [
       recovery: "Immediate luminous results, normal routine",
     },
     overview: [
-      "Over time, daily consumption of tea, coffee, turmeric, red wine, and natural aging can cause tooth enamel to lose its youthful brilliance, resulting in a yellowish or dull appearance. While store-bought whitening toothpastes and home strips only scrape superficial surface debris, <strong>professional in-clinic teeth whitening</strong> uses clinically formulated hydrogen peroxide or carbamide peroxide gels activated by specialized cool-temperature LED light to penetrate enamel micro-pores. This safely dissolves stubborn organic stain compounds deep within the dentin without stripping or weakening your enamel. At <strong>Dr. Sneha – The Dental Studio</strong> in Wadgaon Sheri, Pune, we deliver radiant, camera-ready smiles for patients visiting from Wadgaon Sheri, Kalyani Nagar, Viman Nagar, Kharadi, and Chandan Nagar.",
-      "Led by <strong>Dr. Sneha Sardar (BDS)</strong>, every whitening session begins with a shade analysis and the application of a cured resin <strong>gingival barrier</strong> to protect your sensitive gums, lips, and soft tissues. The medical-grade whitening gel is applied in controlled 15-minute cycles under <strong>cool blue LED illumination</strong>. We also apply post-whitening potassium nitrate and fluoride desensitizing agents, ensuring your procedure is remarkably comfortable with minimal to zero post-treatment sensitivity. In just 45 to 60 minutes, your smile can brighten by multiple shades.",
+      "Tea, coffee, turmeric and ageing dull enamel over time. <strong>Professional in-clinic teeth whitening</strong> uses dentist-applied peroxide gel with cool LED activation to lift deep stains without stripping enamel. At <strong>Dr. Sneha-The Dental Studio</strong> in Wadgaon Sheri, Pune, we brighten smiles for patients from Kharadi, Viman Nagar and Kalyani Nagar in about 45 to 60 minutes.",
+      "<strong>Dr. Sneha Sardar (BDS)</strong> checks your shade, protects your gums with a barrier and applies desensitising care afterwards; results vary from person to person. Many people start with <strong><a href=\"/treatments/teeth-cleaning-in-wadgaon-sheri\">teeth cleaning</a></strong>, and for shape changes <strong><a href=\"/treatments/dental-veneers-in-pune\">veneers</a></strong> may suit you. You can <strong><a href=\"/contact-us\">book a consultation</a></strong>.",
     ],
     takeaways: [
       "Lightens deep coffee, tea, tobacco, and age stains by up to 4 to 8 shades in a single appointment",
       "Dentist-applied liquid dam barrier completely isolates gums to prevent chemical irritation",
-      "Cool LED activation ensures zero heat damage to the living dental pulp chamber",
-      "Includes protective post-treatment enamel desensitization for a pain-free, comfortable experience",
+      "Cool LED activation is designed to avoid heat damage to the living dental pulp",
+      "Includes protective post-treatment enamel desensitization for a comfortable experience",
     ],
     signsHeading: "When should you consider professional teeth whitening in Pune?",
     signs: [
@@ -1663,27 +1683,28 @@ export const treatments: Treatment[] = [
       "Pre-existing tooth fillings, veneers, or crowns do not lighten with whitening gels and may need polishing or shade matching",
     ],
     faqs: [
-      { q: "What is the cost of professional teeth whitening in Pune?", a: "In-clinic LED teeth whitening in Pune generally ranges from ₹7,000 to ₹14,000 per full session, depending on the whitening system used (e.g., Pola Office, Philips Zoom, or Ultradent Opalescence) and inclusion of post-treatment remineralization kits." },
+      { q: "What is the cost of professional teeth whitening in Pune?", a: "In-clinic LED teeth whitening in Pune generally ranges from ₹7,000 to ₹14,000 per full session, depending on the whitening system used and inclusion of post-treatment remineralization kits." },
       { q: "Does teeth whitening damage or thin natural tooth enamel?", a: "No. Professional dentist-supervised whitening utilizes neutral pH hydrogen peroxide that specifically oxidizes organic pigment molecules inside enamel pores without altering the mineral crystalline structure of the tooth." },
       { q: "How long do the results of in-clinic teeth whitening last?", a: "Whitening results typically last between 1 and 3 years, depending on your dietary and lifestyle habits. Limiting tobacco, heavy chai, and coffee helps keep your teeth radiant much longer." },
-      { q: "Will professional teeth whitening make my teeth sensitive?", a: "At The Dental Studio, Dr. Sneha uses advanced gels with built-in desensitizers (potassium nitrate and fluoride). Any minor sensitivity is mild, temporary, and fades within 24 to 48 hours." },
+      { q: "Will professional teeth whitening make my teeth sensitive?", a: "At Dr. Sneha-The Dental Studio, Dr. Sneha uses advanced gels with built-in desensitizers (potassium nitrate and fluoride). Any minor sensitivity is mild, temporary, and fades within 24 to 48 hours." },
       { q: "Can teeth whitening lighten existing dental crowns or tooth fillings?", a: "No. Whitening gels only lift stains from natural organic tooth enamel. Existing porcelain crowns, composite fillings, or veneers will maintain their original shade." },
+      { q: "What happens during an in-clinic whitening session?", a: "Dr. Sneha checks your teeth and gums, records your starting shade and protects your gums with a barrier. The whitening gel is applied in cycles under an LED lamp, then a desensitising agent is applied. The session takes about 45 to 60 minutes, and you receive guidance for keeping results." },
     ],
     updated: UPDATED,
   },
 
   {
-    slug: "veneers",
+    slug: "dental-veneers-in-pune",
     category: "cosmetic-laser",
     imageKey: "makeover",
     name: "Dental Veneers & Laminates",
     cardTitle: "Dental Veneers\n& Laminates",
-    imageAlt: "Custom ultra-thin porcelain dental veneers and aesthetic laminates at Dr. Sneha The Dental Studio Wadgaon Sheri",
+    imageAlt: "Custom ultra-thin porcelain dental veneers and aesthetic laminates at Dr. Sneha-The Dental Studio Wadgaon Sheri",
     summary:
       "Ultra-thin, custom porcelain laminates and composite veneers to correct chips, stubborn stains, gaps, and minor misalignments.",
-    metaTitle: "Dental Veneers in Pune | Porcelain Laminates Wadgaon Sheri",
+    metaTitle: "Dental Veneers in Pune | Wadgaon Sheri",
     metaDescription:
-      "Transform your smile with porcelain veneers in Wadgaon Sheri, Pune by Dr. Sneha Sardar (BDS). Fix chips, gaps & stubborn stains naturally. Call today.",
+      "Dental veneers in Pune: porcelain and composite veneers by Dr. Sneha Sardar (BDS), Wadgaon Sheri, to fix chips, stains and gaps. Veneers cost explained.",
     h1Lead: "A flawless, camera-ready smile with",
     h1Accent: "Custom Dental Veneers & Laminates",
     tagline:
@@ -1697,12 +1718,12 @@ export const treatments: Treatment[] = [
       recovery: "Immediate gorgeous smile reveal",
     },
     overview: [
-      "When front teeth suffer from permanent intrinsic discoloration (such as fluorosis or tetracycline staining), chipped enamel corners, subtle rotations, or stubborn gaps (diastema), traditional whitening or orthodontics alone may not achieve the desired aesthetic harmony. <strong>Dental veneers—often referred to as porcelain laminates</strong>—are ultra-thin (0.3 to 0.5 mm), custom-milled ceramic shells engineered to fit seamlessly over the front surface of your teeth. They mimic the optical depth, light refraction, and subtle translucency of pristine natural enamel. At <strong>Dr. Sneha – The Dental Studio</strong> in Wadgaon Sheri, Pune, we create bespoke veneer smiles for patients from Wadgaon Sheri, Kalyani Nagar, Viman Nagar, Kharadi, and Chandan Nagar.",
-      "Led by <strong>Dr. Sneha Sardar (BDS)</strong>, our cosmetic approach emphasizes conservative, minimally invasive preparation that preserves maximum natural tooth enamel. We utilize digital photography, intraoral scans, and facial proportion analysis to customize the shape, shade, and texture of each veneer to complement your lip dynamics, facial symmetry, and skin undertones. Whether you choose premium <strong>E-max lithium disilicate porcelain laminates</strong> or hand-sculpted direct composite veneers, your new smile will look authentic, luminous, and gracefully natural.",
+      "When front teeth are stained, chipped or gapped, whitening or braces alone may not be enough. <strong>Dental veneers</strong> are ultra-thin porcelain or composite shells bonded to the front of your teeth for a natural, even look. At <strong>Dr. Sneha-The Dental Studio</strong> in Wadgaon Sheri, Pune, we create veneers for patients from Kharadi, Viman Nagar and Kalyani Nagar.",
+      "<strong>Dr. Sneha Sardar (BDS)</strong> designs with digital photography and intraoral scans and shows a mock-up first, preserving as much enamel as possible. A single chipped tooth may need only <strong><a href=\"/treatments/chipped-tooth-repair-in-pune\">dental bonding</a></strong>; several changes suit a <strong><a href=\"/treatments/smile-makeover-in-pune\">smile makeover</a></strong>. You can <strong><a href=\"/contact-us\">book a consultation</a></strong>.",
     ],
     takeaways: [
       "Custom-designed ultra-thin ceramic shells that recreate lifelike enamel translucency",
-      "Permanently masks severe fluorosis, tetracycline stains, enamel hypoplasia, and dark teeth",
+      "Masks severe fluorosis, tetracycline stains, enamel hypoplasia, and dark teeth",
       "Closes front gaps, repairs chipped corners, and evens out worn, irregular tooth edges",
       "Highly stain-resistant porcelain surfaces resist discoloration from tea, coffee, and turmeric",
     ],
@@ -1746,22 +1767,23 @@ export const treatments: Treatment[] = [
       { q: "How long do porcelain veneers last?", a: "High-grade porcelain veneers (such as E-max) routinely last 10 to 15+ years when cared for with proper daily brushing, flossing, and a night guard if you clench." },
       { q: "Is the dental veneer procedure reversible?", a: "Traditional porcelain veneers require removing a micro-thin layer of enamel, meaning the tooth will always require a protective restoration. Direct composite veneers, however, can often be placed with minimal or no enamel removal." },
       { q: "Can I eat normally with dental veneers?", a: "Yes! Once permanently bonded, veneers become an integral part of your tooth. You can eat normal meals comfortably, although biting directly into very hard items like bones or ice cubes should be avoided." },
+      { q: "What happens at a dental veneer consultation?", a: "Dr. Sneha examines your teeth, takes photographs and scans and discusses the look you want. A diagnostic mock-up lets you preview the shape and shade before anything is changed. If you proceed, the veneers are made and bonded at a second visit, with a short review afterwards." },
     ],
     updated: UPDATED,
   },
 
   {
-    slug: "smile-makeover",
+    slug: "smile-makeover-in-pune",
     category: "cosmetic-laser",
     imageKey: "makeover",
     name: "Smile Makeover & Smile Design",
     cardTitle: "Smile Makeover\n& Design",
-    imageAlt: "Comprehensive smile makeover and digital smile design planning at Dr. Sneha The Dental Studio Wadgaon Sheri",
+    imageAlt: "Comprehensive smile makeover and digital smile design planning at Dr. Sneha-The Dental Studio Wadgaon Sheri",
     summary:
       "Tailored cosmetic smile transformation combining veneers, whitening, alignment, and gum recontouring for a radiant smile.",
-    metaTitle: "Smile Makeover in Pune | Cosmetic Dentist Wadgaon Sheri",
+    metaTitle: "Smile Makeover in Pune | Wadgaon Sheri",
     metaDescription:
-      "Comprehensive smile makeover in Wadgaon Sheri, Pune by Dr. Sneha Sardar (BDS). Veneers, whitening & gum design tailored to your face. Call for consultation.",
+      "Smile makeover in Pune: personalised smile design by Dr. Sneha Sardar (BDS), cosmetic dentist in Wadgaon Sheri. Preview your new smile; smile makeover cost.",
     h1Lead: "A harmonious, radiant transformation with",
     h1Accent: "Custom Smile Makeover & Design",
     tagline:
@@ -1775,8 +1797,8 @@ export const treatments: Treatment[] = [
       recovery: "Immediate radiant transformation",
     },
     overview: [
-      "A confident, charismatic smile has the power to transform personal relationships, career trajectories, and overall self-esteem. However, when a smile presents with multiple overlapping cosmetic concerns—such as discoloured enamel, uneven tooth lengths, chipped corners, crooked alignment, and an excessively gummy smile—a single standalone treatment is rarely enough. A comprehensive <strong>smile makeover</strong> is a coordinated, bespoke aesthetic journey that addresses all elements of your smile simultaneously. At <strong>Dr. Sneha – The Dental Studio</strong> in Wadgaon Sheri, Pune, we design customized smile transformations for patients visiting from Wadgaon Sheri, Kalyani Nagar, Viman Nagar, Kharadi, and Pune metro.",
-      "Led by <strong>Dr. Sneha Sardar (BDS)</strong>, our smile design process blends medical art with dental science. Using <strong>Digital Smile Design (DSD)</strong> principles, high-resolution facial photography, and intraoral scans, we map your tooth shapes and proportions to match your unique lip curvature, facial symmetry, and complexion. Depending on your individual goals, your smile makeover may combine porcelain veneers, composite bonding, in-clinic LED whitening, clear aligner alignment, and laser gum recontouring. We invite you to <strong>test-drive your new smile</strong> with diagnostic mock-ups before any permanent treatment begins, ensuring you love your new look from day one.",
+      "When several concerns overlap, such as colour, chips, spacing, alignment or a gummy smile, one treatment rarely does it all. A <strong>smile makeover</strong> coordinates them into one personalised plan. At <strong>Dr. Sneha-The Dental Studio</strong> in Wadgaon Sheri, Pune, we design smiles as a cosmetic dentist for patients from Kharadi, Viman Nagar and Kalyani Nagar.",
+      "<strong>Dr. Sneha Sardar (BDS)</strong> uses <strong>Digital Smile Design</strong> principles and a mock-up you can try before treatment, combining options such as <strong><a href=\"/treatments/dental-veneers-in-pune\">veneers</a></strong>, <strong><a href=\"/treatments/teeth-whitening-in-wadgaon-sheri\">teeth whitening</a></strong> and <strong><a href=\"/treatments/clear-aligners-in-pune\">clear aligners</a></strong>. You can <strong><a href=\"/contact-us\">book a consultation</a></strong> to preview your smile.",
     ],
     takeaways: [
       "Holistic aesthetic redesign tailored to your facial features, lip line, and skin tone",
@@ -1801,7 +1823,7 @@ export const treatments: Treatment[] = [
       { title: "Bespoke, natural beauty", text: "Every smile is customized with individual tooth characterization to look authentically yours, never artificial." },
       { title: "Rejuvenates facial aesthetics", text: "Restoring proper tooth length and fullness provides youthful support to the lips and reduces facial lines." },
       { title: "Comprehensive functional balance", text: "Enhances cosmetic beauty while ensuring teeth meet in a balanced, comfortable chewing occlusion." },
-      { title: "Predictable results", text: "Test-driving your prototype ensures zero surprises and 100% aesthetic satisfaction with your final smile." },
+      { title: "Predictable results", text: "Test-driving your prototype helps you know what to expect and approve your design before your final smile is created." },
     ],
     aftercare: [
       { when: "Initial adaptation", text: "Enjoy softer foods for the first 24 to 48 hours while bonding resins achieve ultimate structural hardness." },
@@ -1824,41 +1846,42 @@ export const treatments: Treatment[] = [
       { q: "Can I see what my new smile will look like before starting?", a: "Yes! With Digital Smile Design and physical intraoral mock-ups, Dr. Sneha places a temporary trial prototype over your natural teeth so you can see, evaluate, and approve your new smile in the mirror before any permanent treatment begins." },
       { q: "Does a smile makeover hurt?", a: "No. Modern cosmetic procedures are gentle and performed under localized numbing or completely non-invasively. Most patients describe the process as remarkably comfortable." },
       { q: "How do I maintain my smile makeover results long-term?", a: "Maintain consistent twice-daily brushing with a non-abrasive toothpaste, floss daily, attend bi-annual dental cleanings, and wear a custom protective night guard if you clench your teeth during sleep." },
+      { q: "What happens at a smile makeover consultation?", a: "Dr. Sneha listens to what you would like to change, examines your teeth, gums and bite and takes photographs and scans. You then see a smile design and a mock-up, along with a phased plan of recommended treatments, so you can approve every step before treatment begins." },
     ],
     updated: UPDATED,
   },
 
   {
-    slug: "dental-bonding",
+    slug: "chipped-tooth-repair-in-pune",
     category: "cosmetic-laser",
     imageKey: "general",
     name: "Dental Bonding & Chipped Tooth Repair",
     cardTitle: "Dental Bonding\n& Repair",
-    imageAlt: "Direct composite dental bonding and chipped front tooth repair at Dr. Sneha The Dental Studio Wadgaon Sheri",
+    imageAlt: "Direct composite dental bonding and chipped front tooth repair at Dr. Sneha-The Dental Studio Wadgaon Sheri",
     summary:
       "Same-day cosmetic repair of chipped, cracked, or gapped front teeth with tooth-coloured composite resin.",
-    metaTitle: "Dental Bonding in Pune | Chipped Tooth Repair Wadgaon Sheri",
+    metaTitle: "Chipped Tooth Repair & Bonding in Pune",
     metaDescription:
-      "Same-day dental bonding in Wadgaon Sheri, Pune by Dr. Sneha Sardar (BDS). Repair chipped teeth, close gaps & smooth enamel in 1 visit. Open till 9:30 PM.",
+      "Chipped tooth repair in Pune: same-day dental bonding by Dr. Sneha Sardar (BDS), Wadgaon Sheri, to fix chips and close gaps, often without drilling. Cost guide.",
     h1Lead: "Instant, same-day cosmetic repair with",
     h1Accent: "Composite Dental Bonding",
     tagline:
-      "A chipped front tooth or annoying gap does not always require an expensive crown or veneer. High-grade nano-hybrid composite bonding restores tooth shape, function, and aesthetics in a single painless visit.",
+      "A chipped front tooth or annoying gap does not always require an expensive crown or veneer. High-grade nano-hybrid composite bonding restores tooth shape, function, and aesthetics in a single, comfortable visit.",
     procedureType: "NoninvasiveProcedure",
     bodyLocation: "Front incisors, canines, and visible tooth margins",
     facts: {
       duration: "30–45 min per tooth",
       visits: "Single visit",
-      comfort: "Virtually painless, often zero anaesthesia required",
+      comfort: "Often needs no anaesthesia",
       recovery: "Immediate return to normal activities",
     },
     overview: [
-      "Accidental slips, sports impacts, biting into hard seeds, or natural enamel wear can leave front teeth with chipped corners, jagged edges, or hairline cracks. In other cases, small natural gaps (diastema) between incisors detract from an otherwise harmonious smile. When the damage is superficial to moderate and does not threaten the tooth nerve, <strong>dental bonding</strong> offers an ideal, conservative cosmetic solution. Using medical-grade, shade-matched <strong>nano-hybrid composite resin</strong>, <strong>Dr. Sneha Sardar</strong> skillfully sculpts and layers the material directly onto your tooth, curing it with a specialized LED light to recreate natural tooth contours. At <strong>Dr. Sneha – The Dental Studio</strong> in Wadgaon Sheri, Pune, we provide same-day cosmetic bonding for patients from Wadgaon Sheri, Kalyani Nagar, Viman Nagar, Kharadi, and Chandan Nagar.",
-      "Dental bonding is one of the most minimally invasive and cost-effective procedures in modern cosmetic dentistry. In most cases, natural enamel requires zero drilling or only microscopic conditioning, preserving 100% of your healthy tooth structure. Once applied, the resin is hand-sculpted, cured, and polished to a lifelike gloss that matches the natural light reflection of surrounding teeth. Patients walk out with a completely restored smile in less than 45 minutes.",
+      "A chipped or gapped front tooth is a common reason patients visit our Wadgaon Sheri, Pune clinic for <strong>chipped tooth repair</strong>. <strong>Dental bonding</strong> sculpts shade-matched composite resin directly onto the tooth to restore its shape and close small gaps, often without drilling, in one visit. At <strong>Dr. Sneha-The Dental Studio</strong>, we see patients from Kharadi, Viman Nagar and Kalyani Nagar.",
+      "<strong>Dr. Sneha Sardar (BDS)</strong> layers nano-hybrid composite, hardens it with an LED curing light and polishes it to a natural finish, usually within 45 minutes per tooth. For bigger changes compare <strong><a href=\"/treatments/dental-veneers-in-pune\">dental veneers</a></strong> or a <strong><a href=\"/treatments/smile-makeover-in-pune\">smile makeover</a></strong>. You can <strong><a href=\"/contact-us\">book a consultation</a></strong>.",
     ],
     takeaways: [
       "Fast same-day cosmetic restoration completed in a single 30-to-45-minute appointment",
-      "Micro-conservative approach requiring virtually no enamel drilling or injections in most cases",
+      "Micro-conservative approach requiring little or no enamel drilling or injections in most cases",
       "Multi-shade nano-hybrid resin perfectly matches adjacent tooth colour, opacity, and gloss",
       "Economical, budget-friendly alternative to laboratory-fabricated porcelain veneers",
     ],
@@ -1879,7 +1902,7 @@ export const treatments: Treatment[] = [
       { title: "Instant cosmetic gratification", text: "See your chipped or gapped tooth restored to perfection before you leave the dental chair." },
       { title: "Preserves maximum natural enamel", text: "No aggressive shaving or cutting of healthy tooth enamel required." },
       { title: "Cost-effective cosmetic solution", text: "Significantly more affordable per tooth than porcelain veneers or ceramic crowns." },
-      { title: "Painless and needle-free", text: "Because the procedure rarely reaches sensitive dentin, anaesthetic injections are usually unnecessary." },
+      { title: "Comfortable and often needle-free", text: "Because the procedure rarely reaches sensitive dentin, anaesthetic injections are usually unnecessary." },
     ],
     aftercare: [
       { when: "First 24 hours", text: "Avoid biting directly into hard foods (like apples or crusty bread) and avoid dark staining liquids while resin stabilizes." },
@@ -1899,25 +1922,26 @@ export const treatments: Treatment[] = [
     faqs: [
       { q: "What is the cost of dental bonding in Pune?", a: "Composite dental bonding for chipped tooth repair or gap closure in Pune typically ranges from ₹1,500 to ₹3,500 per tooth, depending on the extent of enamel fracture and surface area treated." },
       { q: "How long does dental bonding last?", a: "High-grade nano-hybrid composite bonding typically lasts between 4 and 8 years with proper daily care, avoiding hard biting habits, and routine dental cleanings." },
-      { q: "Does dental bonding hurt or require injections?", a: "In the vast majority of cases, dental bonding is completely painless and requires zero anaesthetic injections because work is confined to the insensitive outer enamel layer." },
+      { q: "Does dental bonding hurt or require injections?", a: "In the vast majority of cases, dental bonding is usually comfortable and often needs no anaesthetic injection because work is confined to the insensitive outer enamel layer." },
       { q: "Can dental bonding close gaps between my front teeth?", a: "Yes! Dental bonding is one of the quickest, most economical ways to close small to moderate gaps (diastema) between front teeth in a single 45-minute visit." },
       { q: "Can bonded teeth be whitened later?", a: "Composite resin does not respond to teeth whitening gels. If you are planning to whiten your teeth, we recommend whitening first, followed by shade-matching the bonding to your newly brightened enamel." },
+      { q: "What happens during a dental bonding visit?", a: "Dr. Sneha chooses a composite shade that matches your tooth, lightly conditions the surface and applies the resin in layers, shaping and hardening it with an LED light. It is then polished to a natural finish. Most bonding takes 30 to 45 minutes per tooth, and you can eat normally afterwards." },
     ],
     updated: UPDATED,
   },
 
   {
-    slug: "gum-treatment",
+    slug: "gum-treatment-in-wadgaon-sheri",
     category: "cosmetic-laser",
     imageKey: "gum",
     name: "Gum Disease & Periodontal Treatment",
     cardTitle: "Gum Disease\nTreatment",
-    imageAlt: "Deep periodontal scaling root planing and laser gum disease treatment at Dr. Sneha The Dental Studio Wadgaon Sheri",
+    imageAlt: "Deep periodontal scaling root planing and laser gum disease treatment at Dr. Sneha-The Dental Studio Wadgaon Sheri",
     summary:
       "Comprehensive periodontal care, deep scaling, root planing, and laser therapy to stop bleeding gums and save teeth.",
-    metaTitle: "Gum Treatment in Wadgaon Sheri, Pune | Bleeding Gums Care",
+    metaTitle: "Gum Treatment in Wadgaon Sheri, Pune",
     metaDescription:
-      "Targeted gum disease treatment in Wadgaon Sheri, Pune by Dr. Sneha Sardar (BDS). Stop bleeding gums, deep scaling & laser gum care. Open till 9:30 PM.",
+      "Gum treatment in Wadgaon Sheri, Pune: bleeding gums, deep cleaning and gum disease care by Dr. Sneha Sardar (BDS). See gum treatment cost in Pune and book.",
     h1Lead: "Healthy, firm gums for lifelong teeth with",
     h1Accent: "Targeted Gum Disease Treatment",
     tagline:
@@ -1931,8 +1955,8 @@ export const treatments: Treatment[] = [
       recovery: "Rapid gum firming within 3–7 days",
     },
     overview: [
-      "Healthy gums are the biological foundation that holds your teeth securely in your jawbone. When microbial plaque and hardened tartar (calculus) accumulate beneath the gumline, bacteria trigger chronic inflammation known initially as gingivitis. If left untreated, the infection deepens into <strong>periodontitis</strong>—destroying periodontal ligament fibers and dissolving the alveolar bone that anchors your tooth roots. Periodontitis is the number one cause of adult tooth loss and has been clinically linked to systemic conditions including diabetes and cardiovascular disease. At <strong>Dr. Sneha – The Dental Studio</strong> in Wadgaon Sheri, Pune, we provide advanced periodontal care for patients from Wadgaon Sheri, Kalyani Nagar, Viman Nagar, Kharadi, and Chandan Nagar.",
-      "Led by <strong>Dr. Sneha Sardar (BDS)</strong>, our periodontal protocols focus on eliminating deep bacterial colonies and promoting tissue regeneration. We perform thorough <strong>ultrasonic scaling and root planing (deep cleaning)</strong>, smoothing rough root surfaces so healthy gum tissues can re-attach. For deeper periodontal pockets, we utilize soft-tissue laser decontamination to sterilize inaccessible micro-crevices without cutting or sutures. With routine periodontal maintenance and tailored home hygiene regimens, we stop gum bleeding, eliminate foul mouth odor, and stabilize your natural teeth for decades.",
+      "Plaque and tartar below the gumline inflame the gums (gingivitis); untreated, the infection becomes <strong>periodontitis</strong> and destroys the bone that holds teeth, a leading cause of adult tooth loss. At <strong>Dr. Sneha-The Dental Studio</strong> in Wadgaon Sheri, Pune, we provide <strong>gum treatment</strong> for bleeding, swollen or receding gums for patients from Kharadi, Viman Nagar and Kalyani Nagar.",
+      "<strong>Dr. Sneha Sardar (BDS)</strong> uses ultrasonic scaling, root planing and soft-tissue laser decontamination for deeper pockets, then a home-care plan. Mild cases may settle after <strong><a href=\"/treatments/teeth-cleaning-in-wadgaon-sheri\">teeth cleaning</a></strong>; deeper pockets may use <strong><a href=\"/treatments/laser-dentistry-in-pune\">laser dentistry</a></strong>. You can <strong><a href=\"/contact-us\">book a consultation</a></strong>.",
     ],
     takeaways: [
       "Stops gum bleeding, redness, and persistent bad breath caused by chronic bacterial infection",
@@ -1955,7 +1979,7 @@ export const treatments: Treatment[] = [
     ],
     benefits: [
       { title: "Prevents tooth loss", text: "Preserves the alveolar bone and periodontal ligament fibers holding your natural teeth in place." },
-      { title: "Eliminates chronic bad breath", text: "Eradicates hidden bacterial colonies, restoring fresh, odor-free breath permanently." },
+      { title: "Eliminates chronic bad breath", text: "Eradicates hidden bacterial colonies, helping restore fresher breath." },
       { title: "Improves systemic wellness", text: "Reduces bloodstream bacteremia and systemic inflammation linked to diabetes and heart conditions." },
       { title: "Restores firm, pink gum aesthetics", text: "Reverses redness and swelling, returning your gums to their natural, healthy, firm appearance." },
     ],
@@ -1979,23 +2003,24 @@ export const treatments: Treatment[] = [
       { q: "Is gum disease treatment painful?", a: "No. Deep scaling and root planing are performed under gentle local anaesthesia. You will feel light vibrations and water cooling, but no pain. Post-procedure soreness is mild and resolves within 2 to 3 days." },
       { q: "Can receding gums grow back after treatment?", a: "Gums that have receded due to bone loss cannot naturally grow back on their own. However, treatment halts further recession immediately. For severe aesthetic concerns, gum grafting or pinhole surgical rejuvenation can restore lost coverage." },
       { q: "What is the difference between regular teeth cleaning and deep scaling?", a: "Regular cleaning (scaling) removes surface plaque and tartar above the gumline. Deep scaling and root planing reaches below the gumline into deep pockets to clean root surfaces where bacteria destroy supporting bone." },
-      { q: "Can gum disease be cured completely?", a: "Early gum disease (gingivitis) can be completely reversed. Advanced periodontitis cannot be 'cured' because lost bone does not regrow naturally, but it can be permanently stabilized and halted with proper periodontal therapy and regular maintenance." },
+      { q: "Can gum disease be cured completely?", a: "Early gum disease (gingivitis) can be completely reversed. Advanced periodontitis cannot be 'cured' because lost bone does not regrow naturally, but it can be stabilized and kept under control with proper periodontal therapy and regular maintenance." },
+      { q: "What happens at a gum treatment appointment?", a: "Dr. Sneha measures the gum pockets, checks for bleeding and takes X-rays to assess bone levels. Deep cleaning is then done with an ultrasonic scaler and fine instruments under local anaesthesia, sometimes with laser support. You receive a home-care plan and a review visit to check healing." },
     ],
     updated: UPDATED,
   },
 
   {
-    slug: "laser-dentistry",
+    slug: "laser-dentistry-in-pune",
     category: "cosmetic-laser",
     imageKey: "general",
     name: "Laser Dentistry & Soft Tissue Care",
     cardTitle: "Laser\nDentistry",
-    imageAlt: "Advanced soft tissue dental laser procedure at Dr. Sneha The Dental Studio Wadgaon Sheri",
+    imageAlt: "Advanced soft tissue dental laser procedure at Dr. Sneha-The Dental Studio Wadgaon Sheri",
     summary:
-      "Advanced diode laser treatments for virtually bloodless gum sculpting, depigmentation, and gentle oral soft-tissue care.",
-    metaTitle: "Laser Dentistry in Pune | Soft Tissue Care Wadgaon Sheri",
+      "Advanced diode laser treatments for minimal-bleeding gum sculpting, depigmentation, and gentle oral soft-tissue care.",
+    metaTitle: "Laser Dentistry in Pune | Wadgaon Sheri",
     metaDescription:
-      "Advanced laser dentistry in Wadgaon Sheri, Pune by Dr. Sneha Sardar (BDS). Gentle gum contouring, dark gum depigmentation & pain-free healing. Call today.",
+      "Laser dentistry in Pune: gentle laser gum contouring, depigmentation and mouth ulcer care by Dr. Sneha Sardar (BDS), Wadgaon Sheri. Laser dentistry cost guide.",
     h1Lead: "Gentle, bloodless dental precision with",
     h1Accent: "Advanced Laser Dentistry",
     tagline:
@@ -2005,15 +2030,15 @@ export const treatments: Treatment[] = [
     facts: {
       duration: "15–30 min",
       visits: "1 visit + complimentary healing review",
-      comfort: "Gentle topical or localized numbing, zero scalpel pain",
+      comfort: "Gentle topical or localized numbing, no scalpel",
       recovery: "Rapid healing within 2–4 days",
     },
     overview: [
-      "Traditional soft-tissue oral surgery has long been associated with scalpels, bleeding, sutures, and prolonged healing periods. Dental laser technology has revolutionized this experience. By utilizing concentrated, coherent light energy at specialized wavelengths, <strong>soft-tissue diode lasers</strong> precisely vaporize compromised or excessive tissue while simultaneously cauterizing capillaries and sealing nerve endings. This results in an almost bloodless surgical field, dramatically reduced post-operative swelling, and accelerated cellular biostimulation. At <strong>Dr. Sneha – The Dental Studio</strong> in Wadgaon Sheri, Pune, we utilize state-of-the-art dental lasers for patients across Wadgaon Sheri, Kalyani Nagar, Viman Nagar, Kharadi, and Chandan Nagar.",
-      "Led by <strong>Dr. Sneha Sardar (BDS)</strong>, our laser capabilities encompass aesthetic gum recontouring for gummy smiles, <strong>laser gum depigmentation</strong> to lighten naturally dark or patchy gums, frenectomies for tongue-ties, periodontal pocket sterilization, and instant pain relief for <strong>aphthous mouth ulcers (canker sores)</strong>. Because the laser beam sterilizes the tissue as it operates, the risk of post-operative infection is nearly eliminated, and patients can return to their daily routines immediately with minimal need for painkillers.",
+      "Dental lasers treat gums and soft tissue with minimal bleeding and often without stitches. A <strong>soft-tissue diode laser</strong> precisely reshapes or removes tissue while sealing blood vessels. At <strong>Dr. Sneha-The Dental Studio</strong> in Wadgaon Sheri, Pune, we offer <strong>laser dentistry</strong> for patients from Kharadi, Viman Nagar and Kalyani Nagar.",
+      "<strong>Dr. Sneha Sardar (BDS)</strong> uses it for gum contouring, <strong>laser gum depigmentation</strong>, mouth ulcers and tongue-tie release, with protective eyewear and a fresh sterile tip each time. Lasers also support <strong><a href=\"/treatments/gum-treatment-in-wadgaon-sheri\">gum treatment</a></strong> and <strong><a href=\"/treatments/tongue-tie-surgery-in-pune\">frenectomy</a></strong>. You can <strong><a href=\"/contact-us\">book a consultation</a></strong>.",
     ],
     takeaways: [
-      "Virtually bloodless procedures with no scalpels and zero stitches in most soft-tissue treatments",
+      "Minimal-bleeding procedures with no scalpels and no stitches in most soft-tissue treatments",
       "Instant pain relief and rapid 24-to-48-hour healing for recurrent aphthous mouth ulcers",
       "Laser gum depigmentation lightens dark, melanotic gums to a natural, healthy pink shade in 1 visit",
       "Precision cosmetic gum sculpting corrects uneven, gummy smiles with mathematical symmetry",
@@ -2029,13 +2054,13 @@ export const treatments: Treatment[] = [
       { title: "Clinical evaluation & treatment planning", text: "Assessing soft-tissue biotype, melanin depth, or aesthetic gum symmetry with digital imaging.", duration: "10 min" },
       { title: "Gentle topical or local numbing", text: "Applying topical numbing gel or a whisper of local anaesthetic for complete comfort.", duration: "5 min" },
       { title: "Precision laser application", text: "Calibrated laser energy precisely sculpts tissue, sterilizes pockets, or treats ulcer surfaces in minutes.", duration: "10–15 min" },
-      { title: "Post-treatment care & review", text: "Rinsing with antiseptic solution and reviewing simple healing guidelines with zero stitches needed.", duration: "5 min" },
+      { title: "Post-treatment care & review", text: "Rinsing with antiseptic solution and reviewing simple healing guidelines with no stitches needed in most cases.", duration: "5 min" },
     ],
     benefits: [
       { title: "Minimal bleeding & swelling", text: "Laser energy coagulates micro-vessels instantly, maintaining a clean, bloodless field during and after." },
       { title: "Faster, comfortable recovery", text: "Cellular photobiomodulation accelerates collagen healing, allowing tissues to recover in 2 to 4 days." },
       { title: "Reduced infection risk", text: "The high-temperature laser beam kills 99.9% of bacteria upon contact, creating an inherently sterile surgical zone." },
-      { title: "Zero sutures in most cases", text: "Eliminates the discomfort of stitches tugging inside the mouth or requiring a return visit for suture removal." },
+      { title: "No sutures in most cases", text: "Eliminates the discomfort of stitches tugging inside the mouth or requiring a return visit for suture removal." },
     ],
     aftercare: [
       { when: "First 24 hours", text: "Stick to cool or room-temperature soft foods; avoid hot, spicy, or crunchy snacks that could irritate healing tissue." },
@@ -2058,82 +2083,7 @@ export const treatments: Treatment[] = [
       { q: "Do laser dental treatments require stitches?", a: "In almost all soft-tissue laser treatments, stitches are completely unnecessary. Because the laser cauterizes blood vessels and seals tissue margins as it works, the area heals naturally without sutures." },
       { q: "How does laser treatment help with mouth ulcers (canker sores)?", a: "Applying low-level laser energy to an aphthous ulcer seals exposed nerve endings instantly, providing immediate pain relief and shortening the healing time from 10–14 days down to 24–48 hours." },
       { q: "What is the cost of laser dental treatment in Pune?", a: "Laser ulcer treatment costs ₹1,000–₹2,000 per lesion; laser cosmetic gum contouring ranges from ₹3,000 to ₹8,000 depending on the number of teeth; and laser gum depigmentation typically ranges from ₹6,000 to ₹14,000 for a full arch." },
-    ],
-    updated: UPDATED,
-  },
-  // ==========================================
-  // BACKWARD COMPATIBILITY ALIAS
-  // ==========================================
-  {
-    slug: "braces-and-aligners",
-    category: "orthodontics",
-    imageKey: "braces",
-    name: "Braces & Clear Aligners",
-    cardTitle: "Braces & Clear\nAligners",
-    imageAlt: "Digital invisible clear aligners and modern ceramic braces",
-    summary:
-      "Clear aligners and aesthetic braces for predictable, straight smiles.",
-    metaTitle: "Braces & Clear Aligners in Wadgaon Sheri, Pune | The Dental Studio",
-    metaDescription:
-      "Straighten crooked teeth, close gaps and align your bite with clear aligners or ceramic braces in Wadgaon Sheri with Dr. Sneha Sardar.",
-    h1Lead: "Confidence in every smile with",
-    h1Accent: "Braces & Clear Aligners",
-    tagline:
-      "Straight teeth are healthier, easier to clean, and more confident. Choose discreet clear aligners or modern ceramic braces.",
-    procedureType: "NoninvasiveProcedure",
-    bodyLocation: "Upper and lower dental arches",
-    facts: {
-      duration: "6–18 months",
-      visits: "Every 4–8 weeks",
-      comfort: "Gentle pressure, smooth appliances",
-      recovery: "Immediate normal routine",
-    },
-    overview: [
-      "Orthodontics has evolved dramatically. Today, patients can choose between nearly invisible <strong>clear aligner trays</strong> or sleek, <strong>tooth-coloured ceramic brackets</strong> that correct teeth comfortably.",
-      "At <strong>Dr. Sneha – The Dental Studio</strong>, we use <strong>digital 3D scans</strong> to map out your tooth movement from start to finish. You can preview your aligned smile before starting treatment.",
-    ],
-    takeaways: [
-      "Clear aligners and ceramic braces options available",
-      "Corrects crowding, spacing, rotations, and bite discrepancies",
-      "Digital 3D smile simulation before starting",
-      "Supervised by visiting orthodontic specialists",
-    ],
-    signsHeading: "When to consider teeth alignment",
-    signs: [
-      { title: "Crowding or overlapping teeth", text: "Teeth that are hard to clean with regular brushing." },
-      { title: "Spacing & gaps", text: "Spaces between teeth affecting confidence or trapping food." },
-      { title: "Bite misalignment", text: "Upper and lower teeth not meeting comfortably." },
-      { title: "Adult relapse", text: "Teeth that have shifted years after childhood braces." },
-    ],
-    steps: [
-      { title: "Digital 3D scan", text: "Optical scanning replaces messy impressions for high precision.", duration: "15 min" },
-      { title: "Simulation & plan", text: "Preview your virtual before-and-after smile simulation.", duration: "25 min" },
-      { title: "Appliance delivery", text: "Fitting brackets or delivering custom clear aligner trays.", duration: "30 min" },
-      { title: "Routine reviews", text: "Progress checks every 6 to 8 weeks to issue new aligners or adjust wires.", duration: "15 min" },
-    ],
-    benefits: [
-      { title: "Discreet options", text: "Clear aligners and ceramic brackets blend in with your smile." },
-      { title: "Easier oral hygiene", text: "Aligned teeth trap less food and reduce lifetime cavity risk." },
-      { title: "Balanced bite", text: "Protects jaw joints and enamel from uneven wear." },
-      { title: "Lasting confidence", text: "A straight, radiant smile transforms your presence." },
-    ],
-    aftercare: [
-      { when: "Daily routine", text: "Wear aligners 20–22 hours daily or brush around brackets carefully." },
-      { when: "Every review", text: "Attend appointments on schedule to keep treatment on track." },
-      { when: "Post-treatment", text: "Wear retainers as prescribed to keep your aligned teeth permanent." },
-    ],
-    tips: [
-      "Keep aligners in their case when eating so they are not misplaced",
-      "Use an orthodontic toothbrush for cleaning around fixed brackets",
-    ],
-    warnings: [
-      "Poking wire causing cheek irritation",
-      "Wearing aligners for fewer hours than prescribed",
-    ],
-    faqs: [
-      { q: "Which is better: braces or clear aligners?", a: "Clear aligners are nearly invisible and removable, making them popular for adults. Braces are fixed and ideal for complex bite movements. Dr. Sneha will help you choose the best option." },
-      { q: "Can adults straighten their teeth?", a: "Yes! Teeth can be moved safely at any age with healthy gums and bone. Many of our orthodontic patients are adults." },
-      { q: "Do I need retainers after treatment?", a: "Yes. Retainers hold teeth in their new positions while bone stabilizes, ensuring your straight smile lasts permanently." },
+      { q: "What happens during a laser dentistry procedure?", a: "Dr. Sneha examines the area, explains the procedure and numbs it with topical gel or local anaesthetic. Everyone in the room wears protective eyewear while the diode laser is used for a few minutes to contour, depigment or treat the tissue, usually without stitches. You then receive simple healing guidance." },
     ],
     updated: UPDATED,
   },
@@ -2144,14 +2094,14 @@ export const distinctTreatments = treatments.filter(
 );
 
 export const FEATURED_TREATMENT_SLUGS = [
-  "general-dentistry",
-  "root-canal-treatment",
-  "dental-implants",
-  "clear-aligners",
-  "teeth-whitening",
-  "smile-makeover",
-  "gum-treatment",
-  "wisdom-tooth-removal",
+  "dental-check-up-in-wadgaon-sheri",
+  "root-canal-treatment-in-wadgaon-sheri",
+  "dental-implants-in-wadgaon-sheri",
+  "clear-aligners-in-pune",
+  "teeth-whitening-in-wadgaon-sheri",
+  "smile-makeover-in-pune",
+  "gum-treatment-in-wadgaon-sheri",
+  "wisdom-tooth-removal-in-pune",
 ];
 
 export const featuredTreatments = FEATURED_TREATMENT_SLUGS.map((slug) =>

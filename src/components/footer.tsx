@@ -14,7 +14,7 @@ const QUICK_LINKS = [
   { label: "Our Treatments", href: "/treatments" },
   { label: "Smile Gallery", href: "/smile-gallery" },
   { label: "Contact Us", href: "/contact-us" },
-  { label: "Virtual Clinic Tour", href: "/#clinic-tour" },
+  { label: "Virtual Clinic Tour", href: "/smile-gallery" },
 ];
 
 export default function Footer() {
@@ -28,11 +28,11 @@ export default function Footer() {
         <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-12 lg:gap-8 xl:gap-10">
           {/* Col 1: Clinic Brand & Info (4 cols) */}
           <div className="lg:col-span-4">
-            <Link href="/" aria-label="Dr. Sneha – The Dental Studio home" className="inline-block">
+            <Link href="/" aria-label="Dr. Sneha-The Dental Studio home" className="inline-block">
               <Logo size="lg" priority={false} />
             </Link>
             <p className="mt-4 max-w-[360px] text-[13.5px] leading-relaxed text-white/80">
-              Advanced, gentle dental care for every smile and every age. Led by Dr. Sneha Sardar (BDS), we bring pain-free treatments, modern technology, and compassionate care to Wadgaon Sheri, Pune.
+              Advanced, gentle dental care for every smile and every age. Led by Dr. Sneha Sardar (BDS), our Wadgaon Sheri dental clinic in Pune brings pain-managed treatments, modern technology and compassionate care to families from Kharadi, Viman Nagar and Kalyani Nagar.
             </p>
 
             {/* Google Rating Pill */}

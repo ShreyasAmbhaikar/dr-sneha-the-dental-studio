@@ -5,7 +5,7 @@ One page, one primary keyword. The home page owns "dentist / dental clinic in Wa
 ## Implementation notes for this codebase
 
 - Service pages are data-driven: add entries to `src/lib/treatments.ts`; the page template, metadata, JSON-LD (MedicalProcedure, FAQPage, BreadcrumbList), sitemap and llms.txt pick them up automatically.
-- `braces-and-aligners` splits into `braces` and `clear-aligners` (the site is not live yet, so no redirect is needed; if it goes live first, add a 301 to `/treatments/braces`).
+- `braces-and-aligners` splits into `braces` and `clear-aligners` (the site is not live yet, so no redirect is needed; if it goes live first, add a 301 to `/treatments/braces-in-wadgaon-sheri`).
 - Update `metaTitle`/`h1` of the 8 live entries to the local formula below.
 - Neighbourhood pages need a new route (`src/app/[area]/page.tsx` or static routes) with their own data file.
 
@@ -14,31 +14,31 @@ One page, one primary keyword. The home page owns "dentist / dental clinic in Wa
 | URL | Primary keyword | Supporting keywords | Status |
 | --- | --- | --- | --- |
 | `/` | dentist in wadgaon sheri | dental clinic in wadgaon sheri, vadgaon sheri dentist, evening dentist pune | Live, retarget |
-| `/treatments/general-dentistry` | dental check-up in wadgaon sheri | dental consultation pune, family dentist | Live, retarget |
-| `/treatments/teeth-cleaning` | teeth cleaning in wadgaon sheri | scaling and polishing pune, cost | New |
-| `/treatments/tooth-coloured-fillings` | tooth filling in pune | cavity treatment, composite filling, cost | New |
-| `/treatments/root-canal-treatment` | root canal treatment in wadgaon sheri | cost in pune, single-sitting, microscope | Live, retarget |
-| `/treatments/tooth-extraction` | tooth extraction in pune | tooth removal near wadgaon sheri, cost | New |
-| `/treatments/wisdom-tooth-removal` | wisdom tooth removal in pune | impacted wisdom tooth, cost | Live, retarget |
-| `/treatments/dental-implants` | dental implants in wadgaon sheri | cost in pune, single tooth implant | Live, retarget |
-| `/treatments/full-mouth-implants` | full mouth dental implants pune | all-on-4, all-on-6 | New |
-| `/treatments/crowns-and-bridges` | dental crown in pune | zirconia crown cost, bridge | New |
-| `/treatments/dentures` | dentures in pune | partial, implant-supported, cost | New |
-| `/treatments/full-mouth-rehabilitation` | full mouth rehabilitation pune | worn teeth, bite correction | New |
-| `/treatments/braces` | braces in wadgaon sheri | braces cost in pune, ceramic braces | Split |
-| `/treatments/clear-aligners` | clear aligners in pune | invisible braces, aligner cost | Split |
-| `/treatments/teeth-whitening` | teeth whitening in wadgaon sheri | cost in pune | Live, retarget |
-| `/treatments/veneers` | dental veneers in pune | laminates, cost | New |
-| `/treatments/smile-makeover` | smile makeover in pune | smile designing, cosmetic dentist wadgaon sheri | Live, retarget |
-| `/treatments/dental-bonding` | chipped tooth repair pune | bonding, gap closure | New |
-| `/treatments/gum-treatment` | gum treatment in wadgaon sheri | bleeding gums, periodontal treatment | Live, retarget |
-| `/treatments/laser-dentistry` | laser dentistry in pune | laser gum treatment | New |
-| `/treatments/kids-dentistry` | kids dentist in wadgaon sheri | pediatric dentist pune | New |
-| `/treatments/emergency-dental-care` | emergency dentist in pune | toothache treatment, same-day dentist | New |
-| `/treatments/tooth-sensitivity` | tooth sensitivity treatment | sensitive teeth pune | New |
-| `/treatments/tmj-treatment` | tmj treatment in pune | jaw pain, splint therapy | New |
-| `/treatments/mouth-guards` | night guard for teeth grinding | sports mouth guard pune | New |
-| `/treatments/frenectomy` | tongue tie surgery pune | frenectomy for babies | New |
+| `/treatments/dental-check-up-in-wadgaon-sheri` | dental check-up in wadgaon sheri | dental consultation pune, family dentist | Live, retarget |
+| `/treatments/teeth-cleaning-in-wadgaon-sheri` | teeth cleaning in wadgaon sheri | scaling and polishing pune, cost | New |
+| `/treatments/tooth-filling-in-pune` | tooth filling in pune | cavity treatment, composite filling, cost | New |
+| `/treatments/root-canal-treatment-in-wadgaon-sheri` | root canal treatment in wadgaon sheri | cost in pune, single-sitting, microscope | Live, retarget |
+| `/treatments/tooth-extraction-in-pune` | tooth extraction in pune | tooth removal near wadgaon sheri, cost | New |
+| `/treatments/wisdom-tooth-removal-in-pune` | wisdom tooth removal in pune | impacted wisdom tooth, cost | Live, retarget |
+| `/treatments/dental-implants-in-wadgaon-sheri` | dental implants in wadgaon sheri | cost in pune, single tooth implant | Live, retarget |
+| `/treatments/full-mouth-dental-implants-in-pune` | full mouth dental implants pune | all-on-4, all-on-6 | New |
+| `/treatments/dental-crowns-and-bridges-in-pune` | dental crown in pune | zirconia crown cost, bridge | New |
+| `/treatments/dentures-in-pune` | dentures in pune | partial, implant-supported, cost | New |
+| `/treatments/full-mouth-rehabilitation-in-pune` | full mouth rehabilitation pune | worn teeth, bite correction | New |
+| `/treatments/braces-in-wadgaon-sheri` | braces in wadgaon sheri | braces cost in pune, ceramic braces | Split |
+| `/treatments/clear-aligners-in-pune` | clear aligners in pune | invisible braces, aligner cost | Split |
+| `/treatments/teeth-whitening-in-wadgaon-sheri` | teeth whitening in wadgaon sheri | cost in pune | Live, retarget |
+| `/treatments/dental-veneers-in-pune` | dental veneers in pune | laminates, cost | New |
+| `/treatments/smile-makeover-in-pune` | smile makeover in pune | smile designing, cosmetic dentist wadgaon sheri | Live, retarget |
+| `/treatments/chipped-tooth-repair-in-pune` | chipped tooth repair pune | bonding, gap closure | New |
+| `/treatments/gum-treatment-in-wadgaon-sheri` | gum treatment in wadgaon sheri | bleeding gums, periodontal treatment | Live, retarget |
+| `/treatments/laser-dentistry-in-pune` | laser dentistry in pune | laser gum treatment | New |
+| `/treatments/kids-dentist-in-wadgaon-sheri` | kids dentist in wadgaon sheri | pediatric dentist pune | New |
+| `/treatments/emergency-dentist-in-pune` | emergency dentist in pune | toothache treatment, same-day dentist | New |
+| `/treatments/tooth-sensitivity-treatment-in-pune` | tooth sensitivity treatment | sensitive teeth pune | New |
+| `/treatments/tmj-treatment-in-pune` | tmj treatment in pune | jaw pain, splint therapy | New |
+| `/treatments/night-guard-for-teeth-grinding-in-pune` | night guard for teeth grinding | sports mouth guard pune | New |
+| `/treatments/tongue-tie-surgery-in-pune` | tongue tie surgery pune | frenectomy for babies | New |
 | `/dentist-in-kharadi` | dentist in kharadi | dental clinic in kharadi, near EON IT Park | New |
 | `/dentist-in-viman-nagar` | dentist in viman nagar | dental clinic in viman nagar | New |
 | `/dentist-in-kalyani-nagar` | dentist in kalyani nagar | dental clinic kalyani nagar | New |

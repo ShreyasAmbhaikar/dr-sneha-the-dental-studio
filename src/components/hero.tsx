@@ -13,7 +13,7 @@ import { GroupIcon, ToothIcon } from "./icons";
 type Icon = ComponentType<SVGProps<SVGSVGElement> & { strokeWidth?: number | string }>;
 
 const STATS: { icon: Icon; value: string; label: string }[] = [
-  { icon: ToothIcon, value: "10+", label: "Years of Experience" },
+  { icon: ToothIcon, value: "14+", label: "Years of Experience" },
   { icon: GroupIcon, value: "1000+", label: "Happy Patients" },
   { icon: Star, value: "4.9/5", label: "Patient Rating\n(284 Google Reviews)" },
   { icon: ShieldCheck, value: "Strict", label: "Sterilization Protocols" },
@@ -31,7 +31,7 @@ export default function Hero() {
         <div className="pointer-events-none absolute inset-y-0 right-0 hidden w-[60.1%] lg:block">
           <Image
             src="/images/hero-patient-hd.webp"
-            alt="Smiling patient relaxing in the dental chair"
+            alt="Smiling patient relaxing in the dental chair at our dental clinic in Wadgaon Sheri, Pune"
             fill
             priority
             unoptimized
@@ -41,7 +41,7 @@ export default function Hero() {
 
         <div className="relative mx-auto w-full max-w-[1260px] px-5 pb-12 pt-10 sm:pt-12 lg:pb-0 lg:pt-[44px]">
           <div>
-            <p className="eyebrow text-[14px] text-teal sm:text-[16.5px] sm:tracking-[0.26em]">Complete Dental Care</p>
+            <p className="eyebrow text-[14px] text-teal sm:text-[16.5px] sm:tracking-[0.26em]">Dentist in Wadgaon Sheri, Pune</p>
 
             <h1 className="mt-3.5 font-display text-[38px] font-bold leading-[1.08] tracking-[-0.015em] text-navy sm:text-[46px] lg:text-[53px] lg:leading-[55px]">
               Healthy Smiles for a
@@ -50,7 +50,7 @@ export default function Hero() {
             </h1>
 
             <p className="mt-5 max-w-[460px] text-[17px] leading-[26px] text-ink sm:mt-6 sm:text-[18px] lg:text-[19.5px] lg:leading-[28px]">
-              Advanced, compassionate and personalized dental care for you and your family under the expertise of Dr. Sneha Sardar.
+              Gentle, personalized dental care for you and your family at our dental clinic in Wadgaon Sheri, Pune, led by Dr. Sneha Sardar (BDS).
             </p>
 
             <div className="mt-7 flex flex-wrap items-center gap-[24px] gap-y-4 sm:mt-8 lg:pb-[96px]">
@@ -60,7 +60,7 @@ export default function Hero() {
                 <ArrowRight className="h-[18px] w-[18px]" strokeWidth={2} />
               </Link>
               <Link
-                href="#clinic-tour"
+                href="/smile-gallery"
                 className="btn-outline h-[48px] w-[218px] gap-2.5 border-teal text-[16px]"
               >
                 <CircleChevronRight className="h-6 w-6 text-teal" strokeWidth={1.6} />
@@ -74,7 +74,7 @@ export default function Hero() {
         <div className="relative mx-auto mt-2 h-[300px] w-full max-w-[420px] [mask-image:linear-gradient(180deg,transparent_0%,#000_18%,#000_88%,transparent_100%)] lg:hidden">
           <Image
             src="/images/hero-patient-hd.webp"
-            alt="Smiling patient relaxing in the dental chair"
+            alt="Smiling patient relaxing in the dental chair at our dental clinic in Wadgaon Sheri, Pune"
             fill
             unoptimized
             className="object-cover object-[35%_center]"

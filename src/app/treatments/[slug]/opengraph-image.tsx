@@ -2,6 +2,8 @@ import { ImageResponse } from "next/og";
 import { site } from "@/lib/site";
 import { getTreatment, treatments } from "@/lib/treatments";
 
+export const dynamic = "force-static";
+
 export const alt = `${site.name} – dental treatment`;
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";

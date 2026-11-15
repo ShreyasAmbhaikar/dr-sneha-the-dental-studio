@@ -61,7 +61,7 @@ export default function Faq({ t }: { t: Treatment }) {
               </a>
 
               <p className="mt-2 text-center text-[11px] text-gray-500">
-                Mon–Sat 10:30 AM – 9:30 PM • Sunday morning slots
+                Mon–Sat 10:30–2:30 & 5:30–9:30 PM • Sun 10:30–1:30
               </p>
             </div>
           </div>

@@ -8,7 +8,7 @@ Working sheet: `citations-calendar.csv` — 38 rows (2 fixes, 35 new citations, 
 Name:     Dr. Sneha-The Dental Studio
 Address:  Ground Floor, Swaraj Complex, Shop No. 2/3/4, Opp. Datta Mandir,
           Wadgaon Sheri, Pune, Maharashtra 411014
-Phone:    +91 94041 42945
+Phone:    +91 74981 60682 (secondary +91 97666 55007, WhatsApp)
 Website:  https://<live domain>/          (no UTM on citations)
 Hours:    Mon–Sat 10:30 AM–2:30 PM and 5:30 PM–9:30 PM · Sun 10:30 AM–1:30 PM
 Category: Dental clinic / Dentist
@@ -45,5 +45,5 @@ Long description: reuse the GBP description from `03-gbp-optimization-playbook.m
 
 ## Monthly maintenance after the drip
 
-- First Monday of each month: search `"Dr. Sneha" "Dental Studio"` and `"94041 42945"`; fix anything inconsistent.
+- First Monday of each month: search `"Dr. Sneha" "Dental Studio"` and `"74981 60682"`; fix anything inconsistent.
 - When hours, phone or address change: update GBP first, then website, then every row in the CSV the same week.

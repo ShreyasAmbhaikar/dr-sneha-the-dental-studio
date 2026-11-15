@@ -15,14 +15,14 @@ import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   // Absolute title so the template isn't appended to the home page title.
-  title: { absolute: `${site.name} | ${site.tagline}` },
+  title: { absolute: `Dentist in Wadgaon Sheri, Pune | ${site.name}` },
   alternates: { canonical: "/" },
   openGraph: {
     type: "website",
     url: "/",
     siteName: site.name,
     locale: site.locale,
-    title: `${site.name} | ${site.tagline}`,
+    title: `Dentist in Wadgaon Sheri, Pune | ${site.name}`,
     description: site.description,
   },
 };

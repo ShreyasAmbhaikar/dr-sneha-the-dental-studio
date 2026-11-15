@@ -11,7 +11,9 @@ import {
 import CtaBand from "@/components/cta-band";
 import Footer from "@/components/footer";
 import Header from "@/components/header";
+import JsonLd from "@/components/json-ld";
 import { Breadcrumbs, Container } from "@/components/treatment/ui";
+import { pageGraph } from "@/lib/schema";
 import { site } from "@/lib/site";
 
 /** Custom Map Pin with hollow inner cutout matching client reference */
@@ -32,9 +34,9 @@ function DropperPin({ className = "h-4 w-4" }: { className?: string }) {
   );
 }
 
-const title = "Contact Us & Clinic Location | Dr. Sneha – The Dental Studio | Wadgaon Sheri, Pune";
+const title = "Dental Clinic in Wadgaon Sheri, 411014";
 const description =
-  "Find Dr. Sneha – The Dental Studio in Wadgaon Sheri, Pune. Clinic location map, directions from Kharadi & Viman Nagar, late evening hours till 9:30 PM, and emergency appointments.";
+  "Dental clinic in Wadgaon Sheri, Pune 411014, opp. Datta Mandir: open till 9:30 PM and Sunday mornings. Directions from Kharadi, Viman Nagar and Kalyani Nagar.";
 
 export const metadata: Metadata = {
   title,
@@ -77,6 +79,7 @@ const COMMUTE_HUBS = [
 export default function ContactUsPage() {
   return (
     <>
+      <JsonLd data={pageGraph({ type: "ContactPage", path: "/contact-us", name: title, description, crumb: "Contact Us" })} />
       <Header />
 
       <main className="bg-white">
@@ -85,8 +88,8 @@ export default function ContactUsPage() {
           {/* Background Clinic Image with brand teal overlay */}
           <div className="absolute inset-0 -z-20">
             <Image
-              src="/images/clinic.webp"
-              alt="Dr. Sneha Dental Studio contact and clinic location"
+              src="/images/banners/contact.webp"
+              alt="Dr. Sneha-The Dental Studio dental clinic reception in Wadgaon Sheri, Pune"
               fill
               className="object-cover object-center"
               priority
@@ -107,13 +110,13 @@ export default function ContactUsPage() {
 
             <div className="mt-4 max-w-[760px]">
               <h1 className="pt-1 pb-1 font-display text-[32px] font-extrabold leading-[1.16] tracking-tight text-white sm:text-[42px] lg:text-[48px] xl:text-[52px]">
-                Visit Dr. Sneha{" "}
+                Visit Our Dental Clinic{" "}
                 <span className="block mt-1 sm:mt-1.5 pb-1 bg-gradient-to-r from-[#e4ff6b] via-[#c4ee2a] to-[#a9e00b] bg-clip-text text-transparent">
-                  The Dental Studio in Wadgaon Sheri
+                  in Wadgaon Sheri, Pune 411014
                 </span>
               </h1>
               <p className="mt-3 max-w-[640px] text-[15px] leading-relaxed text-white/90 sm:text-[16px]">
-                Conveniently located on the ground floor of Swaraj Complex, Opp. Datta Mandir in Wadgaon Sheri, Pune. Easy ground-floor access with dedicated parking.
+                Dr. Sneha-The Dental Studio is on the ground floor of Swaraj Complex, Opp. Datta Mandir in Wadgaon Sheri, Pune. Open evenings until 9:30 PM and on Sunday mornings, with easy ground-floor access and parking.
               </p>
             </div>
           </Container>
@@ -198,7 +201,7 @@ export default function ContactUsPage() {
                       <div className="grid h-11 w-11 shrink-0 place-items-center rounded-2xl bg-gradient-to-br from-[#eefad0] to-[#d3f1f3] text-[#4f8612]">
                         <DropperPin className="h-5 w-5 text-[#4f8612]" />
                       </div>
-                      <h2 className="font-display text-[16px] font-bold text-navy">Clinic Address</h2>
+                      <h2 className="font-display text-[16px] font-bold text-navy">Dental Clinic Address</h2>
                     </div>
 
                     {/* Simple, dark format address matching footer */}
@@ -235,7 +238,7 @@ export default function ContactUsPage() {
                       <div className="grid h-11 w-11 shrink-0 place-items-center rounded-2xl bg-gradient-to-br from-[#eefad0] to-[#d3f1f3] text-[#4f8612]">
                         <Clock className="h-5 w-5" strokeWidth={2.2} />
                       </div>
-                      <h2 className="font-display text-[16px] font-bold text-navy">Clinic Timings</h2>
+                      <h2 className="font-display text-[16px] font-bold text-navy">Dental Clinic Timings</h2>
                     </div>
 
                     {/* Proper 3-row vertical alignment: Mon - Sat morning, Mon - Sat evening, SUN */}
@@ -310,7 +313,7 @@ export default function ContactUsPage() {
                 {/* Left: Big Interactive Google Map Embed */}
                 <div className="relative min-h-[360px] sm:min-h-[440px] lg:col-span-7 bg-slate-50">
                   <iframe
-                    title="Dr. Sneha - The Dental Studio Google Map Location"
+                    title="Dr. Sneha-The Dental Studio Google Map Location"
                     src="https://maps.google.com/maps?q=18.5456539,73.921896&hl=en&z=16&output=embed"
                     width="100%"
                     height="100%"

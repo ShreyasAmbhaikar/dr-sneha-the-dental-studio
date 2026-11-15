@@ -23,7 +23,7 @@ export default function CtaBand({ className = "", style }: CtaBandProps = {}) {
         <div className="absolute -top-12 left-1/2 -translate-x-1/2 sm:-top-16 lg:-top-10 lg:left-6 xl:left-8 lg:translate-x-0 pointer-events-none drop-shadow-[0_18px_24px_rgba(0,0,0,0.32)] transition-transform duration-300 hover:scale-105">
           <Image
             src="/images/cta-tooth-3d.webp"
-            alt="Dr. Sneha The Dental Studio Mascot"
+            alt="Dr. Sneha-The Dental Studio Mascot"
             width={200}
             height={180}
             priority
@@ -34,7 +34,7 @@ export default function CtaBand({ className = "", style }: CtaBandProps = {}) {
         {/* Text */}
         <div className="relative z-10 text-center lg:text-left">
           <h2 className="font-display text-[22px] font-bold tracking-tight text-white sm:text-[26px] lg:text-[28px]">
-            Book Your Appointment Today
+            Book Your Dental Appointment Today
           </h2>
           <p className="mt-1 text-[14px] text-white/85 sm:text-[15px]">
             Gentle, personalized dental care with Dr. Sneha Sardar in Wadgaon Sheri, Pune.

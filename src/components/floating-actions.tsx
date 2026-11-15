@@ -25,7 +25,7 @@ export default function FloatingActions() {
   };
 
   const whatsappUrl = `https://wa.me/${site.whatsappNumber}?text=${encodeURIComponent(
-    "Hello Dr. Sneha, I would like to book a dental appointment at The Dental Studio."
+    "Hello Dr. Sneha, I would like to book a dental appointment at Dr. Sneha-The Dental Studio."
   )}`;
 
   return (

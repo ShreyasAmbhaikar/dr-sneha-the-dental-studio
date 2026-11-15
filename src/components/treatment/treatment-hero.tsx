@@ -16,7 +16,7 @@ export default function TreatmentHero({ t }: { t: Treatment }) {
         <div className="absolute inset-0 -z-20">
           <Image
             src="/images/treatments/general-hero-banner.jpg"
-            alt={`${headingTitle} at Dr. Sneha The Dental Studio Wadgaon Sheri Pune`}
+            alt={`${headingTitle} at Dr. Sneha-The Dental Studio Wadgaon Sheri Pune`}
             fill
             priority
             sizes="100vw"

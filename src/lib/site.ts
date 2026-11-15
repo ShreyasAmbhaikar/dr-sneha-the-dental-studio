@@ -18,11 +18,11 @@ export const site = {
   url: SITE_URL,
   /** Exact GBP business name. */
   name: "Dr. Sneha-The Dental Studio",
-  shortName: "The Dental Studio",
+  shortName: "Dr. Sneha-The Dental Studio",
   alternateNames: ["The Dental Studio", "Dr. Sneha Sardar's Dental Studio"],
   tagline: "Healthy Smiles for a Confident You",
   description:
-    "Family dental clinic in Wadgaon Sheri, Pune, led by Dr. Sneha Sardar (BDS): root canal treatment, dental implants, braces and clear aligners, teeth whitening, smile makeovers, kids dentistry and emergency care.",
+    "Dentist in Wadgaon Sheri, Pune: Dr. Sneha-The Dental Studio offers root canals, implants, braces, aligners, whitening and kids dentistry. Open till 9:30 PM.",
   locale: "en_IN",
   language: "en-IN",
   themeColor: "#233c41",
@@ -80,7 +80,7 @@ export const site = {
 /** One-line postal address, e.g. for llms.txt and citations. */
 export const fullAddress = `${site.address.street}, ${site.address.line2}, ${site.address.locality}, ${site.address.region} ${site.address.postalCode}`;
 
-/** Absolute URL helper for paths like "/treatments/dental-implants". */
+/** Absolute URL helper for paths like "/treatments/dental-implants-in-wadgaon-sheri". */
 export const absoluteUrl = (path = "/") => `${SITE_URL}${path.startsWith("/") ? path : `/${path}`}`;
 
 export const ids = {

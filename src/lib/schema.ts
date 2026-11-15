@@ -1,3 +1,4 @@
+import { HOME_FAQS } from "./home-faqs";
 import { absoluteUrl, ids, site } from "./site";
 import { treatmentPath, treatments, type Treatment } from "./treatments";
 
@@ -84,8 +85,52 @@ export const homeGraph = (): Json => ({
       worksFor: { "@id": ids.dentist },
       url: absoluteUrl("/#about"),
     },
+    {
+      "@type": "FAQPage",
+      "@id": `${absoluteUrl("/")}#faq`,
+      url: absoluteUrl("/"),
+      mainEntity: HOME_FAQS.map((f) => ({
+        "@type": "Question",
+        name: f.q,
+        acceptedAnswer: { "@type": "Answer", text: f.a },
+      })),
+    },
   ],
 });
+
+/** Graph for the simple informational pages (About, Contact, Gallery): WebPage subtype + breadcrumb. */
+export const pageGraph = (opts: {
+  type: "AboutPage" | "ContactPage" | "ImageGallery";
+  path: string;
+  name: string;
+  description: string;
+  crumb: string;
+}): Json => {
+  const url = absoluteUrl(opts.path);
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": opts.type,
+        "@id": `${url}#webpage`,
+        url,
+        name: opts.name,
+        description: opts.description,
+        inLanguage: site.language,
+        isPartOf: { "@id": ids.website },
+        about: { "@id": ids.dentist },
+        breadcrumb: { "@id": `${url}#breadcrumb` },
+      },
+      {
+        ...breadcrumbList([
+          { name: "Home", path: "/" },
+          { name: opts.crumb, path: opts.path },
+        ]),
+        "@id": `${url}#breadcrumb`,
+      },
+    ],
+  };
+};
 
 /** Graph for an individual treatment page. */
 export const treatmentGraph = (t: Treatment): Json => {
@@ -153,8 +198,8 @@ export const treatmentsIndexGraph = (): Json => {
         "@type": "CollectionPage",
         "@id": `${url}#webpage`,
         url,
-        name: "Dental Treatments",
-        description: "All dental treatments offered at Dr. Sneha – The Dental Studio.",
+        name: "Dental Treatments in Wadgaon Sheri, Pune",
+        description: "All 25 dental treatments offered at Dr. Sneha-The Dental Studio, Wadgaon Sheri, Pune.",
         inLanguage: site.language,
         isPartOf: { "@id": ids.website },
         breadcrumb: { "@id": `${url}#breadcrumb` },

@@ -2,34 +2,8 @@
 
 import { useState } from "react";
 import { Minus, PhoneCall, Plus } from "lucide-react";
+import { HOME_FAQS as FAQS } from "@/lib/home-faqs";
 import { site } from "@/lib/site";
-
-const FAQS = [
-  {
-    q: "Is dental treatment at The Dental Studio really painless?",
-    a: "Yes! Patient comfort is our highest priority. We use modern local anesthetics, advanced computerized delivery systems, and gentle clinical techniques. Whether you are coming for a root canal, cavity filling, or extraction, we ensure your procedure is smooth, comfortable, and virtually pain-free.",
-  },
-  {
-    q: "How often should I visit the dentist for a check-up & cleaning?",
-    a: "We recommend visiting every 6 months for a routine dental examination and professional scaling (cleaning). Regular visits allow Dr. Sneha to detect minor issues—like micro-cavities or early gum inflammation—before they require extensive treatment.",
-  },
-  {
-    q: "Are dental implants a permanent solution for missing teeth?",
-    a: "Yes. Dental implants are made of biocompatible titanium that fuses directly with your jawbone (osseointegration). With proper oral hygiene and regular dental check-ups, implants can last a lifetime, functioning and looking just like natural teeth.",
-  },
-  {
-    q: "How long does professional teeth whitening take and how long do results last?",
-    a: "Our in-clinic LED/laser teeth whitening takes about 45 to 60 minutes in a single visit and brightens teeth by up to 4 to 8 shades safely. With good oral hygiene and mindful consumption of stain-causing foods like tea and coffee, results typically last 1 to 2 years.",
-  },
-  {
-    q: "Do you accommodate dental emergencies and same-day appointments?",
-    a: "Yes, we treat dental emergencies with high priority. If you are experiencing severe toothache, broken crowns, dental trauma, or bleeding gums, call our clinic at +91 74981 60682 or +91 97666 55007 immediately. We reserve emergency slots daily for patients in Wadgaon Sheri and nearby areas.",
-  },
-  {
-    q: "What sterilization and hygiene protocols do you follow?",
-    a: "We adhere strictly to international infection control guidelines. All reusable instruments undergo a 5-step hospital-grade ultrasonic and autoclave sterilization process, sealed in pouches until opened in front of you. Disposable barriers, gloves, and masks are used for every patient.",
-  },
-];
 
 export default function Faq() {
   const [openFaq, setOpenFaq] = useState<number | null>(0); // First one open by default
@@ -80,7 +54,7 @@ export default function Faq() {
               </a>
 
               <p className="mt-2 text-center text-[11px] text-gray-500">
-                Mon–Sat 10:30 AM – 9:30 PM • Sunday morning slots
+                Mon–Sat 10:30–2:30 & 5:30–9:30 PM • Sun 10:30–1:30
               </p>
             </div>
           </div>

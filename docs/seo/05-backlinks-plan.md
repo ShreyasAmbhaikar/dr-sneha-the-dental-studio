@@ -38,7 +38,7 @@ Target: **4–6 genuinely local links a month** — 3 in Dec 2026, 5 in Jan 2027
 ## Where links should point
 
 - Brand / press / anniversary → home page.
-- Camps for children → `/treatments/kids-dentistry`; corporate camps → `/dentist-in-kharadi`.
+- Camps for children → `/treatments/kids-dentist-in-wadgaon-sheri`; corporate camps → `/dentist-in-kharadi`.
 - Partner pages → the most relevant treatment page.
 - Videos → the treatment they explain.
 

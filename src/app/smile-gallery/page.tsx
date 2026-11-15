@@ -3,13 +3,15 @@ import Image from "next/image";
 import CtaBand from "@/components/cta-band";
 import Footer from "@/components/footer";
 import Header from "@/components/header";
+import JsonLd from "@/components/json-ld";
 import { Breadcrumbs, Container, Eyebrow } from "@/components/treatment/ui";
+import { pageGraph } from "@/lib/schema";
 import { site } from "@/lib/site";
 import BentoGallery from "./bento-grid";
 
-const title = "Smile Gallery & Clinic Showcase | Dr. Sneha – The Dental Studio";
+const title = "Smile Gallery | Wadgaon Sheri, Pune";
 const description =
-  "Explore clinic photos, modern dental operatory, and patient smiles at Dr. Sneha – The Dental Studio in Wadgaon Sheri, Pune.";
+  "Smile gallery of Dr. Sneha-The Dental Studio, Wadgaon Sheri, Pune: patient smiles and our modern dental clinic. Individual results vary; book a consultation.";
 
 export const metadata: Metadata = {
   title,
@@ -29,6 +31,7 @@ export const metadata: Metadata = {
 export default function SmileGalleryPage() {
   return (
     <>
+      <JsonLd data={pageGraph({ type: "ImageGallery", path: "/smile-gallery", name: title, description, crumb: "Smile Gallery" })} />
       <Header />
 
       <main className="bg-white">
@@ -37,8 +40,8 @@ export default function SmileGalleryPage() {
           {/* Background Clinic Image with brand teal overlay */}
           <div className="absolute inset-0 -z-20">
             <Image
-              src="/images/clinic.webp"
-              alt="Dr. Sneha Dental Studio gallery"
+              src="/images/banners/gallery.webp"
+              alt="Smile design operatory and clinic gallery of Dr. Sneha-The Dental Studio, Wadgaon Sheri, Pune"
               fill
               className="object-cover object-center"
               priority
@@ -65,14 +68,14 @@ export default function SmileGalleryPage() {
                 </span>
               </h1>
               <p className="mt-3 max-w-[640px] text-[15px] leading-relaxed text-white/90 sm:text-[16px]">
-                Explore our state-of-the-art dental studio operatory, patient smile transformations, and gentle clinical technology in Wadgaon Sheri, Pune.
+                Explore our modern dental operatory, patient smile transformations and gentle clinical technology at our dental clinic in Wadgaon Sheri, Pune.
               </p>
             </div>
           </Container>
         </section>
 
         {/* BentoGrid Gallery Section */}
-        <section className="bg-white py-8 sm:py-12">
+        <section id="clinic-tour" className="bg-white py-8 sm:py-12 scroll-mt-20">
           <Container>
             <BentoGallery />
           </Container>

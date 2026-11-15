@@ -7,7 +7,7 @@ import { GroupIcon, MedalIcon } from "./icons";
 type Icon = ComponentType<SVGProps<SVGSVGElement> & { strokeWidth?: number | string }>;
 
 const CREDENTIALS: { icon: Icon; label: string }[] = [
-  { icon: GraduationCap, label: "BDS - Qualified & Experienced" },
+  { icon: GraduationCap, label: "BDS - 14+ Years of Experience" },
   { icon: GroupIcon, label: "Expertise in Cosmetic &\nGeneral Dentistry" },
   { icon: Heart, label: "Patient-Centered & Gentle Approach" },
   { icon: MedalIcon, label: "Committed to High-Quality Care" },
@@ -26,7 +26,7 @@ export default function Doctor() {
           <div className="relative aspect-[4/4.5] overflow-hidden rounded-[20px] shadow-card">
             <Image
               src="/images/dr-sneha-sardar.webp"
-              alt="Dr. Sneha Sardar, Chief Dentist at Dr. Sneha - The Dental Studio"
+              alt="Dr. Sneha Sardar, Chief Dentist at Dr. Sneha-The Dental Studio"
               fill
               sizes="(min-width: 1024px) 290px, 80vw"
               className="object-cover object-top"
@@ -44,7 +44,7 @@ export default function Doctor() {
             BDS <span className="mx-2 text-ink/70">|</span> Cosmetic &amp; General Dentistry
           </p>
           <p className="mt-3 text-[15px] sm:text-[15.5px] leading-[24px] text-ink/85">
-            With a patient-first approach, Dr. Sneha Sardar combines clinical expertise with a gentle touch to deliver high-quality, comfortable and long-lasting dental care.
+            Dr. Sneha Sardar is a family and cosmetic dentist in Wadgaon Sheri, Pune with 14+ years of clinical experience, whose patient-first approach combines clinical expertise with a gentle touch for comfortable, long-lasting dental care.
           </p>
           <Link href="/about-us" className="btn-lime mt-5 h-[48px] px-6 gap-2 text-[15px] sm:text-[15.5px]">
             Know More About Dr. Sneha Sardar

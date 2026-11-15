@@ -14,6 +14,7 @@ _Prepared 7 Nov 2026. Client-facing version: https://claude.ai/artifact/6QyHDCtP
 | `05-backlinks-plan.md` | Local link tactics, outreach templates, monthly targets |
 | `06-content-plan.md` | Page map, on-page formulas, compliance, 24-topic blog calendar |
 | `07-90-day-roadmap.md` | Week-by-week checklist and tracking |
+| `08-content-audit.md` | On-page content audit: scores, fixes made, open items |
 
 ## Diagnosis
 

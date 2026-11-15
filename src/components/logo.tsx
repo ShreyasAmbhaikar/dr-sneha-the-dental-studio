@@ -7,7 +7,7 @@ type LogoProps = {
   priority?: boolean;
 };
 
-/** Official Brand Logo for Dr. Sneha – The Dental Studio */
+/** Official Brand Logo for Dr. Sneha-The Dental Studio */
 export default function Logo({ size = "md", className = "", priority = true }: LogoProps) {
   const isSm = size === "sm";
   const isLg = size === "lg";
@@ -15,11 +15,11 @@ export default function Logo({ size = "md", className = "", priority = true }: L
   return (
     <div
       className={`relative inline-flex items-center select-none ${className}`}
-      aria-label="The Dental Studio - Dr. Sneha"
+      aria-label="Dr. Sneha-The Dental Studio"
     >
       <Image
         src="/images/logo.png"
-        alt="The Dental Studio - Dr. Sneha"
+        alt="Dr. Sneha-The Dental Studio"
         width={857}
         height={345}
         priority={priority}

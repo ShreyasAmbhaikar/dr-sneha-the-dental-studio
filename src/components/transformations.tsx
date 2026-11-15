@@ -10,17 +10,17 @@ const TRANSFORMATIONS = [
     id: "root-canal",
     service: "Root Canal",
     badge: "Endodontics",
-    tagline: "Painless single-sitting relief saving your natural infected tooth",
+    tagline: "Gentle, single-sitting relief that saves your natural tooth",
     description:
-      "Eliminates deep bacterial infection, cures toothache, and seals root canals with durable biocompatible material capped with a custom ceramic crown.",
+      "Removes deep bacterial infection, relieves toothache, and seals root canals with durable biocompatible material capped with a custom ceramic crown.",
     beforeImg: "/images/transformations/root-canal-before.webp",
     afterImg: "/images/transformations/root-canal-after.webp",
     features: [
-      "100% painless procedure under gentle local anesthesia",
+      "Comfortable procedure under gentle local anesthesia",
       "Saves natural tooth root and bite function",
       "Reinforced with lifelike, natural-looking crown",
     ],
-    slug: "root-canal-treatment",
+    slug: "root-canal-treatment-in-wadgaon-sheri",
   },
   {
     id: "aligners",
@@ -32,27 +32,27 @@ const TRANSFORMATIONS = [
     beforeImg: "/images/transformations/aligners-before.jpg",
     afterImg: "/images/transformations/aligners-after.jpg",
     features: [
-      "Virtually invisible transparent trays",
+      "Nearly invisible transparent trays",
       "Removable for easy eating & brushing",
       "Predictable digital 3D treatment planning",
     ],
-    slug: "braces-and-aligners",
+    slug: "clear-aligners-in-pune",
   },
   {
     id: "implants",
     service: "Dental Implant",
     badge: "Implantology",
-    tagline: "Permanent, lifelike replacement for missing teeth",
+    tagline: "Lifelike replacement for missing teeth",
     description:
-      "Precision-placed titanium implant root fused with the jawbone, restored with a custom porcelain crown to deliver 100% natural bite strength and aesthetics.",
+      "Precision-placed titanium implant root fused with the jawbone, restored with a custom porcelain crown to restore strong, natural-looking chewing and aesthetics.",
     beforeImg: "/images/transformations/implant-before.webp",
     afterImg: "/images/transformations/implant-after.webp",
     features: [
       "Looks, feels, and bites just like a natural tooth",
-      "Prevents jawbone loss and facial structure changes",
-      "Lifetime permanent solution with 98%+ success rate",
+      "Helps prevent jawbone loss and facial structure changes",
+      "Long-term solution with high published success rates",
     ],
-    slug: "dental-implants",
+    slug: "dental-implants-in-wadgaon-sheri",
   },
 ];
 
@@ -107,7 +107,7 @@ export default function Transformations() {
             </h2>
 
             <p className="mt-2 text-[15px] leading-relaxed text-ink/85 sm:text-[16px]">
-              See how customized cosmetic and restorative dentistry transforms smiles and confidence. Every treatment is designed with digital precision and gentle care by Dr. Sneha.
+              See how cosmetic and restorative dentistry in Wadgaon Sheri, Pune can transform smiles and confidence. Every treatment is planned with digital precision and gentle care by Dr. Sneha. Individual results vary.
             </p>
 
             {/* Compact Capsule Tabs */}
@@ -238,7 +238,7 @@ export default function Transformations() {
             </div>
 
             <p className="mt-2 text-center text-[12px] text-gray-400">
-              *Untouched clinical photographs of patients treated at Dr. Sneha – The Dental Studio.
+              *Untouched clinical photographs of patients treated at Dr. Sneha-The Dental Studio.
             </p>
           </div>
         </div>

@@ -70,7 +70,7 @@ export default function Header() {
   return (
     <header className="relative z-40 bg-header">
       <div className="mx-auto flex h-[86px] w-full max-w-[1260px] items-center justify-between px-5">
-        <Link href="/" aria-label="Dr. Sneha – The Dental Studio home">
+        <Link href="/" aria-label="Dr. Sneha-The Dental Studio home">
           <Logo />
         </Link>
 

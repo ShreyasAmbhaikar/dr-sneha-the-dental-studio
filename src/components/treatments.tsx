@@ -9,8 +9,8 @@ export default function Treatments() {
     <section id="treatments" className="scroll-mt-4 px-5 pt-16 lg:pt-[80px]">
       <SectionHeading
         eyebrow="Our Treatments"
-        title="Comprehensive Dental Care Under One Roof"
-        description="From preventive care to advanced treatments, we offer complete dental solutions for a healthy, beautiful smile."
+        title="Dental Treatments in Wadgaon Sheri, Pune"
+        description="From root canals, dental implants and braces to clear aligners and teeth whitening, our Wadgaon Sheri dental clinic offers complete dental care under one roof."
       />
 
       <ul className="mx-auto mt-10 grid max-w-[1260px] grid-cols-2 gap-4 sm:gap-6 lg:mt-[37px] lg:grid-cols-4 lg:gap-x-6 lg:gap-y-[27px]">

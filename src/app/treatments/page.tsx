@@ -15,9 +15,9 @@ import {
   treatmentPath,
 } from "@/lib/treatments";
 
-const title = "Dental Treatments Directory | Dr. Sneha Sardar";
+const title = "Dental Treatments in Wadgaon Sheri, Pune";
 const description =
-  "Explore every dental treatment at Dr. Sneha – The Dental Studio: general dentistry, implants, braces & aligners, teeth whitening, root canal, gum treatment, smile makeovers and wisdom tooth removal.";
+  "Dental treatments in Wadgaon Sheri, Pune: root canal, implants, braces, aligners, whitening, kids dentistry and emergency care by Dr. Sneha Sardar (BDS).";
 
 export const metadata: Metadata = {
   title,
@@ -44,8 +44,8 @@ export default function TreatmentsIndex() {
         <section className="relative isolate overflow-hidden text-white">
           <div className="absolute inset-0 -z-20">
             <Image
-              src="/images/clinic.webp"
-              alt="Dr. Sneha Dental Studio treatments clinic"
+              src="/images/banners/treatments.webp"
+              alt="Comprehensive dental operatory suite at Dr. Sneha-The Dental Studio, Wadgaon Sheri, Pune"
               fill
               className="object-cover object-center"
               priority
@@ -72,7 +72,7 @@ export default function TreatmentsIndex() {
                 </span>
               </h1>
               <p className="mt-3 max-w-[640px] text-[15px] leading-relaxed text-white/90 sm:text-[16px]">
-                From preventive care to advanced restorative and cosmetic treatments, discover painless, transparent dental solutions designed for you and your family.
+                From preventive care to advanced restorative and cosmetic treatments, discover gentle, transparent dental care for you and your family at our Wadgaon Sheri clinic.
               </p>
             </div>
           </Container>
