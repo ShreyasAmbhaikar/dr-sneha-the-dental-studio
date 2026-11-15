@@ -29,8 +29,8 @@ const TRANSFORMATIONS = [
     tagline: "Straighten teeth discreetly without uncomfortable metal brackets",
     description:
       "Corrects crowding, rotated teeth, and bite alignment with custom transparent trays designed for gentle, predictable movement.",
-    beforeImg: "/images/transformations/aligners-before.jpg",
-    afterImg: "/images/transformations/aligners-after.jpg",
+    beforeImg: "/images/transformations/aligners-before.webp",
+    afterImg: "/images/transformations/aligners-after.webp",
     features: [
       "Nearly invisible transparent trays",
       "Removable for easy eating & brushing",
@@ -197,7 +197,6 @@ export default function Transformations() {
                   fill
                   sizes="(min-width: 1024px) 540px, 90vw"
                   className="object-cover"
-                  priority
                 />
               </div>
 
@@ -212,7 +211,6 @@ export default function Transformations() {
                   fill
                   sizes="(min-width: 1024px) 540px, 90vw"
                   className="object-cover"
-                  priority
                 />
               </div>
 

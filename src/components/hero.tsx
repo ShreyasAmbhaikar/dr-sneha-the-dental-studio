@@ -73,9 +73,10 @@ export default function Hero() {
         {/* Mobile photo */}
         <div className="relative mx-auto mt-2 h-[300px] w-full max-w-[420px] [mask-image:linear-gradient(180deg,transparent_0%,#000_18%,#000_88%,transparent_100%)] lg:hidden">
           <Image
-            src="/images/hero-patient-hd.webp"
+            src="/images/hero-patient-mobile.webp"
             alt="Smiling patient relaxing in the dental chair at our dental clinic in Wadgaon Sheri, Pune"
             fill
+            priority
             unoptimized
             className="object-cover object-[35%_center]"
           />

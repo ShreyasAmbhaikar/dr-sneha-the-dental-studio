@@ -15,7 +15,7 @@ export default function TreatmentHero({ t }: { t: Treatment }) {
         {/* Background Image: Clinical Treatment Banner Photo */}
         <div className="absolute inset-0 -z-20">
           <Image
-            src="/images/treatments/general-hero-banner.jpg"
+            src="/images/treatments/general-hero-banner.webp"
             alt={`${headingTitle} at Dr. Sneha-The Dental Studio Wadgaon Sheri Pune`}
             fill
             priority

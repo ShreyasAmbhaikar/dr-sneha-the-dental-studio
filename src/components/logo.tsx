@@ -18,10 +18,10 @@ export default function Logo({ size = "md", className = "", priority = true }: L
       aria-label="Dr. Sneha-The Dental Studio"
     >
       <Image
-        src="/images/logo.png"
+        src="/images/logo.webp"
         alt="Dr. Sneha-The Dental Studio"
-        width={857}
-        height={345}
+        width={500}
+        height={201}
         priority={priority}
         className={`w-auto object-contain transition-transform duration-200 hover:scale-[1.02] drop-shadow-[0_2px_10px_rgba(0,0,0,0.25)] ${
           isSm
