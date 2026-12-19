@@ -9,7 +9,7 @@
  * Set NEXT_PUBLIC_SITE_URL in the deployment environment so canonical URLs, the
  * sitemap and schema all use the production domain.
  */
-export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.thedentalstudio.in").replace(/\/$/, "");
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? "https://drsnehadentist.com").replace(/\/$/, "");
 
 /** Google Maps listing (stable CID form of the GBP's place ID 0xe3e99a650ec2e2e8). */
 const MAPS_URL = "https://maps.google.com/?cid=16422827275013251816";
